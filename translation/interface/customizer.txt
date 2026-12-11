@@ -134,7 +134,7 @@ ui.customizer.right	Оружие справа
 ui.customizer.right.tooltip	Нажми, чтобы повесить оружие на пояс справа
 
 # en:   {0} <color={2}>{1}</color>Damage\n
-ui.customizer.damage	  {0} <color={2}>{1}</color>урона\n
+ui.customizer.damage	  {0} урона <color={2}>{1}</color>\n
 
 # en: Exosuit
 ui.customizer.exosuitbutton	Экзокостюм
@@ -179,13 +179,13 @@ ui.customizer.stats.header	Характеристики
 ui.customizer.stats.salvage	За разбор: +{0} <size=120%><sprite=13>
 
 # en: Fire
-ui.customizer.fire	огненного
+ui.customizer.fire	(Огонь)
 
 # en: Ice
-ui.customizer.ice	ледяного
+ui.customizer.ice	(Лёд)
 
 # en: Poison
-ui.customizer.poison	ядовитого
+ui.customizer.poison	(Яд)
 
 # en: Capes
 ui.customizer.capes	Плащи

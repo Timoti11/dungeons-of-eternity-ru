@@ -320,7 +320,7 @@ weapon.names.shield.1	Щит
 weapon.names.shield.2	Баклер
 
 # en: Guard
-weapon.names.shield.3	Заслон
+weapon.names.shield.3	Рыцарский щит
 
 # en: Large Shield
 weapon.names.shield.4	Большой щит
@@ -329,7 +329,7 @@ weapon.names.shield.4	Большой щит
 weapon.names.shield.5	Большой баклер
 
 # en: Large Guard
-weapon.names.shield.6	Большой заслон
+weapon.names.shield.6	Большой рыцарский щит
 
 # en: Fireball Staff
 weapon.names.staff.1	Посох огненных шаров

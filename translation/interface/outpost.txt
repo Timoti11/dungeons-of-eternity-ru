@@ -416,13 +416,13 @@ ui.promotion.rewards.mythicweapon	Мифическое оружие
 ui.promotion.rollover	Сброс до <color=yellow>уровня 1</color> с сохранением \nвсего снаряжения
 
 # en: Character Promotion<voffset=-0.2em><size=140%>+</size></voffset>
-ui.promotion.title	Престиж персонажа<voffset=-0.2em><size=140%>+</size></voffset>
+ui.promotion.title	Престиж персонажа<voffset=-0.2em><size=140%></size></voffset>
 
 # en: Next Promotion:  <color=yellow>Level 60</color>
 ui.promotion.nextpromotion	Следующий престиж:  <color=yellow>уровень 60</color>
 
 # en: Nova Guild Armor Unlocked
-ui.promotion.rewards.novaguild	Открыта броня Гильдии Новы
+ui.promotion.rewards.novaguild	Броня Гильдии Новы
 
 # en: Hazard Level 1
 ui.hazards.level.1	Уровень опасности 1
