@@ -1,0 +1,104 @@
+# Зелья, самоцветы и прочие предметы
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Bomb Potion
+module.bombpotion.name	Зелье-бомба
+
+# en: Explodes in a small area
+module.bombpotion.description	Взрывается на небольшой площади
+
+# en: Haste Potion
+module.hastepotion.name	Зелье ускорения
+
+# en: Increases movement speed and jump height
+module.hastepotion.description	Повышает скорость передвижения и высоту прыжка
+
+# en: Ice Potion
+module.icepotion.name	Ледяное зелье
+
+# en: Freezes in a small area
+module.icepotion.description	Замораживает всё на небольшой площади
+
+# en: Invisibility Potion
+module.invisibilitypotion.name	Зелье невидимости
+
+# en: Prevents enemies from attacking
+module.invisibilitypotion.description	Враги не могут тебя атаковать
+
+# en: Large Health Potion
+module.largehealthpotion.name	Большое зелье здоровья
+
+# en: Restores 100% health
+module.largehealthpotion.description	Восстанавливает 100% здоровья
+
+# en: Quad Damage Potion
+module.quaddamagepotion.name	Зелье урона х4
+
+# en: Multiples damage by four
+module.quaddamagepotion.description	Учетверяет урон
+
+# en: Resurrect Potion
+module.resurrectpotion.name	Зелье воскрешения
+
+# en: Revives a downed ally
+module.resurrectpotion.description	Поднимает упавшего союзника
+
+# en: Small Health Potion
+module.smallhealthpotion.name	Малое зелье здоровья
+
+# en: Restores 25% health
+module.smallhealthpotion.description	Восстанавливает 25% здоровья
+
+# en: Wolf Treat
+module.dogbone.name	Лакомство для волка
+
+# en: A tasty treat for hungry wolves
+module.dogbone.description	Вкусняшка для голодных волков
+
+# en: Power Gem
+module.powergem.name	Самоцвет силы
+
+# en: A gem that powers magic staffs and machines
+module.powergem.description	Самоцвет, который заряжает магические посохи и машины
+
+# en: Patron Gauntlets
+module.supporter.gloves.name	Латные перчатки мецената
+
+# en: Pumpkin Potion
+module.pumpkinpotion.name	Тыквенное зелье
+
+# en: Cluster bomb explosion
+module.pumpkinpotion.description	Взрыв кассетной бомбы
+
+# en: Frosty Potion
+module.frostypotion.name	Морозное зелье
+
+# en: Cluster Bomb
+module.clusterpotion.name	Кассетная бомба
+
+# en: Cluster bomb explosion
+module.clusterpotion.description	Взрыв кассетной бомбы
+
+# en: Dice
+module.dice.name	Кубик
+
+# en: A simple 20-sided die for an unkillable party, or for playing around.
+module.dice.description	Обычный двадцатигранный кубик: для бессмертного отряда или просто поиграться.
+
+# en: Crypt Gem
+module.cryptgem.name	Самоцвет склепа
+
+# en: A gem that powers a gate to ancient tombs
+module.cryptgem.description	Самоцвет, который заряжает врата древних гробниц
+
+# en: Shield Potion
+module.shieldpotion.name	Зелье щита
+
+# en: Creates a protective barrier
+module.shieldpotion.description	Создаёт защитный барьер
+
+# en: Crypt Weapons
+module.cryptweapons.name	Оружие склепов

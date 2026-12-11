@@ -1,0 +1,92 @@
+# DLC
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Patron Supporter Bundle
+dlc.supporter.bundle	Набор мецената
+
+# en: The Patron Supporter Bundle DLC delivers a new armor cosmetic and gold armor accent colors for all other cosmetics!  Bonus: A special golden skull tag for your nickname!
+dlc.supporter.bundle.description	DLC «Набор мецената» добавляет новую броню и золотой цвет отделки для всей остальной косметики!  Бонус: особый золотой череп рядом с твоим ником!
+
+# en: Zombie Avatar Cosmetics
+dlc.zombie.avatar	Косметика «Зомби»
+
+# en: Shamble through the dungeons with zombie-inspired cosmetics, complete with decomposing limbs and decaying flesh!  Bonus: Zombified first person arms and hands!
+dlc.zombie.avatar.description	Шаркай по подземельям в образе зомби: гниющие конечности и разлагающаяся плоть прилагаются!  Бонус: руки зомби от первого лица!
+
+# en: Skeleton Avatar Cosmetics
+dlc.skeleton.bundle	Косметика «Скелет»
+
+# en: Explore the dungeons with eerie skeletal armor and bone-crafted accessories!  Bonus: Skeletal first person arms and hands!
+dlc.skeleton.bundle.description	Исследуй подземелья в жуткой скелетной броне с костяными аксессуарами!  Бонус: руки скелета от первого лица!
+
+# en: Desert Avatar Cosmetics
+dlc.sandstorm.bundle	Косметика «Пустыня»
+
+# en: Keep the dungeon dust off with this desert armor cosmetic set!
+dlc.sandstorm.bundle.description	Пустынный комплект брони защитит от пыли подземелий!
+
+# en: Buy Now
+dlc.buynow	Купить
+
+# en: Already Purchased
+dlc.already.purchased	Уже куплено
+
+# en: We thank you for supporting the continued\ndevelopment of Dungeons of Eternity!
+dlc.thank.you	Спасибо, что поддерживаешь разработку\nDungeons of Eternity!
+
+# en: Purchased Successfully.  Thank you for supporting the game!
+dlc.purchased.successfully	Покупка прошла успешно.  Спасибо за поддержку игры!
+
+# en: Purchase Failed.  Please try again later.
+dlc.purchase.failed	Не удалось совершить покупку.  Попробуй позже.
+
+# en: Free Update Cosmetics
+dlc.halloween.free.bundle	Косметика бесплатного обновления
+
+# en: In this update the desert avatar cosmetics as well as a number of additional halloween themed cosmetics can be found in the dungeons!
+dlc.halloween.free.bundle.description	С этим обновлением в подземельях можно найти пустынную косметику и немало вещей в духе Хеллоуина!
+
+# en: Free Update Features
+dlc.default.free.bundle	Бесплатное обновление
+
+# en: Welcome back to the dungeons! This free update delivers new features, content, and improvements. Enjoy!
+dlc.default.free.bundle.description	С возвращением в подземелья! Бесплатное обновление приносит новые возможности, контент и улучшения. Приятной игры!
+
+# en: Valentines Day Cosmetic Skins
+dlc.valentines.bundle	Косметика ко Дню святого Валентина
+
+# en: Unleash your love for adventure with this sweet collection of Valentine’s Day-themed armor tints and Cupid's Winged Helmet!  These armor tints change all metal on any armor to pink or crimson. Base armor not included!
+dlc.valentines.bundle.description	Покажи свою любовь к приключениям с этой милой коллекцией оттенков брони и крылатым шлемом Купидона ко Дню святого Валентина!  Оттенки делают весь металл на любой броне розовым или алым. Сама броня не входит в набор!
+
+# en: Avatar Cape Collection
+dlc.capes.bundle	Коллекция плащей
+
+# en: Elevate your flair with this unique collection of capes and cloaks for your avatar. They won't add additional protection against the hordes, but you'll look darn cool in the dungeons!
+dlc.capes.bundle.description	Подчеркни свой стиль уникальной коллекцией плащей и накидок для аватара. От орд они не защитят, зато в подземельях будешь выглядеть чертовски круто!
+
+# en: Shades and Blades Collection
+dlc.sunglasses.bundle	Коллекция «Стёкла и сталь»
+
+# en: Give your avatar a stylish look in the dungeons with this collection of sunglasses. Aside from great aesthetics, they'll keep the doomer vomit out of your eyes!
+dlc.sunglasses.bundle.description	Добавь аватару стиля с этой коллекцией солнечных очков. Они не только красивые, но и защищают глаза от блевотины рвотников!
+
+# en: Helms of Glory Collection
+dlc.helmets.bundle	Коллекция «Шлемы славы»
+
+# en: Cap off your look with a unique helmet from this collection of new cosmetics. Crown your dungeon raiding skills with a shiny headpiece!
+dlc.helmets.bundle.description	Заверши образ уникальным шлемом из этой коллекции новой косметики. Увенчай свои рейды по подземельям сияющим убором!
+
+# en: Avatar Cape Collection 2
+dlc.capes.2.bundle	Коллекция плащей 2
+
+# en: Elevate your flair with this unique collection of capes and cloaks for your avatar. They won't add additional protection against the hordes, but you'll look darn cool in the dungeons!
+dlc.capes.2.bundle.description	Подчеркни свой стиль уникальной коллекцией плащей и накидок для аватара. От орд они не защитят, зато в подземельях будешь выглядеть чертовски круто!
+
+# en: Halloween Horrors Collection
+dlc.halloween.bundle	Коллекция «Ужасы Хеллоуина»
+
+# en: Haunt the dungeons with vampire faces and fangs, creepy wings, pumpkin, scarecrow and mummy looks, and more! Bonus: Orange and black metal armor accent colors for all other cosmetics!
+dlc.halloween.bundle.description	Наводи ужас на подземелья: вампирские лица и клыки, жуткие крылья, образы тыквы, пугала и мумии и многое другое! Бонус: оранжевая и чёрная отделка металла для всей остальной косметики!

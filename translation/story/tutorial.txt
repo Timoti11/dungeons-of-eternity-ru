@@ -1,0 +1,398 @@
+# Пролог, обучение и озвученные реплики
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: INCOMING MESSAGE...
+prologue.incoming	ВХОДЯЩЕЕ СООБЩЕНИЕ...
+
+# en: Legana
+prologue.legana	Легана
+
+# en: - homeworld -
+prologue.homeworld	- родной мир -
+
+# en: Eternity
+prologue.eternity	Вечность
+
+# en: - world of dungeons -
+prologue.dungeons	- мир подземелий -
+
+# en: Movement
+tutorial.locomotion.01.title	Перемещение
+
+# en: <color=orange>Exploring Dungeons</color>\n\nExploring dungeons requires free movement. You may choose between Continuous, Blink and Teleport.
+tutorial.locomotion.01.text	<color=orange>Исследование подземелий</color>\n\nВ подземельях придётся много двигаться. Выбери способ: плавное перемещение, скачок или телепорт.
+
+# en: <color=orange>Continuous Mode</color>\n\nThe <color=green>Left Thumbstick</color> is used to smoothly walk around.
+tutorial.locomotion.02.text	<color=orange>Плавное перемещение</color>\n\nХоди, наклоняя <color=green>левый стик</color>.
+
+# en: <color=orange>Blink and Teleport Modes</color>\n\nThe <color=green>Left Thumbstick</color> is used to point to your destination and released to move.  Blink mode includes a quick fade.
+tutorial.locomotion.03.text	<color=orange>Скачок и телепорт</color>\n\nНаклони <color=green>левый стик</color>, укажи точку и отпусти стик, чтобы переместиться. При скачке экран на миг затемняется.
+
+# en: <color=orange>Locomotion Options</color>\n\nSelect your locomotion preferences.
+tutorial.locomotion.04.text	<color=orange>Способ перемещения</color>\n\nВыбери, как тебе удобнее двигаться.
+
+# en: <color=#62EEFF>Comfort:</color> Less comfortable, more immersive</color>
+tutorial.locomotion.04.immersive	<color=#62EEFF>Комфорт:</color> укачивает сильнее, зато погружение глубже</color>
+
+# en: <color=#62EEFF>Comfort:</color> Most comfortable, less immersive</color>
+tutorial.locomotion.04.comfort	<color=#62EEFF>Комфорт:</color> комфортнее всего, но погружение слабее</color>
+
+# en: <color=#62EEFF>Comfort:</color> More comfortable, less immersive</color>
+tutorial.locomotion.04.balance	<color=#62EEFF>Комфорт:</color> комфортнее, но погружение слабее</color>
+
+# en: <color=orange>Turning</color>\n\nThe <color=green>Right Thumbstick</color> is used to turn.
+tutorial.locomotion.05.text	<color=orange>Повороты</color>\n\nПоворачивайся <color=green>правым стиком</color>.
+
+# en: <color=orange>Turning Options</color>\n\nSelect your turning preferences.
+tutorial.locomotion.06.text	<color=orange>Способ поворота</color>\n\nВыбери, как тебе удобнее поворачиваться.
+
+# en: <color=#D9FF36>Comfort:</color> More comfortable</color>
+tutorial.locomotion.06.comfort	<color=#D9FF36>Комфорт:</color> комфортнее</color>
+
+# en: <color=#FFAB00>Comfort:</color> Less comfortable</color>
+tutorial.locomotion.06.immersive	<color=#FFAB00>Комфорт:</color> укачивает сильнее</color>
+
+# en: <color=orange>Tutorial Path</color>\n\nFollow the <color=#B01010>Red Arrows</color> to continue the tutorial.
+tutorial.locomotion.07.text	<color=orange>Маршрут обучения</color>\n\nИди по <color=#B01010>красным стрелкам</color>, чтобы продолжить обучение.
+
+# en: <color=orange>Quick Settings Menu</color>\n\nPress the <color=green>Left Menu Button</color> to open the <color=#45EDFF>Quick Settings Menu</color>. Use this menu to adjust movement and comfort options.
+tutorial.locomotion.08.text	<color=orange>Быстрые настройки</color>\n\nНажми <color=green>левую кнопку меню</color>, чтобы открыть <color=#45EDFF>быстрые настройки</color>. Там настраиваются перемещение и комфорт.
+
+# en: Combat Basics: Melee
+tutorial.combat.basics.melee.01.title	Основы боя: ближний бой
+
+# en: <color=orange>Unholster Weapon</color>\n\nMelee weapons are stored on your waist. Reach down and press <color=green>Grab button</color> near the weapon to unholster.
+tutorial.combat.basics.melee.01.text	<color=orange>Как достать оружие</color>\n\nОружие ближнего боя висит на поясе. Опусти руку к оружию и нажми <color=green>кнопку хвата</color>, чтобы его достать.
+
+# en: <color=orange>Holster Weapon</color>\n\nHolster by releasing <color=green>Grab</color> near your waist. Dropped weapons return to your holster automatically.
+tutorial.combat.basics.melee.02.text	<color=orange>Как убрать оружие</color>\n\nОтпусти <color=green>Хват</color> у пояса, и оружие встанет на место. Если уронишь оружие, оно само вернётся на пояс.
+
+# en: <color=orange>Hack n' Slash</color>\n\nTry performing several swing attacks. A successful hit is determined by your range of movement + force of strike.
+tutorial.combat.basics.melee.03.text	<color=orange>Руби и кромсай</color>\n\nСделай несколько взмахов. Удар засчитывается по размаху и силе движения.
+
+# en: <color=orange>Parry</color>\n\nDefend against enemy melee attacks by performing a Parry. Time your block to open a striking opportunity.
+tutorial.combat.basics.melee.04.text	<color=orange>Парирование</color>\n\nОтбивай удары врага в ближнем бою. Поставь блок вовремя, и враг откроется для ответного удара.
+
+# en: <color=orange>Enemies</color>\n\nDefeating enemies requires landing good hits, timing, and evasion. Your skills will improve over time.
+tutorial.combat.basics.melee.05.text	<color=orange>Враги</color>\n\nЧтобы побеждать, нужны точные удары, чувство момента и умение уворачиваться. С опытом будет получаться всё лучше.
+
+# en: <color=orange>Training</color>\n\nDefeat three enemies in the combat training simulator to continue.
+tutorial.combat.basics.melee.06.text	<color=orange>Тренировка</color>\n\nПобеди трёх врагов в боевом симуляторе, чтобы продолжить.
+
+# en: Combat Basics: Ranged
+tutorial.combat.basics.range.01.title	Основы боя: дальний бой
+
+# en: <color=orange>Unholster Weapon</color>\n\nRanged weapons, shields, and magic staffs are stored on your back. Reach behind your head and press <color=green>Grab button</color> to unholster.
+tutorial.combat.basics.range.01.text	<color=orange>Как достать оружие</color>\n\nОружие дальнего боя, щиты и магические посохи висят за спиной. Заведи руку за голову и нажми <color=green>кнопку хвата</color>, чтобы достать оружие.
+
+# en: <color=orange>Using the Bow</color>\n\nWhile holding the Bow, <color=green>Grab</color> an arrow off your back using your opposite hand. Bring the arrow to the bow to nock, pull back and release. Arrows are unlimited.
+tutorial.combat.basics.range.02.text	<color=orange>Стрельба из лука</color>\n\nДержа лук, свободной рукой <color=green>хватай</color> стрелу из-за спины. Приложи её к тетиве, натяни и отпусти. Стрелы бесконечные.
+
+# en: <color=orange>Throwing the Axe</color>\n\n<color=green>Grab</color> the Axe and perform a throwing motion. Release <color=green>Grab</color> to throw. Axes are useful mid-range weapons when thrown.
+tutorial.combat.basics.range.03.text	<color=orange>Метание топора</color>\n\n<color=green>Возьми</color> топор и замахнись, как для броска. Отпусти <color=green>Хват</color>, чтобы метнуть. Брошенный топор хорош на средней дистанции.
+
+# en: <color=orange>Retrieval</color>\n\nPress <color=green>Grab</color> while aiming your hand at a thrown weapon to retrieve it. Otherwise, thrown weapons will return after some time.
+tutorial.combat.basics.range.04.text	<color=orange>Возврат оружия</color>\n\nНаведи руку на брошенное оружие и нажми <color=green>Хват</color>, чтобы вернуть его. Если этого не сделать, оружие само вернётся чуть позже.
+
+# en: <color=orange>Training</color>\n\nStand on a training platform to begin <color=yellow>Ranged</color> target practice.\n\nScore 100 points on the ranged targets to continue.
+tutorial.combat.basics.range.05.text	<color=orange>Тренировка</color>\n\nВстань на тренировочную платформу, чтобы начать стрельбу по мишеням из оружия <color=yellow>дальнего боя</color>.\n\nНабери 100 очков по мишеням, чтобы продолжить.
+
+# en: Activate Target Practice
+tutorial.combat.basics.range.05.button	Начать стрельбу
+
+# en: Sprint and Jump
+tutorial.sprint.jump.01.title	Бег и прыжки
+
+# en: <color=orange>Sprint</color>\n\nWhile moving, press <color=green>Left Thumbstick</color> down to toggle Sprint.\n\nNote: not available for Blink and Teleport Modes setting.
+tutorial.sprint.jump.01.text	<color=orange>Бег</color>\n\nНа ходу нажми на <color=green>левый стик</color>, чтобы включить или выключить бег.\n\nВ режимах «Скачок» и «Телепорт» бега нет.
+
+# en: <color=orange>Jumping</color>\n\nPress <color=green>A Button</color> to Jump. Perform a longer jump by first sprinting.\n\nNote: not available for Blink and Teleport Modes setting.
+tutorial.sprint.jump.02.text	<color=orange>Прыжок</color>\n\nНажми <color=green>кнопку A</color>, чтобы прыгнуть. С разбега прыжок получается длиннее.\n\nВ режимах «Скачок» и «Телепорт» прыжков нет.
+
+# en: Climbing
+tutorial.climbing.01.title	Лазание
+
+# en: <color=orange>Climbing</color>\n\nGrab the chain and perform a natural climbing motion with your hands to climb.
+tutorial.climbing.01.text	<color=orange>Лазание</color>\n\nХватайся за цепь и перебирай руками, как при обычном подъёме.
+
+# en: <color=orange>Quick Climb / Slide Down</color>\n\nWhile gripped, press and hold the <color=green>A Button</color> and <color=yellow>look up / down</color> to quickly climb / slide down.
+tutorial.climbing.02.text	<color=orange>Быстрый подъём и спуск</color>\n\nДержась за цепь, зажми <color=green>кнопку A</color> и <color=yellow>посмотри вверх или вниз</color>, чтобы быстро подняться или съехать.
+
+# en: <color=orange>Climb The Chain</color>\n\nReach the platform above to continue the tutorial.
+tutorial.climbing.03.text	<color=orange>Заберись по цепи</color>\n\nПоднимись на платформу наверху, чтобы продолжить обучение.
+
+# en: Lower Chain
+tutorial.climbing.03.button	Опустить цепь
+
+# en: Climbing: Dismount
+tutorial.climbing.04.title	Лазание: как слезть
+
+# en: <color=orange>Dismount</color>\n\nPush <color=green>Left/Right Thumbstick</color> forward while aiming your left/right hand at the desired landing position. Release the stick to dismount.
+tutorial.climbing.04.text	<color=orange>Как слезть</color>\n\nНаклони <color=green>левый или правый стик</color> вперёд и наведи ту же руку туда, где хочешь оказаться. Отпусти стик, чтобы спрыгнуть.
+
+# en: Loot and Inventory
+tutorial.inventory.01.title	Добыча и инвентарь
+
+# en: <color=orange>Loot Pulling</color>\n\n<color=yellow>Gold</color> and Inventory Items can be looted from a distance. Aim hand at the item and press <color=green>Grab</color> to pull it to you.
+tutorial.inventory.01.text	<color=orange>Притягивание добычи</color>\n\n<color=yellow>Золото</color> и предметы можно подбирать издалека. Наведи руку на предмет и нажми <color=green>Хват</color>, чтобы притянуть его к себе.
+
+# en: <color=orange>Inventory</color>\n\nBring an item to your chest and release <color=green>Grab</color> to store it in your Inventory.\n\nPress <color=green>Grab</color> near your chest or <color=green>X button</color> to open your Inventory.
+tutorial.inventory.02.text	<color=orange>Инвентарь</color>\n\nПоднеси предмет к груди и отпусти <color=green>Хват</color>, чтобы убрать его в инвентарь.\n\nЧтобы открыть инвентарь, нажми <color=green>Хват</color> у груди или <color=green>кнопку X</color>.
+
+# en: <color=orange>Breakables</color>\n\nSmash barrels and pots to find hidden loot. Beware, some breakables are <color=red>dangerous</color>!
+tutorial.inventory.03.text	<color=orange>Что можно разбить</color>\n\nРазбивай бочки и горшки, в них бывает добыча. Но осторожно: некоторые из них <color=red>опасны</color>!
+
+# en: <color=orange>Health</color>\n\n<color=red>Health</color> remaining and <color=yellow>Gold</color> count are visible on your inner wrists. The lower your health is the more your hands will glow <color=red>red</color>.
+tutorial.inventory.06.text	<color=orange>Здоровье</color>\n\nОстаток <color=red>здоровья</color> и запас <color=yellow>золота</color> видны на внутренней стороне запястий. Чем меньше здоровья, тем сильнее руки светятся <color=red>красным</color>.
+
+# en: <color=orange>Using Potions</color>\n\n<color=green>Grab</color> and pull the lid off to open or press <color=green>Trigger Button</color> to pop it off. Drink to use. Smash a large potion for team sharing.
+tutorial.inventory.04.text	<color=orange>Зелья</color>\n\n<color=green>Возьмись</color> за пробку и выдерни её или выбей <color=green>Курком</color>. Потом выпей. Большое зелье можно разбить, тогда оно подействует на весь отряд.
+
+# en: <color=orange>Using Keys</color>\n\n<color=yellow>Keys</color> open locked doors, gates, and chests. Insert the key into the keyhole and turn to use.
+tutorial.inventory.05.text	<color=orange>Ключи</color>\n\n<color=yellow>Ключи</color> открывают запертые двери, решётки и сундуки. Вставь ключ в скважину и поверни.
+
+# en: <color=orange>Map Device</color>\n\nDuring Dungeon Raids, a Map Device can be found. Press <color=green>Trigger Button</color> to view up close. Drop the Map to project a team-sharing Map.
+tutorial.inventory.07.text	<color=orange>Проектор карты</color>\n\nВ рейдах можно найти проектор карты. Нажми <color=green>Курок</color>, чтобы рассмотреть карту вблизи. Брось проектор на пол, и он покажет карту всему отряду.
+
+# en: <color=orange><color=white>Gems</color> are used to reload <color=#35AD9F>Magic Staff</color> weapons with more power.</color>
+tutorial.hint.gems	<color=orange><color=white>Самоцветы</color> заряжают <color=#35AD9F>магический посох</color> новой силой.</color>
+
+# en: <color=red>Health Potions</color><color=orange> come in small and large varieties. Only large potions can be shared with teammates.</color>
+tutorial.hint.potion	<color=red>Зелья здоровья</color><color=orange> бывают малые и большие. Поделиться с напарниками можно только большим.</color>
+
+# en: <color=orange>Keys</color> open Chests and Locked Doors.</color>\n\n<color=#35AD9F>Skeleton Keys</color> open main paths in dungeons.
+tutorial.hint.keys	<color=orange>Ключи</color> открывают сундуки и запертые двери.</color>\n\n<color=#35AD9F>Ключи-отмычки</color> открывают основной путь по подземелью.
+
+# en: Upgrade Modules
+tutorial.modules.01.title	Модули улучшений
+
+# en: <color=orange>About Modules</color>\n\nUpgrade Modules are found in <color=yellow>Chests</color> throughout the dungeons. As you level up, better Modules will be found.
+tutorial.modules.01.text	<color=orange>О модулях</color>\n\nМодули улучшений лежат в <color=yellow>сундуках</color> по всем подземельям. Чем выше твой уровень, тем лучше модули тебе попадаются.
+
+# en: <color=orange>Weapon Modules</color>\n\nNew weapons come in the form of Weapon Modules. There are <color=yellow>endless, randomly generated weapons</color> to find in the dungeons.
+tutorial.modules.02.text	<color=orange>Модули оружия</color>\n\nНовое оружие приходит в виде модулей оружия. В подземельях тебя ждёт <color=yellow>бесконечное множество случайно созданного оружия</color>.
+
+# en: <color=orange>Avatar Modules</color>\n\nAdditional Avatar Customization options come in the form of Avatar Modules. These are purely cosmetic.
+tutorial.modules.03.text	<color=orange>Модули аватара</color>\n\nНовые детали внешности приходят в виде модулей аватара. Они меняют только внешний вид.
+
+# en: Player Room
+tutorial.playerroom.01.title	Личная комната
+
+# en: <color=orange>Player Room</color>\n\nAll character related upgrades and changes are done in your player room. Take a minute to explore your space.
+tutorial.playerroom.01.text	<color=orange>Личная комната</color>\n\nЗдесь ты улучшаешь и настраиваешь персонажа. Осмотрись, тут всё твоё.
+
+# en: <color=orange>Fabricator</color>\n\nThe Fabricator allows you to craft new <color=yellow>random weapon modules</color> you have found in the dungeons. You can also craft <color=#53FFB8>Potions</color> you have unlocked.
+tutorial.playerroom.02.text	<color=orange>Фабрикатор</color>\n\nФабрикатор создаёт оружие из <color=yellow>случайных модулей оружия</color>, найденных в подземельях. Ещё в нём можно делать открытые тобой <color=#53FFB8>зелья</color>.
+
+# en: <color=orange>Avatar Hologram</color>\n\nThe Avatar Hologram allows you to customize your <color=yellow>Avatar</color>, assign weapon <color=#53FFB8>Loadouts</color>, and apply <color=#53E6FF>Exosuit Upgrades</color>.
+tutorial.playerroom.03.text	<color=orange>Голограмма аватара</color>\n\nЗдесь ты настраиваешь <color=yellow>аватар</color>, собираешь <color=#53FFB8>комплекты</color> оружия и ставишь <color=#53E6FF>улучшения экзокостюма</color>.
+
+# en: <color=orange>Exo Points Station</color>\n\nThe Exo Points Station allows you to spend <color=yellow>Exo Points</color> to unlock <color=#53E6FF>Exo Suit Upgrades.</color> These are useful for surviving the hostile dungeons.
+tutorial.playerroom.04.text	<color=orange>Станция экзо-очков</color>\n\nЗдесь за <color=yellow>экзо-очки</color> открываются <color=#53E6FF>улучшения экзокостюма.</color> Без них в подземельях долго не протянуть.
+
+# en: <color=orange>Player Room</color>\n\nWe will return to this room after completing your first dungeon. Follow the path to the <color=yellow>Dungeon Scanner</color> to continue.
+tutorial.playerroom.05.text	<color=orange>Личная комната</color>\n\nМы вернёмся сюда после первого подземелья. Иди по маршруту к <color=yellow>Сканеру подземелий</color>, чтобы продолжить.
+
+# en: Dungeon Scanner
+tutorial.dungeonscanner.01.title	Сканер подземелий
+
+# en: <color=orange>Dungeon Scanner</color>\n\nThe <color=orange>Dungeon Scanner</color> allows you and your team a way to travel to the countless dungeons the <color=#FFBA00>Recon Drones</color> have scanned.
+tutorial.dungeonscanner.01.text	<color=orange>Сканер подземелий</color>\n\n<color=orange>Сканер подземелий</color> отправляет тебя и твой отряд в любое из бесчисленных подземелий, которые нашли <color=#FFBA00>дроны-разведчики</color>.
+
+# en: <color=orange>First Dungeon</color>\n\nSelect the <color=yellow>Forgotten Tombs</color> dungeon then <color=green>Launch</color> by using the console on the table. This will activate the <color=#00FFFD>Teleporters</color> leading to this dungeon.
+tutorial.dungeonscanner.02.text	<color=orange>Первое подземелье</color>\n\nВыбери подземелье <color=yellow>«Забытые гробницы»</color> и нажми <color=green>«Начать задание»</color> на консоли стола. Так включатся <color=#00FFFD>телепорты</color>, ведущие в это подземелье.
+
+# en: <color=orange>Broken Recon Drone</color>\n\nYour goal is to find the broken <color=#FFBA00>Recon Drone</color> within the dungeon. Repair it to activate its teleport mechanism and return to the <color=orange>Outpost</color>.
+tutorial.dungeonscanner.03.text	<color=orange>Сломанный дрон-разведчик</color>\n\nТвоя цель: найти в подземелье сломанного <color=#FFBA00>дрона-разведчика</color>. Почини его, и он телепортирует тебя обратно на <color=orange>аванпост</color>.
+
+# en: Training Complete
+tutorial.return.01.title	Обучение пройдено
+
+# en: <color=orange>Dungeon Complete</color>\n\nAfter a dungeon run, visit your Player Room to upgrade your character and <color=yellow>Fabricate new Weapons.</color>
+tutorial.return.01.text	<color=orange>Подземелье пройдено</color>\n\nПосле забега загляни в личную комнату: улучши персонажа и <color=yellow>создай новое оружие.</color>
+
+# en: Quest Modes
+tutorial.quests.01.title	Режимы заданий
+
+# en: <color=orange>Dungeon Raid</color>\n\n<color=#56E599>Objective:</color> Find and repair the broken <color=#FFBA00>Recon Drone</color> to return to the <color=orange>Outpost</color>.\n\nExplore the <color=#D79064>Dungeons</color> in search of valuable <color=green>Loot</color> required for your survival.
+tutorial.quests.01.text	<color=orange>Рейд в подземелье</color>\n\n<color=#56E599>Цель:</color> найти и починить сломанного <color=#FFBA00>дрона-разведчика</color>, чтобы вернуться на <color=orange>аванпост</color>.\n\nОбыскивай <color=#D79064>подземелья</color>: без ценной <color=green>добычи</color> тебе не выжить.
+
+# en: <color=#00FFFD>Crystal Hunt</color>\n\n<color=#56E599>Objective:</color> Find the <color=#00FFFD>Cosmic Crystals</color> and use the ancient machine to disperse the <color=#00FFFD>Cosmic Mana</color> towards the dying star.\n\nEach dispersed Crystal will award an <color=green>Exo Point.</color>
+tutorial.quests.02.text	<color=#00FFFD>Охота за кристаллами</color>\n\n<color=#56E599>Цель:</color> найти <color=#00FFFD>космические кристаллы</color> и с помощью древней машины направить <color=#00FFFD>космическую ману</color> к умирающей звезде.\n\nЗа каждый отданный кристалл ты получаешь <color=green>экзо-очко.</color>
+
+# en: <color=green>Soul Harvest</color>\n\n<color=#56E599>Objective:</color> Use the <color=orange>Soul Staff</color> to collect lost souls for the <color=green>Soul Keeper</color> to pass on.\n\nSouls unlock new <color=green>Potions</color> to fabricate.
+tutorial.quests.03.text	<color=green>Жатва душ</color>\n\n<color=#56E599>Цель:</color> собрать <color=orange>посохом душ</color> заблудшие души, чтобы <color=green>Хранитель душ</color> проводил их дальше.\n\nЗа души открываются новые <color=green>зелья</color> для фабрикатора.
+
+# en: <color=orange>Player Level</color>\n\nComplete Quests, collect loot, and defeat hostiles to gain <color=yellow>experience points (XP)</color> and Level UP! \nThe higher your <color=#45EDFF>player level the better the loot rewards</color>. But beware, hostiles also grow stronger. note: <color=green>Max Player level = 60</color>
+tutorial.quests.05.text	<color=orange>Уровень игрока</color>\n\nВыполняй задания, собирай добычу и бей врагов, чтобы получать <color=yellow>очки опыта</color> и расти в уровне! \nЧем выше <color=#45EDFF>уровень, тем лучше добыча</color>. Но и враги становятся сильнее. Учти: <color=green>максимальный уровень игрока 60</color>
+
+# en: You are now ready to explore the <color=#D79064>Dungeons of Eternity</color>.\n\nThe survival of <color=#56E599>Legana</color> depends on your valiant efforts!
+tutorial.quests.04.text	Пора исследовать <color=#D79064>Dungeons of Eternity</color>.\n\nСудьба <color=#56E599>Леганы</color> зависит от твоей отваги!
+
+# en: Complete Tutorial
+tutorial.quests.04.completebutton	Завершить обучение
+
+# en: Welcome to the Outpost, Explorer. Your voyage across the vastness of space has proven successful. Before we begin Basic Training, let us review our mission.
+intro.text.01	Добро пожаловать на аванпост, Исследователь. Твоё путешествие через бескрайний космос прошло успешно. Прежде чем начать базовую подготовку, вспомним, зачем мы здесь.
+
+# en: Legana... our homeworld.
+intro.text.02	Легана... наш родной мир.
+
+# en: Not long ago, the Nova Guild made a haunting discovery: a cataclysmic cosmic event which threatens our very existence.
+intro.text.03	Не так давно Гильдия Новы сделала пугающее открытие: надвигается космическая катастрофа, которая грозит нам гибелью.
+
+# en: A star in a near-by system is approaching supernova. It’s demise means the destruction of our homeworld.
+intro.text.04	Звезда в соседней системе вот-вот станет сверхновой. Её смерть уничтожит наш родной мир.
+
+# en: However, there may be hope.
+intro.text.05	Но надежда ещё есть.
+
+# en: Nova Guild detected high levels of Cosmic Mana emanating from one of the planets orbiting the dying star.
+intro.text.06	Гильдия Новы засекла мощные потоки космической маны с одной из планет, что вращаются вокруг умирающей звезды.
+
+# en: Research teams warped to the surface to investigate the sources of the Cosmic Mana. They discovered ancient machines built to harness this energy to keep the star alive.
+intro.text.07	Исследовательские отряды перенеслись на поверхность, чтобы найти источники космической маны. Они обнаружили древние машины, которые собирают эту энергию и не дают звезде погаснуть.
+
+# en: Unfortunately, we lost communication with Nova Guild once one of the machines was activated.
+intro.text.08	К несчастью, связь с Гильдией Новы оборвалась, едва одну из машин удалось запустить.
+
+# en: Recon Drones were sent to investigate.
+intro.text.09	Вниз отправили дронов-разведчиков.
+
+# en: Scans revealed an interconnected labyrinth of fortresses, tombs, waterways, and caverns beneath the surface of the planet.
+intro.text.10	Сканирование показало: под поверхностью планеты тянется единый лабиринт из крепостей, гробниц, водных каналов и пещер.
+
+# en: There is no beginning or end to these “dungeons”. Because of this, we codenamed the planet “Eternity”.
+intro.text.11	У этих «подземелий» нет ни начала, ни конца. Поэтому мы дали планете кодовое имя «Вечность».
+
+# en: Beware! These dungeons are inhabited by hostile armies and monstrous creatures unlike anything on Legana.
+intro.text.12	Берегись! В подземельях обитают вражеские армии и чудовища, каких на Легане никогда не видели.
+
+# en: Luckily, the weaponry found on this world is quite adept at dispatching the hostiles.
+intro.text.13	К счастью, местное оружие отлично справляется с врагами.
+
+# en: As part of the Star Guild, your mission is to conquer the dungeons and collect resources in order to survive. As you gain experience, make attempts to refuel the dying star by reactivating the ancient machines.
+intro.text.14	Ты в Звёздной гильдии. Твоя задача: покорять подземелья и собирать ресурсы, чтобы выжить. Когда наберёшься опыта, попробуй вернуть к жизни древние машины и снова напитать умирающую звезду.
+
+# en: You will not be alone. More Star Guild Explorers are traveling to Eternity to aid in this effort. Band together with these heroes to survive and save our homeworld!
+intro.text.15	Ты здесь не в одиночку. На Вечность летят и другие Исследователи Звёздной гильдии. Объединись с этими героями, чтобы выжить и спасти наш родной мир!
+
+# en: Basic Training in the ancient ways is required before exploring the Dungeons of Eternity.
+intro.text.16	Прежде чем идти в подземелья Вечности, нужно пройти базовую подготовку и освоить древние приёмы.
+
+# en: Continue to the Combat Training area to begin.
+intro.text.17	Пройди в зону боевой подготовки, чтобы начать.
+
+# en: Congratulations, Explorer. You have done the impossible.
+vo.ai.rollover.first.01	Поздравляю, Исследователь. Тебе удалось невозможное.
+
+# en: Because of your efforts, the star still burns... and the people of Legana still have hope.
+vo.ai.rollover.first.02	Благодаря тебе звезда всё ещё горит... а у народа Леганы всё ещё есть надежда.
+
+# en: You have survived the endless trials of Eternity, battled the undead within its dangerous dungeons, and saved countless fellow explorers along the way.
+vo.ai.rollover.first.03	Позади бесконечные испытания Вечности, битвы с нежитью в её опасных подземельях и множество спасённых по пути исследователей.
+
+# en: Your name will be remembered—etched into our history as one of the few who stood against oblivion. You are a legend.
+vo.ai.rollover.first.05	Твоё имя запомнят. Оно войдёт в нашу историю как имя одного из немногих, кто встал на пути забвения. Ты легенда.
+
+# en: For your courage, resilience, and unwavering commitment, you are hereby promoted to Nova Guild.
+vo.ai.rollover.first.06	За отвагу, стойкость и верность делу тебя принимают в Гильдию Новы.
+
+# en: This prestigious honor is reserved for those who lead, protect, and carry the weight of our survival on their shoulders.
+vo.ai.rollover.first.07	Этой чести удостаиваются лишь те, кто ведёт за собой, защищает других и несёт на плечах груз нашего выживания.
+
+# en: New Explorers will continue to arrive on Eternity, and your leadership will be crucial to their success.
+vo.ai.rollover.first.08	На Вечность будут прибывать новые Исследователи, и без твоего лидерства им не справиться.
+
+# en: The future of Legana is in your hands
+vo.ai.rollover.first.09	Будущее Леганы в твоих руках
+
+# en: Come back to this station when you have leveled up.
+vo.ai.rollover.comeback.01	Возвращайся к этой станции, когда повысишь уровень.
+
+# en: Explorer, you have once again proven your strength and perseverance.
+vo.ai.rollover.second.01	Исследователь, ты снова показываешь силу и упорство.
+
+# en: The Dungeons of Eternity grow ever more dangerous—and still, you endure.
+vo.ai.rollover.second.02	Подземелья Вечности становятся всё опаснее, но ты держишься.
+
+# en: In recognition of your continued leadership, you have been granted access to a Mythic Weapon.
+vo.ai.rollover.second.03	В знак признания твоего лидерства тебе открыт доступ к Мифическому оружию.
+
+# en: These relics, forged in a forgotten age, are bound to the raw power of Cosmic Mana.
+vo.ai.rollover.second.04	Эти реликвии выкованы в забытую эпоху и связаны с чистой силой космической маны.
+
+# en: Each one carries unique attributes—crafted to aid you in battle and survival.
+vo.ai.rollover.second.05	У каждой свои особые свойства, созданные, чтобы помогать тебе в бою и выживании.
+
+# en: Their myths are ancient. Their power, legendary. And now, their story becomes yours.
+vo.ai.rollover.second.06	Их мифы древние. Их сила легендарна. И теперь их история станет твоей.
+
+# en: You must choose—but choose wisely, Explorer.
+vo.ai.rollover.second.07	Выбирай. Но выбирай мудро, Исследователь.
+
+# en: The fate of Legana rests in your hands!
+vo.ai.rollover.second.08	Судьба Леганы в твоих руках!
+
+# en: <color=orange>Continuous Mode</color>\n\nThe <color=green><sprite name="ps_leftstick" tint></color> is used to smoothly walk around.
+tutorial.locomotion.02.psvr2.text	<color=orange>Плавное перемещение</color>\n\nХоди с помощью <color=green><sprite name="ps_leftstick" tint></color>.
+
+# en: <color=orange>Blink and Teleport Modes</color>\n\nThe <color=green><sprite name="ps_leftstick" tint></color> is used to point to your destination and released to move.  Blink mode includes a quick fade.
+tutorial.locomotion.03.psvr2.text	<color=orange>Скачок и телепорт</color>\n\nНаклони <color=green><sprite name="ps_leftstick" tint></color>, укажи точку и отпусти стик, чтобы переместиться. При скачке экран на миг затемняется.
+
+# en: <color=orange>Turning</color>\n\nThe <color=green><sprite name="ps_rightstick" tint></color> is used to turn.
+tutorial.locomotion.05.psvr2.text	<color=orange>Повороты</color>\n\nПоворачивайся с помощью <color=green><sprite name="ps_rightstick" tint></color>.
+
+# en: <color=orange>Quick Settings Menu</color>\n\nPress the <color=green><sprite name="ps_options" tint></color> to open the <color=#45EDFF>Quick Settings Menu</color>. Use this menu to adjust movement and comfort options.
+tutorial.locomotion.08.psvr2.text	<color=orange>Быстрые настройки</color>\n\nНажми <color=green><sprite name="ps_options" tint></color>, чтобы открыть <color=#45EDFF>быстрые настройки</color>. Там настраиваются перемещение и комфорт.
+
+# en: <color=orange>Sprint</color>\n\nWhile moving, press <color=green><sprite name="ps_leftstick" tint></color> down to toggle Sprint.\n\nNote: not available for Blink and Teleport Modes setting.
+tutorial.sprint.jump.01.psvr2.text	<color=orange>Бег</color>\n\nНа ходу нажми на <color=green><sprite name="ps_leftstick" tint></color>, чтобы включить или выключить бег.\n\nВ режимах «Скачок» и «Телепорт» бега нет.
+
+# en: <color=orange>Jumping</color>\n\nPress <color=green><sprite name="ps_cross" tint></color> to Jump. Perform a longer jump by first sprinting.\n\nNote: not available for Blink and Teleport Modes setting.
+tutorial.sprint.jump.02.psvr2.text	<color=orange>Прыжок</color>\n\nНажми <color=green><sprite name="ps_cross" tint></color>, чтобы прыгнуть. С разбега прыжок получается длиннее.\n\nВ режимах «Скачок» и «Телепорт» прыжков нет.
+
+# en: <color=orange>Quick Climb / Slide Down</color>\n\nWhile gripped, press and hold the <color=green><sprite name="ps_cross" tint></color> and <color=yellow>look up / down</color> to quickly climb / slide down.
+tutorial.climbing.02.psvr2.text	<color=orange>Быстрый подъём и спуск</color>\n\nДержась за цепь, зажми <color=green><sprite name="ps_cross" tint></color> и <color=yellow>посмотри вверх или вниз</color>, чтобы быстро подняться или съехать.
+
+# en: <color=orange>Dismount</color>\n\nPush <color=green><sprite name="ps_leftstick" tint> </color>/ <color=green><sprite name="ps_rightstick" tint></color> stick forward while aiming your left/right hand at the desired landing position. Release the stick to dismount.
+tutorial.climbing.04.psvr2.text	<color=orange>Как слезть</color>\n\nНаклони <color=green><sprite name="ps_leftstick" tint> </color>/ <color=green><sprite name="ps_rightstick" tint></color> вперёд и наведи ту же руку туда, где хочешь оказаться. Отпусти стик, чтобы спрыгнуть.
+
+# en: <color=orange>Loot Pulling</color>\n\n<color=yellow>Gold</color> and Inventory Items can be looted from a distance. Aim hand at the item and press <color=green><sprite name="ps_l2" tint></color> or <color=green><sprite name="ps_r2" tint></color> to pull it to you.
+tutorial.inventory.01.psvr2.text	<color=orange>Притягивание добычи</color>\n\n<color=yellow>Золото</color> и предметы можно подбирать издалека. Наведи руку на предмет и нажми <color=green><sprite name="ps_l2" tint></color> или <color=green><sprite name="ps_r2" tint></color>, чтобы притянуть его к себе.
+
+# en: <color=orange>Inventory</color>\n\nBring an item to your chest and release <color=green>Grab</color> to store it in your Inventory.\n\nPress <color=green>Grab</color> near your chest or <color=green><sprite name="ps_square" tint></color> to open your Inventory.
+tutorial.inventory.02.psvr2.text	<color=orange>Инвентарь</color>\n\nПоднеси предмет к груди и отпусти <color=green>Хват</color>, чтобы убрать его в инвентарь.\n\nЧтобы открыть инвентарь, нажми <color=green>Хват</color> у груди или <color=green><sprite name="ps_square" tint></color>.
+
+# en: <color=orange>Using Potions</color>\n\n<color=green>Grab</color> and pull the lid off to open or press <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color> to pop it off. Drink to use. Smash a large potion for team sharing.
+tutorial.inventory.04.psvr2.text	<color=orange>Зелья</color>\n\n<color=green>Возьмись</color> за пробку и выдерни её или выбей, нажав <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color>. Потом выпей. Большое зелье можно разбить, тогда оно подействует на весь отряд.
+
+# en: <color=orange>Map Device</color>\n\nDuring Dungeon Raids, a Map Device can be found. Press <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color> to view up close. Drop the Map to project a team-sharing Map.
+tutorial.inventory.07.psvr2.text	<color=orange>Проектор карты</color>\n\nВ рейдах можно найти проектор карты. Нажми <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color>, чтобы рассмотреть карту вблизи. Брось проектор на пол, и он покажет карту всему отряду.
+
+# en: <color=orange>Unholster Weapon</color>\n\nMelee weapons are stored on your waist. Reach down and press <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color> near the weapon to unholster.
+tutorial.combat.basics.melee.01.psvr2.text	<color=orange>Как достать оружие</color>\n\nОружие ближнего боя висит на поясе. Опусти руку к оружию и нажми <color=green><sprite name="ps_l2" tint></color> / <color=green><sprite name="ps_r2" tint></color>, чтобы его достать.
+
+# en: <color=orange>Holster Weapon</color>\n\nHolster by releasing <color=green><sprite name="ps_l2" tint></color> or <color=green><sprite name="ps_r2" tint></color> near your waist. Dropped weapons return to your holster automatically.
+tutorial.combat.basics.melee.02.psvr2.text	<color=orange>Как убрать оружие</color>\n\nОтпусти <color=green><sprite name="ps_l2" tint></color> или <color=green><sprite name="ps_r2" tint></color> у пояса, и оружие встанет на место. Если уронишь оружие, оно само вернётся на пояс.
+
+# en: <color=orange>Unholster Weapon</color>\n\nRanged weapons, shields, and magic staffs are stored on your back. Reach behind your head and press <color=green><sprite name="ps_l2" tint></color> or <color=green><sprite name="ps_r2" tint></color> to unholster.
+tutorial.combat.basics.range.01.psvr2.text	<color=orange>Как достать оружие</color>\n\nОружие дальнего боя, щиты и магические посохи висят за спиной. Заведи руку за голову и нажми <color=green><sprite name="ps_l2" tint></color> или <color=green><sprite name="ps_r2" tint></color>, чтобы достать оружие.
+
+# en: <color=orange>Throwing the Axe</color>\n\n<color=green>Grab</color> the Axe and perform a throwing motion. Release <color=green><sprite name="ps_l2" tint></color> or <color=green><sprite name="ps_r2" tint></color> to throw. Axes are useful mid-range weapons when thrown.
+tutorial.combat.basics.range.03.psvr2.text	<color=orange>Метание топора</color>\n\n<color=green>Возьми</color> топор и замахнись, как для броска. Отпусти <color=green><sprite name="ps_l2" tint></color> или <color=green><sprite name="ps_r2" tint></color>, чтобы метнуть. Брошенный топор хорош на средней дистанции.
+
+# en: <color=orange>Retrieval</color>\n\nPress <color=green><sprite name="ps_l2" tint></color> or <color=green><sprite name="ps_r2" tint></color> while aiming your hand at a thrown weapon to retrieve it. Otherwise, thrown weapons will return after some time.
+tutorial.combat.basics.range.04.psvr2.text	<color=orange>Возврат оружия</color>\n\nНаведи руку на брошенное оружие и нажми <color=green><sprite name="ps_l2" tint></color> или <color=green><sprite name="ps_r2" tint></color>, чтобы вернуть его. Если этого не сделать, оружие само вернётся чуть позже.
+
+# en: <color=orange>Quick Settings Menu</color>\n\nPress the <color=green>Y Button</color> to open the <color=#45EDFF>Quick Settings Menu</color>. Use this menu to adjust movement and comfort options.
+tutorial.locomotion.08.pcvr.text	<color=orange>Быстрые настройки</color>\n\nНажми <color=green>кнопку Y</color>, чтобы открыть <color=#45EDFF>быстрые настройки</color>. Там настраиваются перемещение и комфорт.
+
+# en: New Game Mode
+tutorial.quests.06.title	Новый режим
+
+# en: <color=#6496FF>Tomb Extraction</color>\n\n<color=#56E599>Objective:</color> Explore dark crypts in search of powerful <color=orange>Rings</color> and other Loot. Make it out alive to keep your spoils! Collect <#2BD1FF>Crypt Runes</color> in Dungeon Raid to unlock more Crypts to explore. 
+tutorial.quests.06.text	<color=#6496FF>Расхищение гробниц</color>\n\n<color=#56E599>Цель:</color> обыскать тёмные склепы и найти могучие <color=orange>кольца</color> и другую добычу. Добыча останется у тебя, только если выберешься! Собирай <#2BD1FF>руны склепов</color> в рейдах, чтобы открывать новые склепы. 

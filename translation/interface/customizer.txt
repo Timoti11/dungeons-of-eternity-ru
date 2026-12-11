@@ -1,0 +1,305 @@
+# Настройка аватара и комплектов
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Empty
+ui.customizer.empty	Пусто
+
+# en: <color=green><sup> Equipped</sup></color>
+ui.customizer.equipped	<color=green><sup> Экипировано</sup></color>
+
+# en: Avatar
+ui.customizer.avatarbutton	Аватар
+
+# en: Avatar Customization
+ui.customizer.avatarheader	Настройка аватара
+
+# en: Head | Face
+ui.customizer.headbutton	Голова | Лицо
+
+# en: Click to change your avatar's Head and Face
+ui.customizer.headbutton.tooltip	Нажми, чтобы изменить голову и лицо аватара
+
+# en: Face
+ui.customizer.face	Лицо
+
+# en: Click to change your avatar's Face Shape
+ui.customizer.face.tooltip	Нажми, чтобы изменить форму лица аватара
+
+# en: Eye Color
+ui.customizer.eyecolor	Цвет глаз
+
+# en: Click to change your avatar's Eye Color
+ui.customizer.eyecolor.tooltip	Нажми, чтобы изменить цвет глаз аватара
+
+# en: Teeth
+ui.customizer.teeth	Зубы
+
+# en: Click to change your avatar's Teeth
+ui.customizer.teeth.tooltip	Нажми, чтобы изменить зубы аватара
+
+# en: Headwear
+ui.customizer.headwear	Головной убор
+
+# en: Click to change your avatar's Headwear
+ui.customizer.headwear.tooltip	Нажми, чтобы изменить головной убор аватара
+
+# en: Hair Color
+ui.customizer.haircolor	Цвет волос
+
+# en: Click to change your avatar's Hair Color
+ui.customizer.haircolor.tooltip	Нажми, чтобы изменить цвет волос аватара
+
+# en: Beard
+ui.customizer.beard	Борода
+
+# en: Click to change your avatar's Beard
+ui.customizer.beard.tooltip	Нажми, чтобы изменить бороду аватара
+
+# en: Armor
+ui.customizer.torso	Броня
+
+# en: Click to change your avatar's Armor
+ui.customizer.torso.tooltip	Нажми, чтобы изменить броню аватара
+
+# en: Accessories
+ui.customizer.accessories	Аксессуары
+
+# en: Click to change your avatar's Accessories
+ui.customizer.accessories.tooltip	Нажми, чтобы изменить аксессуары аватара
+
+# en: Pants
+ui.customizer.legs	Штаны
+
+# en: Click to change your avatar's Pants
+ui.customizer.legs.tooltip	Нажми, чтобы изменить штаны аватара
+
+# en: Skin Color
+ui.customizer.skincolor	Цвет кожи
+
+# en: Click to change your avatar's Skin Color
+ui.customizer.skincolor.tooltip	Нажми, чтобы изменить цвет кожи аватара
+
+# en: Accent Color
+ui.customizer.accentcolor	Цвет отделки
+
+# en: Click to change your avatar's Accent Color
+ui.customizer.accentcolor.tooltip	Нажми, чтобы изменить цвет отделки аватара
+
+# en: Hands
+ui.customizer.hands	Руки
+
+# en: Click to change your avatar's Hands
+ui.customizer.hands.tooltip	Нажми, чтобы изменить руки аватара
+
+# en: Boots
+ui.customizer.boots	Обувь
+
+# en: Click to change your avatar's Boots
+ui.customizer.boots.tooltip	Нажми, чтобы изменить обувь аватара
+
+# en: Loadouts
+ui.customizer.loadout	Комплекты
+
+# en: Loadout I
+ui.customizer.loadouti	Комплект I
+
+# en: Click to equip and modify Loadout I
+ui.customizer.loadouti.tooltip	Нажми, чтобы выбрать и настроить комплект I
+
+# en: Loadout II
+ui.customizer.loadoutii	Комплект II
+
+# en: Click to equip and modify Loadout II
+ui.customizer.loadoutii.tooltip	Нажми, чтобы выбрать и настроить комплект II
+
+# en: Loadout III
+ui.customizer.loadoutiii	Комплект III
+
+# en: Click to equip and modify Loadout III
+ui.customizer.loadoutiii.tooltip	Нажми, чтобы выбрать и настроить комплект III
+
+# en: Left Sidearm
+ui.customizer.left	Оружие слева
+
+# en: Click to equip a Left Hand Sidearm
+ui.customizer.left.tooltip	Нажми, чтобы повесить оружие на пояс слева
+
+# en: Right Sidearm
+ui.customizer.right	Оружие справа
+
+# en: Click to equip a Right Hand Sidearm
+ui.customizer.right.tooltip	Нажми, чтобы повесить оружие на пояс справа
+
+# en:   {0} <color={2}>{1}</color>Damage\n
+ui.customizer.damage	  {0} <color={2}>{1}</color>урона\n
+
+# en: Exosuit
+ui.customizer.exosuitbutton	Экзокостюм
+
+# en: Exosuit Customization
+ui.customizer.exosuitheader	Настройка экзокостюма
+
+# en: Mind Perk
+ui.customizer.mindperk	Перк разума
+
+# en: Click to change your Exosuit's Mind Perk
+ui.customizer.mindperk.tooltip	Нажми, чтобы сменить перк разума экзокостюма
+
+# en: Arms Perk
+ui.customizer.armsperk	Перк рук
+
+# en: Click to change your Exosuit's Arms Perk
+ui.customizer.armsperk.tooltip	Нажми, чтобы сменить перк рук экзокостюма
+
+# en: Legs Perk
+ui.customizer.legsperk	Перк ног
+
+# en: Click to change your Exosuit's Legs Perk
+ui.customizer.legsperk.tooltip	Нажми, чтобы сменить перк ног экзокостюма
+
+# en: Chest Perk
+ui.customizer.chestperk	Перк торса
+
+# en: Click to change your Exosuit's Chest Perk
+ui.customizer.chestperk.tooltip	Нажми, чтобы сменить перк торса экзокостюма
+
+# en: Available
+ui.customizer.list.header	Доступно
+
+# en: {0} of {1}
+ui.customizer.list.paging	{0} из {1}
+
+# en: Item Stats
+ui.customizer.stats.header	Характеристики
+
+# en: Salvage Value: +{0} <size=120%><sprite=13>
+ui.customizer.stats.salvage	За разбор: +{0} <size=120%><sprite=13>
+
+# en: Fire
+ui.customizer.fire	огненного
+
+# en: Ice
+ui.customizer.ice	ледяного
+
+# en: Poison
+ui.customizer.poison	ядовитого
+
+# en: Capes
+ui.customizer.capes	Плащи
+
+# en: Click to change your avatar's Cape
+ui.customizer.capes.tooltip	Нажми, чтобы изменить плащ аватара
+
+# en: Victory Move
+ui.customizer.victorymove	Победный жест
+
+# en: Click to change your avatar's Victory Move
+ui.customizer.victorymove.tooltip	Нажми, чтобы изменить победный жест аватара
+
+# en: Thumbnail Expression
+ui.customizer.loadface	Выражение на портрете
+
+# en: Click to change your avatar's Thumbnail Expression
+ui.customizer.loadface.tooltip	Нажми, чтобы изменить выражение лица на портрете
+
+# en: Thumbnail Color
+ui.customizer.loadcolor	Цвет портрета
+
+# en: Click to change your avatar's Thumbnail Color
+ui.customizer.loadcolor.tooltip	Нажми, чтобы изменить цвет портрета
+
+# en: Flair
+ui.customizer.flairbutton	Стиль
+
+# en: Flair Customization
+ui.customizer.flairheader	Настройка стиля
+
+# en: Item Info
+ui.customizer.info.header	Сведения о предмете
+
+# en: Unequip
+ui.customizer.unequip	Снять
+
+# en: Facewear
+ui.customizer.facewear	Очки и маски
+
+# en: Click to change your avatar's Facewear
+ui.customizer.facewear.tooltip	Нажми, чтобы изменить очки или маску аватара
+
+# en: Shield
+ui.customizer.shield	Щит
+
+# en: Click to equip a Shield
+ui.customizer.shield.tooltip	Нажми, чтобы экипировать щит
+
+# en: Back Weapon
+ui.customizer.back	Оружие за спиной
+
+# en: Click to equip a Back Weapon
+ui.customizer.back.tooltip	Нажми, чтобы повесить оружие за спину
+
+# en: Press and hold to swap this character's gender
+ui.customizer.swapgender.tooltip	Зажми, чтобы сменить пол этого персонажа
+
+# en: Press and hold to delete this character
+ui.customizer.deletecharacter.tooltip	Зажми, чтобы удалить этого персонажа
+
+# en: Click to switch shield position
+ui.customizer.shield.swap.tooltip	Нажми, чтобы сменить положение щита
+
+# en: Click to change your avatar's appearance
+ui.customizer.walkup.avatar.tooltip	Нажми, чтобы изменить внешность аватара
+
+# en: Click to change your avatar's loadouts
+ui.customizer.walkup.loadouts.tooltip	Нажми, чтобы настроить комплекты оружия
+
+# en: Click to change your avatar's exosuit perks
+ui.customizer.walkup.exosuit.tooltip	Нажми, чтобы сменить перки экзокостюма
+
+# en: Click to change your avatar's flair
+ui.customizer.walkup.flair.tooltip	Нажми, чтобы настроить стиль аватара
+
+# en: Click to remove this weapon from your loadout
+ui.customizer.unequip.tooltip	Нажми, чтобы убрать это оружие из комплекта
+
+# en: Left Ring
+ui.customizer.leftring	Левое кольцо
+
+# en: Right Ring
+ui.customizer.rightring	Правое кольцо
+
+# en: Click to equip a Left Hand Ring
+ui.customizer.leftring.tooltip	Нажми, чтобы надеть кольцо на левую руку
+
+# en: Click to equip a Right Hand Ring
+ui.customizer.rightring.tooltip	Нажми, чтобы надеть кольцо на правую руку
+
+# en: Weapon Type
+ui.customizer.sort.default	Тип оружия
+
+# en: Recent
+ui.customizer.sort.recent	Новые
+
+# en: Damage
+ui.customizer.sort.damage	Урон
+
+# en: Element
+ui.customizer.sort.element	Стихия
+
+# en: Rarity
+ui.customizer.sort.rarity	Редкость
+
+# en: Tier
+ui.customizer.sort.tier	Ранг
+
+# en: Power
+ui.customizer.sort.ringpower	Сила
+
+# en: High - Low
+ui.customizer.sort.highlow	По убыванию
+
+# en: Low - High
+ui.customizer.sort.lowhigh	По возрастанию

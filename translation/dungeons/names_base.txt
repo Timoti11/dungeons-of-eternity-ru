@@ -1,0 +1,236 @@
+# Генератор названий подземелий: существительные
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Abyss
+dungeon.base.abyss	Пропасть
+
+# en: Asylum
+dungeon.base.asylum	Лечебница
+
+# en: Cataclysm
+dungeon.base.cataclysm	Катаклизм
+
+# en: Catastrophe
+dungeon.base.catastrophe	Катастрофа
+
+# en: Caverns
+dungeon.base.caverns	Пещеры
+
+# en: Chambers
+dungeon.base.chambers	Покои
+
+# en: Chasms
+dungeon.base.chasms	Ущелья
+
+# en: Citadel
+dungeon.base.citadel	Цитадель
+
+# en: Crypts
+dungeon.base.crypts	Склепы
+
+# en: Depths
+dungeon.base.depths	Глубины
+
+# en: Domain
+dungeon.base.domain	Владения
+
+# en: Dungeon
+dungeon.base.dungeon	Подземелье
+
+# en: Enclave
+dungeon.base.enclave	Анклав
+
+# en: Forge
+dungeon.base.forge	Кузня
+
+# en: Gallows
+dungeon.base.gallows	Виселица
+
+# en: Halls
+dungeon.base.halls	Чертоги
+
+# en: Labyrinth
+dungeon.base.labryinth	Лабиринт
+
+# en: Lair
+dungeon.base.lair	Логово
+
+# en: Maze
+dungeon.base.maze	Закоулки
+
+# en: Morass
+dungeon.base.morass	Болото
+
+# en: Nexus
+dungeon.base.nexus	Средоточие
+
+# en: Sanctum
+dungeon.base.sanctum	Святилище
+
+# en: Tombs
+dungeon.base.tombs	Гробницы
+
+# en: Tunnels
+dungeon.base.tunnels	Туннели
+
+# en: Vaults
+dungeon.base.vaults	Своды
+
+# en: Catacombs
+dungeon.base.catacombs	Катакомбы
+
+# en: Barrows
+dungeon.base.barrows	Курганы
+
+# en: Bastion
+dungeon.base.bastion	Бастион
+
+# en: Cellars
+dungeon.base.cellars	Погреба
+
+# en: Cloister
+dungeon.base.cloister	Монастырь
+
+# en: Deeps
+dungeon.base.deeps	Пучины
+
+# en: Dominion
+dungeon.base.dominion	Вотчина
+
+# en: Galleries
+dungeon.base.galleries	Галереи
+
+# en: Gauntlet
+dungeon.base.gauntlet	Испытание
+
+# en: Grotto
+dungeon.base.grotto	Грот
+
+# en: Hollows
+dungeon.base.hollows	Впадины
+
+# en: Keep
+dungeon.base.keep	Донжон
+
+# en: Oubliette
+dungeon.base.oubliette	Каменный Мешок
+
+# en: Passages
+dungeon.base.passages	Ходы
+
+# en: Pits
+dungeon.base.pits	Ямы
+
+# en: Redoubt
+dungeon.base.redoubt	Редут
+
+# en: Ruins
+dungeon.base.ruins	Руины
+
+# en: Sepulcher
+dungeon.base.sepulcher	Усыпальница
+
+# en: Stronghold
+dungeon.base.stronghold	Твердыня
+
+# en: Undercroft
+dungeon.base.undercroft	Крипта
+
+# en: Burrows
+dungeon.base.underworld.burrows	Норы
+
+# en: Nests
+dungeon.base.underworld.nests	Гнёзда
+
+# en: Webworks
+dungeon.base.underworld.webworks	Тенёта
+
+# en: Dunes
+dungeon.base.sandstorm.dunes	Дюны
+
+# en: Hives
+dungeon.base.sandstorm.hives	Ульи
+
+# en: Oasis
+dungeon.base.sandstorm.oasis	Оазис
+
+# en: Pyramid
+dungeon.base.sandstorm.pyramid	Пирамида
+
+# en: Sandpits
+dungeon.base.sandstorm.sandpits	Пески
+
+# en: Ziggurat
+dungeon.base.sandstorm.ziggurat	Зиккурат
+
+# en: Bog
+dungeon.base.vilehalls.bog	Топь
+
+# en: Cesspits
+dungeon.base.vilehalls.cesspits	Клоаки
+
+# en: Mire
+dungeon.base.vilehalls.mire	Трясина
+
+# en: Sewers
+dungeon.base.vilehalls.sewers	Стоки
+
+# en: Sump
+dungeon.base.vilehalls.sump	Отстойник
+
+# en: Anvil
+dungeon.base.lavaforge.anvil	Наковальня
+
+# en: Caldera
+dungeon.base.lavaforge.caldera	Кальдера
+
+# en: Crucible
+dungeon.base.lavaforge.crucible	Горнило
+
+# en: Foundry
+dungeon.base.lavaforge.foundry	Литейная
+
+# en: Furnace
+dungeon.base.lavaforge.furnace	Печь
+
+# en: Inferno
+dungeon.base.lavaforge.inferno	Пекло
+
+# en: Kiln
+dungeon.base.lavaforge.kiln	Горн
+
+# en: Smeltery
+dungeon.base.lavaforge.smeltery	Плавильня
+
+# en: Boneyard
+dungeon.base.crypts.boneyard	Кладбище
+
+# en: Mausoleum
+dungeon.base.crypts.mausoleum	Мавзолей
+
+# en: Necropolis
+dungeon.base.crypts.necropolis	Некрополь
+
+# en: Ossuary
+dungeon.base.crypts.ossuary	Оссуарий
+
+# en: Reliquary
+dungeon.base.crypts.reliquary	Реликварий
+
+# en: Crevasse
+dungeon.base.frostbound.crevasse	Расселина
+
+# en: Glacier
+dungeon.base.frostbound.glacier	Ледник
+
+# en: Tundra
+dungeon.base.frostbound.tundra	Тундра
+
+# en: Cairns
+dungeon.base.stormgrave.cairns	Кайрны
+
+# en: Maelstrom
+dungeon.base.stormgrave.maelstrom	Водоворот

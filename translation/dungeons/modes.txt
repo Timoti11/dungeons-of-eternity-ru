@@ -1,0 +1,533 @@
+# Сканер подземелий, режимы, ловушки, песочница, враги
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Scanner Locked....
+dungeonscanner.locked	Сканер заблокирован...
+
+# en: Launch Mission
+dungeonscanner.launch	Начать задание
+
+# en: ..Mission Selected..
+dungeonscanner.selected	..Задание выбрано..
+
+# en: Deselect current mission to select another realm
+dungeonscanner.deselect.prompt	Сними выбор с задания, чтобы выбрать другой мир
+
+# en: Easiest
+dungeonscanner.easiest	Легче всего
+
+# en: Recommended
+dungeonscanner.recommended	Рекомендуется
+
+# en: Hardest
+dungeonscanner.hardest	Сложнее всего
+
+# en: Select Difficulty
+dungeonscanner.difficulty.prompt	Выбери сложность
+
+# en:  <color=yellow><size=120%><sup>Tutorial</sup></size></color>
+dungeonscanner.tutorialtag	 <color=yellow><size=120%><sup>Обучение</sup></size></color>
+
+# en: Tutorial Selected
+dungeonscanner.tutorialselecteled	Выбрано обучение
+
+# en: Select Realm
+dungeonscanner.realm.prompt	Выбери мир
+
+# en: Dungeons Update in {0}
+dungeonscanner.refresh	Новые подземелья через {0}
+
+# en: ..Waiting For Host..\n\nHost's selected mission\nwill be launched
+dungeonscanner.remote.tooltip	..Ждём хоста..\n\nЗапустится задание,\nкоторое выбрал хост
+
+# en: Difficulty Tier {0}
+dungeonscanner.difficulty	Ранг сложности {0}
+
+# en: Difficulty Tier 1
+dungeonscanner.difficulty.1	Ранг сложности 1
+
+# en: Difficulty Tier 2
+dungeonscanner.difficulty.2	Ранг сложности 2
+
+# en: Difficulty Tier 3
+dungeonscanner.difficulty.3	Ранг сложности 3
+
+# en: Difficulty Tier 4
+dungeonscanner.difficulty.4	Ранг сложности 4
+
+# en: Difficulty Tier 5
+dungeonscanner.difficulty.5	Ранг сложности 5
+
+# en: Difficulty Tier 6
+dungeonscanner.difficulty.6	Ранг сложности 6
+
+# en: Difficulty Tier 7
+dungeonscanner.difficulty.7	Ранг сложности 7
+
+# en: Ready to Launch
+dungeonscanner.launch.prompt	Готово к запуску
+
+# en: Abort Mission
+dungeonscanner.abort	Отменить задание
+
+# en: First Dungeon
+dungeonscanner.first	Первое подземелье
+
+# en: Select <color=white>Forgotten Tombs</color>\nto continue the tutorial
+dungeonscanner.tutorial.prompt	Выбери <color=white>«Забытые гробницы»</color>,\nчтобы продолжить обучение
+
+# en: Countdown\n
+dungeonscanner.countdown	Обратный отсчёт\n
+
+# en: Destination Locked\n{0}\n{1}
+dungeonscanner.teleporter.info	Пункт назначения задан\n{0}\n{1}
+
+# en: Waiting for data...
+dungeonscanner.teleporter.waiting	Получение данных...
+
+# en: Waiting...
+dungeonscanner.waiting	Ожидание...
+
+# en: Teleporting...
+dungeonscanner.teleporting	Телепортация...
+
+# en: {0} was crushed!
+traps.crusher.crushed	{0} попадает под пресс!
+
+# en: {0} was pulverized!
+traps.crusher.pulverized	{0} в лепёшку!
+
+# en: {0} was mashed!
+traps.crusher.mashed	{0} идёт на пюре!
+
+# en: {0} was sliced and diced!
+traps.beam.sliced	{0} идёт на нарезку!
+
+# en: {0} was perforated!
+traps.beam.perforated	{0} теперь как решето!
+
+# en: {0} was melted!
+traps.beam.melted	{0} плавится!
+
+# en: 
+traps.beam.scorched	
+
+# en: 1st Crystal Drained
+crystalhunt.drained.1	Первый кристалл осушён
+
+# en: 2nd Crystal Drained
+crystalhunt.drained.2	Второй кристалл осушён
+
+# en: All Crystals Drained!
+crystalhunt.drained.3	Все кристаллы осушены!
+
+# en: "Excellent!"
+soulkeeper.success.1	«Превосходно!»
+
+# en: "I shall pass these souls to the next plane…"
+soulkeeper.success.2	«Я переправлю эти души в иной мир...»
+
+# en: "Here is your reward!"
+soulkeeper.success.3	«Вот твоя награда!»
+
+# en: "Pitiful. "
+soulkeeper.failure.1	«Жалкое зрелище.»
+
+# en: "I’ll pass along the souls you managed to collect…"
+soulkeeper.failure.2	«Я передам дальше те души, что тебе удалось собрать...»
+
+# en: "A small reward for your efforts!"
+soulkeeper.failure.3	«Скромная награда за твои старания!»
+
+# en: "You give up too easily. "
+soulkeeper.forfeit.1	«Слишком легко ты сдаёшься.»
+
+# en: "No reward. Be gone!"
+soulkeeper.forfeit.2	«Награды не будет. Прочь!»
+
+# en: "Use the Soul Staff to harvest souls from the enemies."
+soulharvest.wave1.1	«Вытягивай из врагов души посохом душ.»
+
+# en: "This well shall be their final resting place!"
+soulharvest.wave1.2	«Этот колодец станет их последним пристанищем!»
+
+# en: "The well thirsts for more souls."
+soulharvest.wave2.1	«Колодец жаждет новых душ.»
+
+# en: "Cleanse these lands of malice!"
+soulharvest.wave2.2	«Очисти эти земли от зла!»
+
+# en: "More souls must be drained from the wicked."
+soulharvest.wave3.1	«Нужно больше душ нечестивцев.»
+
+# en: "Rewards shall be granted to the brave!"
+soulharvest.wave3.2	«Храбрецов ждёт награда!»
+
+# en: The pyramid was destroyed by the guardians!
+crystalhunt.pyramid.destroyed	Стражи разрушили пирамиду!
+
+# en: Protect the Pyramid!
+crystalhunt.protect.the.pyramid	Защити пирамиду!
+
+# en: 1st Crystal Drained
+crystalhunt.1st.crystal	Первый кристалл осушён
+
+# en: 2nd Crystal Drained
+crystalhunt.2nd.crystal	Второй кристалл осушён
+
+# en: All Crystals Drained!
+crystalhunt.all.crystals	Все кристаллы осушены!
+
+# en: Return to Outpost when ready
+soulharvest.return.to.outpost	Когда всё готово, возвращайся на аванпост
+
+# en: Round finished!
+soulharvest.round.finished	Раунд окончен!
+
+# en: Return the staff to the well!
+soulharvest.return.the.staff	Верни посох к колодцу!
+
+# en: Gate Opened!
+soulharvest.gate.opened	Врата открыты!
+
+# en: Success! Collect your reward!
+soulharvest.success	Победа! Забери награду!
+
+# en: <color=orange>{0} of 3</color> Batteries Added!
+reconprobe.batteries.added	Батареи: <color=orange>{0} из 3</color>!
+
+# en: Returning to Outpost
+reconprobe.returning	Возвращение на аванпост
+
+# en: Get to the Teleport Zone!
+reconprobe.get.to.zone	Беги в зону телепорта!
+
+# en: Mission Failed! Returning to Outpost in {0} seconds.
+reconprobe.mission.failed	Задание провалено! Возвращение на аванпост через {0} с.
+
+# en: Forgotten Tombs
+dungeonscanner.forgottentombs	Забытые гробницы
+
+# en: Hold <sprite=14> to Activate Recon Probe
+reconprobe.hold.to.activate	Зажми <sprite=14>, чтобы запустить дрон-разведчик
+
+# en: Low Power
+reconprobe.lowpower	Низкий заряд
+
+# en: Find the batteries to power up the drone!
+reconprobe.batteries.hint	Найди батареи, чтобы запустить дрон!
+
+# en: Mission is selected!
+dungeonscanner.mission.selected	Задание выбрано!
+
+# en: Sandbox Arena Selected
+dungeonscanner.sandbox.selected	Выбрана арена песочницы
+
+# en: Sandbox Arena
+dungeonscanner.sandbox.arena	Арена песочницы
+
+# en: Weapons
+sandbox.ui.weapons	Оружие
+
+# en: Hazards
+sandbox.ui.hazards	Ловушки
+
+# en: Pickups
+sandbox.ui.pickups	Припасы
+
+# en: Sandbox Designer
+sandbox.ui.title	Конструктор песочницы
+
+# en: Choose the Modifiers
+sandbox.ui.choose.modifiers	Выбери модификаторы
+
+# en: Choose the Difficulty
+sandbox.ui.choose.difficulty	Выбери сложность
+
+# en: Increasing the difficulty level earns the player(s) more XP
+sandbox.ui.difficulty.descrip	Чем выше сложность, тем больше опыта получают игроки
+
+# en: Choose the Realm
+sandbox.ui.choose.realm	Выбери мир
+
+# en: Different realms have different environmental hazards
+sandbox.ui.realm.descrip	В каждом мире свои опасности
+
+# en: Setup the Waves
+sandbox.ui.setup.waves	Настрой волны
+
+# en: Wave List
+sandbox.ui.wavelist	Список волн
+
+# en: Load Saved Encounter
+sandbox.ui.load.encounter	Загрузить сохранённый бой
+
+# en: Create Encounter
+sandbox.ui.create.encounter	Создать бой
+
+# en: Save Encounter
+sandbox.ui.save.encounter	Сохранить бой
+
+# en: Load Online Encounters
+sandbox.ui.load.online	Загрузить бои из сети
+
+# en: Load Contest Encounter
+sandbox.ui.load.content	Загрузить конкурсный бой
+
+# en: This game mode allows you to create a sandbox encounter with your choice of weapons, enemies and combat mods
+sandbox.ui.description	В этом режиме можно собрать свой бой: выбрать оружие, врагов и боевые модификаторы
+
+# en: Default Loadout
+sandbox.ui.default.loadout	Стандартный комплект
+
+# en: Axes Only
+sandbox.ui.axes.only	Только топоры
+
+# en: Bows Only
+sandbox.ui.bows.only	Только луки
+
+# en: Crossbows Only
+sandbox.ui.crossbows.only	Только арбалеты
+
+# en: Daggers Only
+sandbox.ui.daggers.only	Только кинжалы
+
+# en: Fireball Staffs Only
+sandbox.ui.fireballs.only	Только посохи огня
+
+# en: Longswords Only
+sandbox.ui.longswords.only	Только длинные мечи
+
+# en: Spears Only
+sandbox.ui.spears.only	Только копья
+
+# en: Swords & Shields
+sandbox.ui.swords.shields	Мечи и щиты
+
+# en: Pits Only
+sandbox.ui.pits.only	Только ямы
+
+# en: Traps Only
+sandbox.ui.traps.only	Только ловушки
+
+# en: Traps & Pits
+sandbox.ui.traps.pits	Ловушки и ямы
+
+# en: Enemy Types
+sandbox.ui.enemy.types	Типы врагов
+
+# en: Random
+sandbox.ui.random	Случайно
+
+# en: Ice
+sandbox.ui.ice	Лёд
+
+# en: Fire
+sandbox.ui.fire	Огонь
+
+# en: Poison
+sandbox.ui.poison	Яд
+
+# en: Elite
+sandbox.ui.elite	Элитные
+
+# en: Legendary
+sandbox.ui.legendary	Легендарные
+
+# en: Small Health Only
+sandbox.ui.small.health.only	Только малое лечение
+
+# en: Health Only
+sandbox.ui.health.only	Только лечение
+
+# en: Gems Only
+sandbox.ui.gems.only	Только самоцветы
+
+# en: Bombs Only
+sandbox.ui.bombs.only	Только бомбы
+
+# en: Power Ups Only
+sandbox.ui.powerups.only	Только усиления
+
+# en: Select Enemy
+sandbox.ui.select.enemy	Выбери врага
+
+# en: Enemy Type
+sandbox.ui.select.enemytype	Тип врага
+
+# en: Add Enemy Wave
+sandbox.ui.add.wave	Добавить волну врагов
+
+# en: Enemy Count
+sandbox.ui.enemy.count	Число врагов
+
+# en: Spider
+enemytype.spider	Паук
+
+# en: Small Spider
+enemytype.spidersmall	Малый паук
+
+# en: Bat
+enemytype.bat	Летучая мышь
+
+# en: Octoculus
+enemytype.octoculus	Октокул
+
+# en: Blind Octoculus
+enemytype.blindoctoculus	Слепой октокул
+
+# en: Octoculus Boss
+enemytype.octoculusboss	Октокул-босс
+
+# en: Blob
+enemytype.blob	Сгусток
+
+# en: Crystal Guardian
+enemytype.crystalguardian	Страж кристаллов
+
+# en: Golem
+enemytype.golem	Голем
+
+# en: Imp Kamikaze
+enemytype.imp_kamikaze	Бес-камикадзе
+
+# en: Imp Minion
+enemytype.imp_minion	Бес-прислужник
+
+# en: Imp Ranged
+enemytype.imp_ranged	Бес-стрелок
+
+# en: Imp Warrior
+enemytype.imp_warrior	Бес-воин
+
+# en: Lost Soul
+enemytype.lost_soul	Заблудшая душа
+
+# en: Giant Scorpion
+enemytype.scorpion_giant	Гигантский скорпион
+
+# en: Small Scorpion
+enemytype.scorpion_small	Малый скорпион
+
+# en: Skeleton Archer
+enemytype.skeleton_archer	Скелет-лучник
+
+# en: Skeleton Boss
+enemytype.skeleton_boss	Скелет-босс
+
+# en: Skeleton Ghost
+enemytype.skeleton_ghost	Скелет-призрак
+
+# en: Skeleton Mage
+enemytype.skeleton_mage	Скелет-маг
+
+# en: Skeleton Minion
+enemytype.skeleton_minion	Скелет-прислужник
+
+# en: Skeleton Warrior
+enemytype.skeleton_warrior	Скелет-воин
+
+# en: Slime Cube
+enemytype.slimecube	Слизневый куб
+
+# en: Tentacle Monster
+enemytype.tentacle	Щупальцевое чудище
+
+# en: Uber Mage
+enemytype.uber_mage	Верховный маг
+
+# en: Wasp Boss
+enemytype.wasp_boss	Оса-босс
+
+# en: Large Wasp
+enemytype.wasp_large	Большая оса
+
+# en: Medium Wasp
+enemytype.wasp_medium	Средняя оса
+
+# en: Small Wasp
+enemytype.wasp_small	Малая оса
+
+# en: Tiny Wasp
+enemytype.wasp_tiny	Крошечная оса
+
+# en: Zombie
+enemytype.zombie	Зомби
+
+# en: Zombie Doomer
+enemytype.zombie_doomer	Зомби-рвотник
+
+# en: Proceed into the arena to begin!
+sandbox.ui.proceed.to.begin	Выходи на арену, чтобы начать!
+
+# en: Get Ready!
+sandbox.ui.get.ready	Приготовься!
+
+# en: Replay Last Encounter
+sandbox.ui.replay.last	Повторить последний бой
+
+# en: Standard Only
+sandbox.ui.standard	Только обычные
+
+# en: Choose the Mode
+sandbox.ui.choose.mode	Выбери режим
+
+# en: Players vs Players
+enemytype.pvp	Игроки против игроков
+
+# en: Players vs Enemies
+enemytype.pve	Игроки против врагов
+
+# en: Mode
+sandbox.ui.mode	Режим
+
+# en: You can set up an encounter where combat is player vs player OR player vs enemies
+sandbox.ui.mode.description	Настрой бой: игроки сражаются друг с другом ИЛИ против врагов
+
+# en: Enable Low Gravity
+sandbox.ui.low.gravity	Включить низкую гравитацию
+
+# en: When enabled, gravity is reduced in the arena
+sandbox.ui.low.gravity.tooltip	Если включено, гравитация на арене слабее
+
+# en: Enable Death Reaper
+sandbox.ui.death.reaper	Включить Жнеца
+
+# en: When enabled, the Death Reaper character will join the encounter
+sandbox.ui.death.reaper.tooltip	Если включено, в бой вступает Жнец
+
+# en: Storage
+playerroom.storage	Хранилище
+
+# en: Trophies
+playerroom.trophies	Трофеи
+
+# en: <color=orange>{0}</color> has won the round!!!
+sandbox.ui.won.the.round	<color=orange>{0}</color> побеждает в раунде!!!
+
+# en: Time Remaining: <color=red>{0}</color>
+sandbox.ui.time.remaining	Осталось времени: <color=red>{0}</color>
+
+# en: Low Gravity Enabled
+sandbox.ui.low.gravity.enabled	Низкая гравитация включена
+
+# en: Death Reaper Enabled
+sandbox.ui.death.reaper.enabled	Жнец включён
+
+# en: Start Encounter
+sandbox.ui.start	Начать бой
+
+# en: Get Ready!
+sandbox.ui.ready	Приготовься!
+
+# en: Death
+enemytype.death	Смерть
+
+# en: Doomer
+enemytype.doomer	Рвотник
+
+# en: Hold <sprite name="ps_cross"> to Activate Recon Probe
+reconprobe.hold.to.activate.psvr2	Зажми <sprite name="ps_cross">, чтобы запустить дрон-разведчик

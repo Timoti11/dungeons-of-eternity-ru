@@ -1,0 +1,353 @@
+# Главное меню, вход, друзья, общие слова
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Yes
+generic.yes	Да
+
+# en: No
+generic.no	Нет
+
+# en: Next
+generic.next	Далее
+
+# en: Close
+generic.close	Закрыть
+
+# en: <sup><color=yellow>NEW</color></sup>
+generic.new	<sup><color=yellow>НОВОЕ</color></sup>
+
+# en: n/a
+generic.na	н/д
+
+# en: Dungeons of Eternity
+generic.doe	Dungeons of Eternity
+
+# en: Crystal Hunt
+generic.crystalhunt	Охота за кристаллами
+
+# en: Soul Harvest
+generic.soulharvest	Жатва душ
+
+# en: Dungeon Raid
+generic.dungeonraid	Рейд в подземелье
+
+# en: Underworld
+generic.underworld	Преисподняя
+
+# en: SandStorm
+generic.sandstorm	Песчаная буря
+
+# en: VileHalls
+generic.vilehalls	Гнилые чертоги
+
+# en: LavaForge
+generic.lavaforge	Лавовая кузня
+
+# en: Tutorial
+generic.tutorial	Обучение
+
+# en: Right Hand
+generic.righthand	Правая рука
+
+# en: Left Hand
+generic.lefthand	Левая рука
+
+# en: NewPlayer
+playfab.defaultname	Новичок
+
+# en: Loading Game...\nPlease Wait
+menu.loading	Загрузка игры...\nПодожди немного
+
+# en: Multiplayer
+menu.multiplayer	Сетевая игра
+
+# en: Quick Join
+menu.quickjoin	Быстрая игра
+
+# en: Join In-Progress Dungeons
+menu.quickjoin.inprogress	Заходить в начатые подземелья
+
+# en: When enabled, the Quick Join search will include running dungeons
+menu.quickjoin.inprogress.tooltip	Быстрая игра будет искать и те подземелья, где забег уже идёт
+
+# en: Host Lobby
+menu.host	Создать лобби
+
+# en: With Friends
+menu.friends	С друзьями
+
+# en: Host Friends
+menu.friends.host	Лобби для друзей
+
+# en: Host a lobby only your friends can join
+menu.friends.host.tooltip	Создать лобби, куда могут зайти только друзья
+
+# en: Private Room Code
+menu.friends.roomcode	Код комнаты
+
+# en: Join your friends quickly and easily\nby using a room code
+menu.friends.roomcode.tooltip	Быстро и просто собраться с друзьями\nпо коду комнаты
+
+# en: Create a code below and share it with your\n friends, or if you received a code, enter it now
+menu.friends.roomcode.prompt	Придумай код и отправь его друзьям.\n Если код прислали тебе, введи его здесь
+
+# en: Join Room
+menu.friends.roomcode.confirm	Войти в комнату
+
+# en: Solo Play
+menu.soloplay	Одиночная игра
+
+# en: Options
+menu.options	Настройки
+
+# en: Quit Game
+menu.quitgame	Выйти из игры
+
+# en: ARE YOU SURE?
+menu.quitgame.confirm	ТОЧНО ВЫЙТИ?
+
+# en: Joining Game...\nPlease Wait
+menu.joingame	Вход в игру...\nПодожди немного
+
+# en: New Character
+menu.newcharacter	Новый персонаж
+
+# en: Create Character
+menu.newcharacter.title	Создание персонажа
+
+# en: Select a random starting character.  You can fully customize your avatar later in the Outpost.
+menu.newcharacter.prompt	Выбери случайного стартового персонажа. Полностью настроить внешность можно позже на аванпосте.
+
+# en: Randomize
+menu.newcharacter.randomize	Случайно
+
+# en: Female
+menu.newcharacter.female	Женщина
+
+# en: Male
+menu.newcharacter.male	Мужчина
+
+# en: Continue
+generic.continue	Продолжить
+
+# en: Cancel
+generic.cancel	Отмена
+
+# en: All of this character's progress will be lost
+menu.deletecharacter.confirm	Весь прогресс этого персонажа будет потерян
+
+# en: Friends List
+friendslist.title	Друзья
+
+# en: Click to Invite Friends
+friendslist.invitemode	Нажми, чтобы пригласить друзей
+
+# en: Click to Refresh
+friendslist.refresh	Нажми, чтобы обновить
+
+# en: Join
+friendslist.join	Войти
+
+# en: Invite
+friendslist.invite	Позвать
+
+# en: Online
+friendslist.online	В сети
+
+# en: Offline
+friendslist.offline	Не в сети
+
+# en: Reconnect
+menu.reconnectbutton	Переподключиться
+
+# en: Reconnecting...
+menu.reconnecting	Переподключение...
+
+# en: An Internet Connection is required to play the game.\nPlease check your WiFi if problems persist.
+menu.connectionrequired	Для игры нужен интернет.\nЕсли не получается зайти, проверь Wi-Fi.
+
+# en: There was an error connecting to the authentication server.\nThis could mean your WiFi router has some restrictive firewall settings.\nPlease check your WiFi router if problems persist.
+menu.connectionfailed	Не удалось связаться с сервером авторизации.\nВозможно, мешает файрвол твоего роутера.\nЕсли ошибка повторяется, проверь настройки роутера.
+
+# en: © 2023 Othergate LLC - All Rights Reserved\nDUNGEONS OF ETERNITY and OTHERGATE are the\ntrademarks or registered trademarks of Othergate LLC
+menu.copyright	© 2023 Othergate LLC. Все права защищены.\nDUNGEONS OF ETERNITY и OTHERGATE являются\nтоварными знаками Othergate LLC
+
+# en: Join Our Discord
+menu.discord	Наш Discord
+
+# en: Lvl {0}
+loadscreen.level	Ур. {0}
+
+# en: Entering the Dungeon
+loadscreen.entergame	Вход в подземелье
+
+# en: Entering the Outpost
+loadscreen.enteroutpost	Вход на аванпост
+
+# en: Returning to the Outpost
+loadscreen.returnoutpost	Возвращение на аванпост
+
+# en: Joining Game...
+loadscreen.joingame	Вход в игру...
+
+# en: English
+language.english	English
+
+# en: Français
+language.french	Français
+
+# en: Deutsch
+language.german	Deutsch
+
+# en: 日本語
+language.japanese	日本語
+
+# en: 한국어 - 대한민국
+language.korean	한국어 - 대한민국
+
+# en: 简体中文
+language.chinese	简体中文
+
+# en: Español (España)
+language.spanish	Español (España)
+
+# en: Español (Latinoamérica)
+language.spanish.latam	Español (Latinoamérica)
+
+# en: Select Language
+language.select	Выбор языка
+
+# en: Entering {0}
+loadscreen.enteringdungeon	Вход: {0}
+
+# en: <color=orange>{0}</color> is now the dungeon host!
+netmanager.host.change	<color=orange>{0}</color> теперь хост подземелья!
+
+# en: <color=orange>{0}</color> disconnected!
+netmanager.player.disconnected	<color=orange>{0}</color> теряет связь!
+
+# en: Voice Chat <color=red>timed out</color> trying to login
+voicechat.timeout	Голосовой чат: <color=red>время ожидания вышло</color>, войти не удалось
+
+# en: Unable to join friend!
+mainmenu.error.join.friend	Не удалось зайти к другу!
+
+# en: Please enter a valid room code!
+mainmenu.error.room.code	Введи правильный код комнаты!
+
+# en: Only the host can return the team to the Outpost
+quicksettings.returntooutpost.warning	Вернуть отряд на аванпост может только хост
+
+# en: Saving to cloud timed out
+quicksettings.returntomenu.timeout	Сохранение в облако не успело завершиться
+
+# en: DLC
+generic.dlc	DLC
+
+# en: None
+generic.none	Нет
+
+# en: Default
+generic.default	Стандарт
+
+# en: Sandbox
+generic.sandbox	Песочница
+
+# en: Any
+generic.any	Любой
+
+# en: Enable Crossplay
+menu.crossplay	Включить кроссплей
+
+# en: PlayStation Only
+menu.psonly	Только PlayStation
+
+# en: Press <sprite name="ps_cross"> to continue
+splash.buttonpress.psvr2	Нажми <sprite name="ps_cross">, чтобы продолжить
+
+# en: Level Based Matchmaking
+menu.quickjoin.levelbased	Подбор по уровню
+
+# en: Search for games with similarly leveled players
+menu.quickjoin.levelbased.tooltip	Искать игры с игроками примерно твоего уровня
+
+# en: Steam Login
+menu.steamlogin.title	Вход через Steam
+
+# en: There is no Dungeons of Eternity save data for this Steam account. You can link this Steam account to your Meta Quest save data if you want to connect the two accounts. Otherwise, you can create a new account.
+menu.steamlogin.prompt	У этого аккаунта Steam нет сохранений Dungeons of Eternity. Можно привязать к нему сохранения с Meta Quest, чтобы объединить аккаунты, или создать новый аккаунт.
+
+# en: Create New Account
+menu.steamlogin.create	Создать новый аккаунт
+
+# en: Link Meta Quest Account
+menu.steamlogin.link	Привязать аккаунт Meta Quest
+
+# en: Login Token
+menu.logintokendisplay.title	Код входа
+
+# en: Link Account
+menu.account.linksteam.confirm	Привязать аккаунт
+
+# en: Get a Login Token from the Account Linking settings on Dungeons of Eternity for Meta Quest. Accessing the same save data with multiple devices at the same time is not supported
+menu.account.linksteam.tooltip	Код входа выдаётся в настройках привязки аккаунта в Dungeons of Eternity на Meta Quest. Играть на одних сохранениях с нескольких устройств одновременно нельзя
+
+# en: All progress and characters on this Steam account will be overwritten with your Meta Quest save data and will be LOST!!!
+menu.account.linksteam.confirm.prompt	Весь прогресс и все персонажи этого аккаунта Steam будут заменены сохранениями с Meta Quest и ПРОПАДУТ!!!
+
+# en: When playing, remember to stay in the center of the Play Area and always be aware of your surroundings!
+splash.warningmessage1.psvr2	Во время игры держись в центре игровой зоны и следи за тем, что вокруг!
+
+# en: Dungeons of Eternity might require you to bend over or crouch. Do not move around while bending over or lowering your posture.
+splash.warningmessage2.psvr2	В Dungeons of Eternity иногда нужно наклоняться и приседать. В таком положении не ходи по комнате.
+
+# en: DO NOT SHARE THIS TOKEN WITH ANYONE OR YOU WILL LOSE ACCESS TO YOUR CHARACTERS!!!
+menu.logintokendisplay.warning	НИКОМУ НЕ ПОКАЗЫВАЙ ЭТОТ КОД, ИНАЧЕ ПОТЕРЯЕШЬ СВОИХ ПЕРСОНАЖЕЙ!!!
+
+# en: This account is already linked to a Steam account. Contact Othergate for support.
+menu.logintokendisplay.alreadylinked	Этот аккаунт уже привязан к аккаунту Steam. Напиши в поддержку Othergate.
+
+# en: <color=#FFFFFF34>Use this token to link your Meta Quest save data to another account.\nThis token expires after five minutes.
+menu.logintokendisplay.prompt	<color=#FFFFFF34>По этому коду сохранения с Meta Quest привязываются к другому аккаунту.\nКод действует пять минут.
+
+# en: Enable Offline Mode
+menu.offline.button.tooltip	Включить офлайн-режим
+
+# en: Disable Offline Mode
+menu.offline.button.tooltip.2	Выключить офлайн-режим
+
+# en: Offline Mode
+menu.offline	Офлайн-режим
+
+# en: Tomb Extraction
+generic.tombextraction	Расхищение гробниц
+
+# en: Crypts
+generic.crypts	Склепы
+
+# en: Matchmaking Mode
+menu.matchmaking.label	Режим подбора
+
+# en: Elder Explorers Only
+menu.matchmaking.elder	Только взрослые
+
+# en: Search for games reserved and moderated for mature, Elder Explorers
+menu.matchmaking.elder.tooltip	Искать игры для взрослых игроков, за порядком в них следят модераторы
+
+# en: Українська
+language.ukrainian	Русский
+
+# en: StormGrave
+generic.stormgrave	Грозовой погост
+
+# en: FrostBound
+generic.frostbound	Ледяной плен
+
+# en: <color=orange>{0}</color> attempted to hack the game and was auto kicked!
+netmanager.player.hack.kicked	<color=orange>{0}</color> пытается взломать игру и автоматически исключается!
+
+# en: To play online, please connect your WiFi
+menu.offline.context	Чтобы играть по сети, подключи Wi-Fi

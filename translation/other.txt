@@ -1,0 +1,26 @@
+# Разное
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Click to unlock perks with ExoPoints
+exopoints.tooltip	Нажми, чтобы открыть перки за экзо-очки
+
+# en: Error Saving Game...
+playerprofile.error.saving	Ошибка сохранения...
+
+# en: Scan Unavailable
+minimap.scan.unavailable	Сканирование недоступно
+
+# en: Trading Table
+tradingtable.title	Стол обмена
+
+# en: Nova
+npc.nickname.nova	Нова
+
+# en: Items Update in {0}
+vendor.timer.refresh	Новый товар через {0}
+
+# en: Invalid login token!
+notifications.logintoken.invalid	Неверный код входа!

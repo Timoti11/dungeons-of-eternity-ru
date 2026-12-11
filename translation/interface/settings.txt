@@ -1,0 +1,884 @@
+# Настройки
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Quick Settings
+settings.name	Быстрые настройки
+
+# en: Controls
+settings.controlstab	Управление
+
+# en: Game
+settings.gametab	Игра
+
+# en: Sound
+settings.soundtab	Звук
+
+# en: Support
+settings.supporttab	Поддержка
+
+# en: Other
+settings.othertab	Прочее
+
+# en: Visuals
+settings.visualstab	Графика
+
+# en: Replay Tutorial
+settings.replaytutorial	Пройти обучение заново
+
+# en: Failed to save to cloud
+settings.quitgame.timeout	Не удалось сохранить в облако
+
+# en: Team Options
+settings.team	Отряд
+
+# en: Player
+settings.team.player.header	Игрок
+
+# en: Ping
+settings.team.ping.header	Пинг
+
+# en: Voice Chat
+settings.team.vc.header	Голос
+
+# en: ms
+settings.team.ms	мс
+
+# en: Mute
+settings.team.mute	Заглушить
+
+# en: Unmute
+settings.team.unmute	Включить звук
+
+# en: Kick
+settings.team.kick	Выгнать
+
+# en: Are you sure you want to kick this player from the game?
+settings.team.kick.prompt	Точно выгнать этого игрока из игры?
+
+# en: Room Privacy
+settings.privacy	Доступ в комнату
+
+# en: Friends Only
+settings.privacy.friends	Только друзья
+
+# en: Public
+settings.privacy.public	Открытая
+
+# en: Private
+settings.privacy.private	Закрытая
+
+# en: Only the Host can change the room privacy
+settings.privacy.error	Менять доступ в комнату может только хост
+
+# en: Build: {0}
+settings.buildnumber	Сборка: {0}
+
+# en: Return To Game
+settings.hidesettings	Вернуться в игру
+
+# en: Return To Outpost
+settings.returntoutpost	Вернуться на аванпост
+
+# en: Skip Tutorial
+settings.skiptutorial	Пропустить обучение
+
+# en: Return To Tutorial
+settings.hidesettingstutorial	Вернуться к обучению
+
+# en: Return To Main Menu
+settings.returntomenu	В главное меню
+
+# en: Swap Joysticks
+settings.swapjoysticks	Поменять стики местами
+
+# en: Swap the controls on the joysticks from left to right
+settings.swapjoysticks.tooltip	Меняет местами управление на левом и правом стике
+
+# en: Enable Autorun
+settings.autorun	Автобег
+
+# en: When enabled, your character will always run
+settings.autorun.tooltip	Персонаж всегда бежит
+
+# en: Locomotion Mode
+settings.movement	Способ перемещения
+
+# en: Teleport
+settings.movement.teleport	Телепорт
+
+# en: Continuous
+settings.movement.continuous	Плавное
+
+# en: Blink
+settings.movement.blink	Скачок
+
+# en: Turn Mode
+settings.turnmode	Способ поворота
+
+# en: Smooth
+settings.turnmode.smooth	Плавный
+
+# en: Snap
+settings.turnmode.snap	Шагом
+
+# en: Dominant Hand
+settings.dominant	Ведущая рука
+
+# en: Directional Mode
+settings.directional	Направление движения
+
+# en: Head
+settings.directional.head	Голова
+
+# en: Turn Rate
+settings.turnrate	Скорость поворота
+
+# en: {0}x
+settings.turnrate.suffix	{0}x
+
+# en: Snap Increment
+settings.snapincrement	Шаг поворота
+
+# en: Inventory Access
+settings.inventory	Кнопка инвентаря
+
+# en: X/Grip
+settings.inventory.xgrip	X / Хват
+
+# en: X/A Near
+settings.inventory.xa	X / A у груди
+
+# en: X/B
+settings.inventory.xb	X / B
+
+# en: X/Trigger
+settings.inventory.xtrigger	X / Курок
+
+# en: X Only
+settings.inventory.x	Только X
+
+# en: Y Only
+settings.inventory.y	Только Y
+
+# en: A/Grip
+settings.inventory.agrip	A / Хват
+
+# en: A/X Near
+settings.inventory.ax	A / X у груди
+
+# en: A/Y
+settings.inventory.ay	A / Y
+
+# en: A/Trigger
+settings.inventory.atrigger	A / Курок
+
+# en: A Only
+settings.inventory.a	Только A
+
+# en: B Only
+settings.inventory.b	Только B
+
+# en: Note: Inventory button conflicts with Push to Talk
+settings.inventory.conflict	Внимание: кнопка инвентаря занята режимом «Говорить по кнопке»
+
+# en: Realistic Unholster
+settings.realisticunholster	Реалистичное извлечение
+
+# en: Unholster weapons without automatically using correct grip
+settings.realisticunholster.tooltip	Оружие достаётся как есть, без автоправки хвата
+
+# en: Disable LODs
+settings.disablelods	Отключить LOD
+
+# en: Better distant visuals at the expense of some performance
+settings.disablelods.tooltip	Дальние объекты выглядят лучше, но игра работает медленнее
+
+# en: Brightness Boost
+settings.brightness	Усиление яркости
+
+# en: Accessibility Options
+settings.accessibility	Специальные возможности
+
+# en: Holster/Inventory Positions
+settings.holsters	Положение креплений и инвентаря
+
+# en: Default
+settings.holsters.default	Стандарт
+
+# en: Seated Mode
+settings.holsters.seated	Сидя
+
+# en: Custom
+settings.holsters.custom	Своё
+
+# en: Side Holster Width
+settings.holsters.sidewidth	Ширина боковых креплений
+
+# en: Side Holster Height
+settings.holsters.sideheight	Высота боковых креплений
+
+# en: Side Holster Position
+settings.holsters.sideposition	Сдвиг боковых креплений
+
+# en: Inventory Height
+settings.holsters.inventoryheight	Высота инвентаря
+
+# en: Inventory Position
+settings.holsters.inventoryposition	Сдвиг инвентаря
+
+# en: Enable Bloom
+settings.bloom	Свечение (Bloom)
+
+# en: Enable Bloom for Quest 3
+settings.bloom.tooltip	Включить Bloom на Quest 3
+
+# en: Reset Player Data
+settings.resetprogress	Сбросить данные игрока
+
+# en: Inventory Labels
+settings.inventorylabels	Подписи в инвентаре
+
+# en: Enable labels on inventory items
+settings.inventorylabels.tooltip	Показывать названия предметов в инвентаре
+
+# en: Enhanced Visuals
+settings.visuals	Улучшенная графика
+
+# en: Enable enhanced visuals for Quest 3
+settings.visuals.tooltip	Включить улучшенную графику на Quest 3
+
+# en: Enable Blinders
+settings.blinders	Виньетка при движении
+
+# en: Show a tunneling vignette when moving through the world
+settings.blinders.tooltip	Сужает поле зрения при движении, чтобы меньше укачивало
+
+# en: Enable bHaptics Support
+settings.haptics	Поддержка bHaptics
+
+# en: Enabling bHaptics vest support requires Bluetooth connection permissions and pairing your vest with your Quest
+settings.haptics.tooltip	Для жилета bHaptics нужно разрешение на Bluetooth и сопряжение жилета с Quest
+
+# en: Test Haptics Support
+settings.haptics.test	Проверить bHaptics
+
+# en: Enable Bluetooth Connections
+settings.hahptics.bluetooth	Включить Bluetooth-соединения
+
+# en: Sound FX Volume
+settings.sfxvolume	Громкость эффектов
+
+# en: Music Volume
+settings.musicvolume	Громкость музыки
+
+# en: Voice Chat Volume
+settings.vcvolume	Громкость голосового чата
+
+# en: Push To Talk
+settings.pushtotalk	Говорить по кнопке
+
+# en: Mutes outgoing voice chat unless the B/Y button is held
+settings.pushtotalk.tooltip	Микрофон работает, только пока зажата кнопка B/Y
+
+# en: Disable Voice Chat
+settings.disablevc	Отключить голосовой чат
+
+# en: Disables all incoming and outgoing voice chat
+settings.disablevc.tooltip	Полностью отключает входящий и исходящий голосовой чат
+
+# en: Repair Voice Chat
+settings.repairvc	Починить голосовой чат
+
+# en: Note: The Quest Microphone needs to be unmuted
+settings.repairvc.note	Внимание: микрофон Quest должен быть включён
+
+# en: Enable Debug Logging
+settings.support.logging	Отладочный журнал
+
+# en: Enable debug logging for more detailed bug reports (when enabled, it can affect performance)
+settings.support.logging.tooltip	Подробный журнал для отчётов об ошибках (может снизить производительность)
+
+# en: Submit Bug Report
+settings.support.bug	Сообщить об ошибке
+
+# en: Submitting a bug report will send Othergate the bug description you enter, a screenshot of your current view, and debug logs (if enabled).
+settings.support.bug.detail	Вместе с отчётом в Othergate уйдут твоё описание ошибки, снимок того, что ты сейчас видишь, и отладочный журнал (если он включён).
+
+# en: Please enter a description for the bug report
+settings.support.bug.prompt	Опиши ошибку
+
+# en: Submit
+settings.support.bug.confirm	Отправить
+
+# en: Check Server Connections
+settings.support.servers	Проверить связь с серверами
+
+# en: Meta Platform Server
+settings.support.servers.meta	Сервер платформы Meta
+
+# en: Backend Cloud Server
+settings.support.servers.cloud	Облачный сервер игры
+
+# en: Voice Chat Server
+settings.support.servers.voice	Сервер голосового чата
+
+# en: View Firewall FAQ
+settings.support.firewall	Справка по файрволу
+
+# en: Snap Turn
+settings.controller.snapturn	Поворот шагом
+
+# en: Smooth Turn
+settings.controller.smoothturn	Плавный поворот
+
+# en: Teleport
+settings.controller.teleport	Телепорт
+
+# en: Movement
+settings.controller.movement	Движение
+
+# en: Inventory
+settings.controller.inventory	Инвентарь
+
+# en: Use/Jump
+settings.controller.jump	Действие / Прыжок
+
+# en: Quick Settings
+settings.controller.quicksettings	Быстрые настройки
+
+# en: System Menu
+settings.controller.systemmenu	Системное меню
+
+# en: Select/Shoot
+settings.controller.shoot	Выбор / Выстрел
+
+# en: Grab/Force Grab
+settings.controller.grab	Хват / Притяжение
+
+# en: Options Long Press
+settings.hold.for.options	Настройки по удержанию
+
+# en: Press and hold the left controller menu button for the options menu
+settings.hold.for.options.tooltip	Зажми кнопку меню на левом контроллере, чтобы открыть настройки
+
+# en: \n<color=orange>Dungeon Level Info</color>\n\n
+settings.info	\n<color=orange>Сведения о подземелье</color>\n\n
+
+# en: Location: <color=orange>{0}</color>
+settings.info.location	Место: <color=orange>{0}</color>
+
+# en: Outpost
+settings.info.location.outpost	Аванпост
+
+# en: Mainmenu
+settings.info.location.mainmenu	Главное меню
+
+# en: Tier {0}
+settings.info.difficulty.tier	Ранг {0}
+
+# en: GameMode: <color=orange>{0}</color>\n
+settings.info.gamemode	Режим: <color=orange>{0}</color>\n
+
+# en: DungeonSeed: <color=orange>{0}</color>\n
+settings.info.seed	Сид подземелья: <color=orange>{0}</color>\n
+
+# en: Realm: <color=orange>{0}</color>\n
+settings.info.realm	Мир: <color=orange>{0}</color>\n
+
+# en: Difficulty: <color=orange>{0}</color>\n
+settings.info.difficulty	Сложность: <color=orange>{0}</color>\n
+
+# en: \nIs Joinable: <color=orange>{0}</color>\n
+settings.info.joinable	\nМожно войти: <color=orange>{0}</color>\n
+
+# en: Room Privacy: <color=orange>{0}</color>\n
+settings.info.privacy	Доступ в комнату: <color=orange>{0}</color>\n
+
+# en: Is Friends Only: <color=orange>{0}</color>\n
+settings.info.friendsonly	Только друзья: <color=orange>{0}</color>\n
+
+# en: Configure Holster Positions
+settings.configure.holsters	Настроить положение креплений
+
+# en: Only the Host can change the room privacy
+settings.only.the.host.privacy	Менять доступ в комнату может только хост
+
+# en: <color=#FFAB00>Comfort:</color> Less comfortable, Most immersive</color>
+comfort.continuous	<color=#FFAB00>Комфорт:</color> укачивает сильнее, зато полное погружение</color>
+
+# en: <color=#D9FF36>Comfort:</color> Most comfortable, Least immersive</color>
+comfort.blink	<color=#D9FF36>Комфорт:</color> комфортнее всего, но погружение самое слабое</color>
+
+# en: <color=#FFDF40>Comfort:</color> More comfortable, Less immersive</color>
+comfort.teleport	<color=#FFDF40>Комфорт:</color> комфортнее, но погружение слабее</color>
+
+# en: <color=#D9FF36>Comfort:</color> More comfortable</color>
+comfort.snapturns	<color=#D9FF36>Комфорт:</color> комфортнее</color>
+
+# en: <color=#FFAB00>Comfort:</color> Least comfortable</color>
+comfort.smoothturns	<color=#FFAB00>Комфорт:</color> укачивает сильнее всего</color>
+
+# en: Note: The Quest Microphone needs to be unmuted and your Quest's time zone settings need to be set to automatic.
+settings.repairvc.note2	Внимание: микрофон Quest должен быть включён, а в настройках Quest должен стоять автоматический часовой пояс.
+
+# en: You have been kicked from the game!
+settings.team.kicked	Тебя выгнали из игры!
+
+# en: {0} was kicked from the game!
+settings.team.other.kicked	Игрока {0} выгнали из игры!
+
+# en: Enable Arachnophobia Mode
+settings.arachnophobia.mode	Режим арахнофобии
+
+# en: This setting swaps all spider models to something more adorable
+settings.arachnophobia.mode.tooltip	Заменяет всех пауков на кое-кого помилее
+
+# en: Disable Themed Music
+settings.disable.themed.music	Отключить праздничную музыку
+
+# en: Disables the seasonal or themed music if desired
+settings.disable.themed.music.tooltip	Отключает сезонную и тематическую музыку
+
+# en: Weapon Grip Switching
+settings.flipweapons	Смена хвата оружия
+
+# en: Allows switching your grip on a spear or dagger to change how it's held during combat
+settings.flipweapons.tooltip	Позволяет перехватить копьё или кинжал, чтобы держать их в бою по-другому
+
+# en: Disabled
+settings.flip.disabled	Выкл.
+
+# en: Trigger
+settings.flip.trigger	Курок
+
+# en: Double Trigger
+settings.flip.doubletrigger	Двойной курок
+
+# en: Configure Haptics and Bluetooth
+settings.configure.haptics.bluetooth	Настроить bHaptics и Bluetooth
+
+# en: Dungeon Type
+settings.dungeon.type	Тип подземелья
+
+# en: Boss Health Bars
+settings.boss.healthbars	Полоски здоровья боссов
+
+# en: Enable health bars for mini bosses and bosses
+settings.boss.healthbars.tooltip	Показывать здоровье мини-боссов и боссов
+
+# en: Graphics Settings
+settings.graphics.settings	Настройки графики
+
+# en: Lighting Quality
+settings.lighting.quality	Качество освещения
+
+# en: Bloom FX
+settings.bloom.fx	Свечение (Bloom)
+
+# en: Image Sharpening
+settings.image.sharpening	Резкость
+
+# en: Ambient Occlusion
+settings.ambient.occlusion	Затенение (AO)
+
+# en: Shadows
+settings.shadows	Тени
+
+# en: Volumetric FX
+settings.volumetric.fx	Объёмные эффекты
+
+# en: Detail Geometry
+settings.detail.geometry	Детализация геометрии
+
+# en: MSAA
+settings.msaa	MSAA
+
+# en: Quality
+settings.quality	Качество
+
+# en: Back
+settings.back	Назад
+
+# en: Auto Detect Settings
+settings.auto.detect.settings	Автонастройка
+
+# en: <sprite name="ps_square" tint> / <sprite name="ps_l1" tint> / <sprite name="ps_r1" tint> 
+settings.inventory.xgrip.psvr2	<sprite name="ps_square" tint> / <sprite name="ps_l1" tint> / <sprite name="ps_r1" tint> 
+
+# en: <sprite name="ps_square" tint> / <sprite name="ps_cross" tint> Near
+settings.inventory.xa.psvr2	<sprite name="ps_square" tint> / <sprite name="ps_cross" tint> у груди
+
+# en: <sprite name="ps_square" tint> / <sprite name="ps_circle" tint>
+settings.inventory.xb.psvr2	<sprite name="ps_square" tint> / <sprite name="ps_circle" tint>
+
+# en: <sprite name="ps_square" tint> / <sprite name="ps_l2" tint> / <sprite name="ps_r2" tint>
+settings.inventory.xtrigger.psvr2	<sprite name="ps_square" tint> / <sprite name="ps_l2" tint> / <sprite name="ps_r2" tint>
+
+# en: <sprite name="ps_square" tint> Only
+settings.inventory.x.psvr2	Только <sprite name="ps_square" tint>
+
+# en: <sprite name="ps_square" tint> / <sprite name="ps_l1" tint> / <sprite name="ps_r1" tint>
+settings.inventory.agrip.psvr2	<sprite name="ps_square" tint> / <sprite name="ps_l1" tint> / <sprite name="ps_r1" tint>
+
+# en: <sprite name="ps_cross" tint> / <sprite name="ps_square" tint> Near
+settings.inventory.ax.psvr2	<sprite name="ps_cross" tint> / <sprite name="ps_square" tint> у груди
+
+# en: <sprite name="ps_cross" tint> / <sprite name="ps_triangle" tint>
+settings.inventory.ay.psvr2	<sprite name="ps_cross" tint> / <sprite name="ps_triangle" tint>
+
+# en: <sprite name="ps_cross" tint> / <sprite name="ps_l2" tint> / <sprite name="ps_r2" tint>
+settings.inventory.atrigger.psvr2	<sprite name="ps_cross" tint> / <sprite name="ps_l2" tint> / <sprite name="ps_r2" tint>
+
+# en: <sprite name="ps_square" tint> Only
+settings.inventory.a.psvr2	Только <sprite name="ps_square" tint>
+
+# en: Mutes outgoing voice chat unless the <sprite name="ps_circle"> / <sprite name="ps_triangle"> button is held
+settings.pushtotalk.tooltip.psvr2	Микрофон работает, только пока зажата кнопка <sprite name="ps_circle"> / <sprite name="ps_triangle">
+
+# en: <sprite name="ps_l2"> / <sprite name="ps_r2">
+settings.flip.trigger.psvr2	<sprite name="ps_l2"> / <sprite name="ps_r2">
+
+# en: Double <sprite name="ps_l2"> / <sprite name="ps_r2">
+settings.flip.doubletrigger.psvr2	Двойной <sprite name="ps_l2"> / <sprite name="ps_r2">
+
+# en: Note: The PlayStation Microphone needs to be unmuted
+settings.repairvc.note.psvr2	Внимание: микрофон PlayStation должен быть включён
+
+# en: Note: The PlayStation Microphone needs to be unmuted and your Playstation's time zone settings need to be set to automatic.
+settings.repairvc.note2.psvr2	Внимание: микрофон PlayStation должен быть включён, а в настройках PlayStation должен стоять автоматический часовой пояс.
+
+# en: Only the Host can change the room's matchmaking mode
+settings.only.the.host.matchmaking	Менять режим подбора может только хост
+
+# en: Open
+settings.matchmaking.open	Открытый
+
+# en: Level Based
+settings.matchmaking.levelbased	По уровню
+
+# en: Matchmaking
+settings.matchmaking	Подбор игроков
+
+# en: Max Run Speed
+settings.runspeed	Макс. скорость бега
+
+# en: Dungeon Type
+settings.gamemode	Тип подземелья
+
+# en: Host
+settings.team.host	Хост
+
+# en: Are you sure you want to make this player the host?
+settings.team.transfer.prompt	Точно сделать этого игрока хостом?
+
+# en: Note: The headset microphone needs to be unmuted and your device's time zone settings need to be set to automatic.
+settings.repairvc.note3	Внимание: микрофон шлема должен быть включён, а в настройках устройства должен стоять автоматический часовой пояс.
+
+# en: NPC Voice Volume
+settings.npcvolume	Громкость речи персонажей
+
+# en: Off
+settings.off	Выкл.
+
+# en: On
+settings.on	Вкл.
+
+# en: None
+settings.none	Нет
+
+# en: Low
+settings.low	Низк.
+
+# en: Medium
+settings.medium	Средн.
+
+# en: High
+settings.high	Выс.
+
+# en: Ultra
+settings.ultra	Ультра
+
+# en: Minimal
+settings.minimal	Мин.
+
+# en: Normal
+settings.normal	Обычн.
+
+# en: Default
+settings.default	Стандарт
+
+# en: Animated
+settings.animated	Анимация
+
+# en: Static
+settings.static	Статика
+
+# en: Animated Sky
+settings.animated.sky	Анимированное небо
+
+# en: Quality Preset
+settings.quality.preset	Пресет качества
+
+# en: No Reason
+settings.team.kick.none	Без причины
+
+# en: This is a private game
+settings.team.kick.private	Это закрытая игра
+
+# en: Toxicity
+settings.team.kick.toxic	Токсичность
+
+# en: Griefing/Trolling
+settings.team.kick.griefing	Гриферство / троллинг
+
+# en: Cheating/Exploits
+settings.team.kick.exploits	Читы / эксплойты
+
+# en: Reason
+settings.team.kick.reason	Причина
+
+# en: Account Linking
+settings.account.link	Привязка аккаунта
+
+# en: Reason: {0}
+settings.team.kicked.reason	Причина: {0}
+
+# en: Juggernaut Unholstering
+settings.juggernautunholster	Оружие со спины (Джаггернаут)
+
+# en: When using Juggernaut, changes how the game determines which weapon you unholster from your back
+settings.juggernautunholster.tooltip	Как игра с Джаггернаутом выбирает, какое оружие ты достаёшь из-за спины
+
+# en: Hand Position
+settings.juggernautunholster.handposition	По положению руки
+
+# en: Handedness
+settings.juggernautunholster.handedness	По ведущей руке
+
+# en: Voice Muting
+settings.voicemuting	Режим микрофона
+
+# en: Push To Mute
+settings.pushtomute	Глушить по кнопке
+
+# en: Flick Wrist to Grab
+settings.wristflick	Притяжение взмахом кисти
+
+# en: When enabled, flick your wrist to force grab items
+settings.wristflick.tooltip	Взмахни кистью, чтобы притянуть предмет издалека
+
+# en: <size=130%>*</size> Experimental
+settings.experimental	<size=130%>*</size> Экспериментально
+
+# en: The video capture device has already been spawned
+settings.capture.device.spawned	Камера для записи уже создана
+
+# en: You must join a room before spawning the capture device
+settings.capture.device.mainmenu	Сначала зайди в комнату, потом создавай камеру
+
+# en: Friends of Friends
+settings.privacy.friendsoffriends	Друзья друзей
+
+# en: Swap Sticks
+settings.swapjoysticks.psvr2	Поменять стики местами
+
+# en: Swap the controls on the sticks from left to right
+settings.swapjoysticks.tooltip.psvr2	Меняет местами управление на левом и правом стике
+
+# en: Press and hold the left controller menu button for the options menu
+settings.hold.for.options.tooltip.psvr2	Зажми кнопку меню на левом контроллере, чтобы открыть настройки
+
+# en: Note: The headset microphone needs to be unmuted and your PlayStation*5 console's time zone settings need to be set to automatic.
+settings.repairvc.note3.psvr2	Внимание: микрофон шлема должен быть включён, а в настройках PlayStation*5 должен стоять автоматический часовой пояс.
+
+# en: Performance Info
+settings.system.info	Данные о производительности
+
+# en: Configure Holstering
+settings.configure.holstering	Настроить крепления
+
+# en: Auto Detect
+settings.auto.detect.quality	Авто
+
+# en: You have received a selfie photo
+settings.received.selfie	Тебе прислали селфи
+
+# en: Selfie Names: <color=green>Enabled</color>
+settings.selfie.names.enabled	Имена на селфи: <color=green>вкл.</color>
+
+# en: Selfie Names: <color=red>Disabled</color>
+settings.selfie.names.disabled	Имена на селфи: <color=red>выкл.</color>
+
+# en: LIV Tablet
+settings.inventory.liv.tablet	Планшет LIV
+
+# en: Only the host can spawn the capture device
+settings.capture.device.only.the.host	Создать камеру может только хост
+
+# en: Open Tuning Guide
+settings.open.tuning.guide	Открыть гайд по настройке
+
+# en: Video Recording Compatibility
+settings.capture.compatibility	Совместимость видеозаписи
+
+# en: <size=130%>*</size>Only enable this if video recording does not include other players' voices
+settings.capture.compatibility.tooltip	<size=130%>*</size>Включай, только если на записи не слышно других игроков
+
+# en: Limit Resolution Per Eye
+settings.limit.eye.buffer	Ограничить разрешение на глаз
+
+# en: Restart game to apply resolution changes
+settings.game.restart.resolution	Перезапусти игру, чтобы применить новое разрешение
+
+# en: Sync Physics with Framerate
+settings.sync.physics	Физика в такт кадрам
+
+# en: Run physics in sync with the framerate for smoother gameplay
+settings.sync.physics.tooltip	Физика считается синхронно с частотой кадров, игра идёт плавнее
+
+# en: Controller Calibration
+settings.adjust.controller.angles	Калибровка контроллеров
+
+# en: Reset Defaults
+settings.adjust.reset	Сбросить
+
+# en: Controller Angle Adjustments
+settings.controller.angle.title	Углы контроллера
+
+# en: Controller Position Adjustments
+settings.controller.pos.title	Смещение контроллера
+
+# en: Controller Pitch
+settings.controller.pitch	Наклон вверх-вниз
+
+# en: Controller Yaw
+settings.controller.yaw	Поворот влево-вправо
+
+# en: Controller Roll
+settings.controller.roll	Крен
+
+# en: Controller X Offset
+settings.controller.offset.x	Смещение по X
+
+# en: Controller Y Offset
+settings.controller.offset.y	Смещение по Y
+
+# en: Controller Z Offset
+settings.controller.offset.z	Смещение по Z
+
+# en: Enable Weather Effects
+settings.weather	Погодные эффекты
+
+# en: Enable environmental weather effects
+settings.weather.tooltip	Включить погодные эффекты в окружении
+
+# en: Hide DLC Kiosks
+settings.hide.kiosks	Скрыть киоски DLC
+
+# en: Hide the DLC kiosks in the Outpost for more immersion
+settings.hide.kiosks.tooltip	Убирает киоски DLC с аванпоста ради погружения
+
+# en: Jump Forward Assist
+settings.push.forward	Прыжок вперёд стиком
+
+# en: Press the turn/rotate stick forward to jump forward
+settings.push.forward.tooltip	Наклони стик поворота вперёд, чтобы прыгнуть вперёд
+
+# en: Grip Toggle
+settings.grip.toggle	Хват переключением
+
+# en: Experimental support for controller grip toggle
+settings.grip.toggle.tooltip	Экспериментально: хват включается и отпускается нажатием
+
+# en: Recording Mode: <color=green>Enabled</color>
+settings.recording.mode.enabled	Режим записи: <color=green>вкл.</color>
+
+# en: Streaming Mode: <color=green>Enabled</color>
+settings.streaming.mode.enabled	Режим стрима: <color=green>вкл.</color>
+
+# en: Camera
+settings.camera.mode	Камера
+
+# en: Stream
+settings.streaming.mode	Стрим
+
+# en: Frame Rate
+settings.framerate	Частота кадров
+
+# en: Lower frame rates can reduce slow-downs and extend battery life
+settings.framerate.tooltip	Низкая частота кадров уменьшает просадки и бережёт батарею
+
+# en: 72 fps
+settings.framerate.72	72 к/с
+
+# en: 80 fps
+settings.framerate.80	80 к/с
+
+# en: Enable Finger Tracking
+settings.finger.tracking	Отслеживание пальцев
+
+# en: Use your controller's touch sensors to curl your in-game fingers
+settings.finger.tracking.tooltip	Пальцы в игре сгибаются по сенсорам касания на контроллере
+
+# en: Foveated Rendering Level
+settings.foveated.rendering	Фовеальный рендеринг
+
+# en: Eye-Tracked Foveation
+settings.foveated.eyetracked	Фовеация по взгляду
+
+# en: Show Damage Dealt
+settings.damage.numbers	Показывать урон
+
+# en: Show floating numbers for damage dealt by player
+settings.damage.numbers.tooltip	Показывать цифры урона, который ты наносишь
+
+# en: Environment Reflections
+settings.env.reflections	Отражения окружения
+
+# en: Lightmap Quality
+settings.lightmap.quality	Качество карт освещения
+
+# en: Elder Explorers
+settings.matchmaking.elder	Взрослые
+
+# en: Not an Elder...
+settings.team.kick.notelder	Не взрослый...
+
+# en: Configure External Devices
+settings.configure.external.devices	Настроить внешние устройства
+
+# en: Enable OmniOne Treadmill
+settings.treadmill.enable	Включить дорожку OmniOne
+
+# en: Enable NPC Voice Commands
+settings.enable.npc.voice.commands	Голосовые команды для Новы
+
+# en: Press B to interact with Nova using voice commands (English only at this time)
+settings.enable.npc.voice.commands.tooltip	Нажми B, чтобы отдать Нове голосовую команду (пока только на английском)
+
+# en: Your voice is heard only by your party members and Nova. Voice commands are processed on your headset and are never sent to a server, saved, or shared.
+settings.enable.npc.voice.commands.privacy	Твой голос слышат только твой отряд и Нова. Команды распознаются прямо в шлеме: они не уходят на сервер, не сохраняются и никому не передаются.
+
+# en: Mirror Window
+settings.mirror.window	Окно на мониторе
+
+# en: LIV Tablet
+settings.mirror.window.livtablet	Планшет LIV
+
+# en: Spout [obs] Output
+settings.spout.output	Вывод Spout [obs]
+
+# en: *Note: When enabled, the LIV camera will also render when holstered
+settings.spout.output.note	*Если включено, камера LIV рендерит картинку, даже когда убрана
+
+# en: Water Effects
+settings.water.effects	Эффекты воды
+
+# en: Enable Haptics
+settings.enable.haptics	Вибрация
+
+# en: Enables controller haptic feedback
+settings.enable.haptics.tooltip	Включает вибрацию контроллеров

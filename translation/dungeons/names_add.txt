@@ -1,0 +1,1949 @@
+# Генератор названий подземелий: прилагательные и дополнения
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Abyssal
+dungeon.add.abyssal.var1	Бездонное
+
+# en: Abyssal
+dungeon.add.abyssal.var2	Бездонный
+
+# en: Abyssal
+dungeon.add.abyssal.var3	Бездонная
+
+# en: Abyssal
+dungeon.add.abyssal.var4	Бездонные
+
+# en: Arcane
+dungeon.add.arcane.var1	Колдовское
+
+# en: Arcane
+dungeon.add.arcane.var2	Колдовской
+
+# en: Arcane
+dungeon.add.arcane.var3	Колдовская
+
+# en: Arcane
+dungeon.add.arcane.var4	Колдовские
+
+# en: Blighted
+dungeon.add.blighted.var1	Гиблое
+
+# en: Blighted
+dungeon.add.blighted.var2	Гиблый
+
+# en: Blighted
+dungeon.add.blighted.var3	Гиблая
+
+# en: Blighted
+dungeon.add.blighted.var4	Гиблые
+
+# en: Cimmerian
+dungeon.add.cimmerian.var1	Киммерийское
+
+# en: Cimmerian
+dungeon.add.cimmerian.var2	Киммерийский
+
+# en: Cimmerian
+dungeon.add.cimmerian.var3	Киммерийская
+
+# en: Cimmerian
+dungeon.add.cimmerian.var4	Киммерийские
+
+# en: Cursed
+dungeon.add.cursed.var1	Проклятое
+
+# en: Cursed
+dungeon.add.cursed.var2	Проклятый
+
+# en: Cursed
+dungeon.add.cursed.var3	Проклятая
+
+# en: Cursed
+dungeon.add.cursed.var4	Проклятые
+
+# en: Darkened
+dungeon.add.darkened.var1	Потемневшее
+
+# en: Darkened
+dungeon.add.darkened.var2	Потемневший
+
+# en: Darkened
+dungeon.add.darkened.var3	Потемневшая
+
+# en: Darkened
+dungeon.add.darkened.var4	Потемневшие
+
+# en: Desolate
+dungeon.add.desolate.var1	Опустелое
+
+# en: Desolate
+dungeon.add.desolate.var2	Опустелый
+
+# en: Desolate
+dungeon.add.desolate.var3	Опустелая
+
+# en: Desolate
+dungeon.add.desolate.var4	Опустелые
+
+# en: Eerie
+dungeon.add.eerie.var1	Жуткое
+
+# en: Eerie
+dungeon.add.eerie.var2	Жуткий
+
+# en: Eerie
+dungeon.add.eerie.var3	Жуткая
+
+# en: Eerie
+dungeon.add.eerie.var4	Жуткие
+
+# en: Eldritch
+dungeon.add.eldritch.var1	Потустороннее
+
+# en: Eldritch
+dungeon.add.eldritch.var2	Потусторонний
+
+# en: Eldritch
+dungeon.add.eldritch.var3	Потусторонняя
+
+# en: Eldritch
+dungeon.add.eldritch.var4	Потусторонние
+
+# en: Ephemeral
+dungeon.add.ephemeral.var1	Зыбкое
+
+# en: Ephemeral
+dungeon.add.ephemeral.var2	Зыбкий
+
+# en: Ephemeral
+dungeon.add.ephemeral.var3	Зыбкая
+
+# en: Ephemeral
+dungeon.add.ephemeral.var4	Зыбкие
+
+# en: Eternal
+dungeon.add.eternal.var1	Вечное
+
+# en: Eternal
+dungeon.add.eternal.var2	Вечный
+
+# en: Eternal
+dungeon.add.eternal.var3	Вечная
+
+# en: Eternal
+dungeon.add.eternal.var4	Вечные
+
+# en: Forbidden
+dungeon.add.forbidden.var1	Запретное
+
+# en: Forbidden
+dungeon.add.forbidden.var2	Запретный
+
+# en: Forbidden
+dungeon.add.forbidden.var3	Запретная
+
+# en: Forbidden
+dungeon.add.forbidden.var4	Запретные
+
+# en: Forsaken
+dungeon.add.forsaken.var1	Покинутое
+
+# en: Forsaken
+dungeon.add.forsaken.var2	Покинутый
+
+# en: Forsaken
+dungeon.add.forsaken.var3	Покинутая
+
+# en: Forsaken
+dungeon.add.forsaken.var4	Покинутые
+
+# en: Grimdark
+dungeon.add.grimdark.var1	Мрачное
+
+# en: Grimdark
+dungeon.add.grimdark.var2	Мрачный
+
+# en: Grimdark
+dungeon.add.grimdark.var3	Мрачная
+
+# en: Grimdark
+dungeon.add.grimdark.var4	Мрачные
+
+# en: Haunted
+dungeon.add.haunted.var1	Призрачное
+
+# en: Haunted
+dungeon.add.haunted.var2	Призрачный
+
+# en: Haunted
+dungeon.add.haunted.var3	Призрачная
+
+# en: Haunted
+dungeon.add.haunted.var4	Призрачные
+
+# en: Infernal
+dungeon.add.infernal.var1	Адское
+
+# en: Infernal
+dungeon.add.infernal.var2	Адский
+
+# en: Infernal
+dungeon.add.infernal.var3	Адская
+
+# en: Infernal
+dungeon.add.infernal.var4	Адские
+
+# en: Lost
+dungeon.add.lost.var1	Затерянное
+
+# en: Lost
+dungeon.add.lost.var2	Затерянный
+
+# en: Lost
+dungeon.add.lost.var3	Затерянная
+
+# en: Lost
+dungeon.add.lost.var4	Затерянные
+
+# en: Magmar
+dungeon.add.magmar.var1	Магмовое
+
+# en: Magmar
+dungeon.add.magmar.var2	Магмовый
+
+# en: Magmar
+dungeon.add.magmar.var3	Магмовая
+
+# en: Magmar
+dungeon.add.magmar.var4	Магмовые
+
+# en: Maleficent
+dungeon.add.maleficent.var1	Злокозненное
+
+# en: Maleficent
+dungeon.add.maleficent.var2	Злокозненный
+
+# en: Maleficent
+dungeon.add.maleficent.var3	Злокозненная
+
+# en: Maleficent
+dungeon.add.maleficent.var4	Злокозненные
+
+# en: Malevolent
+dungeon.add.malevolent.var1	Злобное
+
+# en: Malevolent
+dungeon.add.malevolent.var2	Злобный
+
+# en: Malevolent
+dungeon.add.malevolent.var3	Злобная
+
+# en: Malevolent
+dungeon.add.malevolent.var4	Злобные
+
+# en: Netherworld
+dungeon.add.netherworld.var1	Загробное
+
+# en: Netherworld
+dungeon.add.netherworld.var2	Загробный
+
+# en: Netherworld
+dungeon.add.netherworld.var3	Загробная
+
+# en: Netherworld
+dungeon.add.netherworld.var4	Загробные
+
+# en: Obsidian
+dungeon.add.obsidian.var1	Обсидиановое
+
+# en: Obsidian
+dungeon.add.obsidian.var2	Обсидиановый
+
+# en: Obsidian
+dungeon.add.obsidian.var3	Обсидиановая
+
+# en: Obsidian
+dungeon.add.obsidian.var4	Обсидиановые
+
+# en: Occult
+dungeon.add.occult.var1	Оккультное
+
+# en: Occult
+dungeon.add.occult.var2	Оккультный
+
+# en: Occult
+dungeon.add.occult.var3	Оккультная
+
+# en: Occult
+dungeon.add.occult.var4	Оккультные
+
+# en: of Death
+dungeon.add.of.death.var1	Смерти
+
+# en: of Death
+dungeon.add.of.death.var2	Смерти
+
+# en: of Death
+dungeon.add.of.death.var3	Смерти
+
+# en: of Death
+dungeon.add.of.death.var4	Смерти
+
+# en: of Despair
+dungeon.add.of.despair.var1	Отчаяния
+
+# en: of Despair
+dungeon.add.of.despair.var2	Отчаяния
+
+# en: of Despair
+dungeon.add.of.despair.var3	Отчаяния
+
+# en: of Despair
+dungeon.add.of.despair.var4	Отчаяния
+
+# en: of Horror
+dungeon.add.of.horror.var1	Ужаса
+
+# en: of Horror
+dungeon.add.of.horror.var2	Ужаса
+
+# en: of Horror
+dungeon.add.of.horror.var3	Ужаса
+
+# en: of Horror
+dungeon.add.of.horror.var4	Ужаса
+
+# en: of the Lost
+dungeon.add.of.the.lost.var1	Заблудших
+
+# en: of the Lost
+dungeon.add.of.the.lost.var2	Заблудших
+
+# en: of the Lost
+dungeon.add.of.the.lost.var3	Заблудших
+
+# en: of the Lost
+dungeon.add.of.the.lost.var4	Заблудших
+
+# en: Phantom
+dungeon.add.phantom.var1	Фантомное
+
+# en: Phantom
+dungeon.add.phantom.var2	Фантомный
+
+# en: Phantom
+dungeon.add.phantom.var3	Фантомная
+
+# en: Phantom
+dungeon.add.phantom.var4	Фантомные
+
+# en: Profitable
+dungeon.add.profitable.var1	Прибыльное
+
+# en: Profitable
+dungeon.add.profitable.var2	Прибыльный
+
+# en: Profitable
+dungeon.add.profitable.var3	Прибыльная
+
+# en: Profitable
+dungeon.add.profitable.var4	Прибыльные
+
+# en: Scorched
+dungeon.add.scorched.var1	Выжженное
+
+# en: Scorched
+dungeon.add.scorched.var2	Выжженный
+
+# en: Scorched
+dungeon.add.scorched.var3	Выжженная
+
+# en: Scorched
+dungeon.add.scorched.var4	Выжженные
+
+# en: Shadowed
+dungeon.add.shadowed.var1	Затенённое
+
+# en: Shadowed
+dungeon.add.shadowed.var2	Затенённый
+
+# en: Shadowed
+dungeon.add.shadowed.var3	Затенённая
+
+# en: Shadowed
+dungeon.add.shadowed.var4	Затенённые
+
+# en: Sinister
+dungeon.add.sinister.var1	Зловещее
+
+# en: Sinister
+dungeon.add.sinister.var2	Зловещий
+
+# en: Sinister
+dungeon.add.sinister.var3	Зловещая
+
+# en: Sinister
+dungeon.add.sinister.var4	Зловещие
+
+# en: The Stygian
+dungeon.add.the stygian.var1	Стигийское
+
+# en: The Stygian
+dungeon.add.the stygian.var2	Стигийский
+
+# en: The Stygian
+dungeon.add.the stygian.var3	Стигийская
+
+# en: The Stygian
+dungeon.add.the stygian.var4	Стигийские
+
+# en: Twilight
+dungeon.add.twilight.var1	Сумеречное
+
+# en: Twilight
+dungeon.add.twilight.var2	Сумеречный
+
+# en: Twilight
+dungeon.add.twilight.var3	Сумеречная
+
+# en: Twilight
+dungeon.add.twilight.var4	Сумеречные
+
+# en: Veiled
+dungeon.add.veiled.var1	Потаённое
+
+# en: Veiled
+dungeon.add.veiled.var2	Потаённый
+
+# en: Veiled
+dungeon.add.veiled.var3	Потаённая
+
+# en: Veiled
+dungeon.add.veiled.var4	Потаённые
+
+# en: Voided
+dungeon.add.voided.var1	Пустотное
+
+# en: Voided
+dungeon.add.voided.var2	Пустотный
+
+# en: Voided
+dungeon.add.voided.var3	Пустотная
+
+# en: Voided
+dungeon.add.voided.var4	Пустотные
+
+# en: Chthonic
+dungeon.add.underworld.chthonic.var1	Хтоническое
+
+# en: Chthonic
+dungeon.add.underworld.chthonic.var2	Хтонический
+
+# en: Chthonic
+dungeon.add.underworld.chthonic.var3	Хтоническая
+
+# en: Chthonic
+dungeon.add.underworld.chthonic.var4	Хтонические
+
+# en: Crystalline
+dungeon.add.underworld.crystalline.var1	Кристальное
+
+# en: Crystalline
+dungeon.add.underworld.crystalline.var2	Кристальный
+
+# en: Crystalline
+dungeon.add.underworld.crystalline.var3	Кристальная
+
+# en: Crystalline
+dungeon.add.underworld.crystalline.var4	Кристальные
+
+# en: Dripping
+dungeon.add.underworld.dripping.var1	Сырое
+
+# en: Dripping
+dungeon.add.underworld.dripping.var2	Сырой
+
+# en: Dripping
+dungeon.add.underworld.dripping.var3	Сырая
+
+# en: Dripping
+dungeon.add.underworld.dripping.var4	Сырые
+
+# en: Echoing
+dungeon.add.underworld.echoing.var1	Гулкое
+
+# en: Echoing
+dungeon.add.underworld.echoing.var2	Гулкий
+
+# en: Echoing
+dungeon.add.underworld.echoing.var3	Гулкая
+
+# en: Echoing
+dungeon.add.underworld.echoing.var4	Гулкие
+
+# en: Lightless
+dungeon.add.underworld.lightless.var1	Непроглядное
+
+# en: Lightless
+dungeon.add.underworld.lightless.var2	Непроглядный
+
+# en: Lightless
+dungeon.add.underworld.lightless.var3	Непроглядная
+
+# en: Lightless
+dungeon.add.underworld.lightless.var4	Непроглядные
+
+# en: Subterranean
+dungeon.add.underworld.subterranean.var1	Подгорное
+
+# en: Subterranean
+dungeon.add.underworld.subterranean.var2	Подгорный
+
+# en: Subterranean
+dungeon.add.underworld.subterranean.var3	Подгорная
+
+# en: Subterranean
+dungeon.add.underworld.subterranean.var4	Подгорные
+
+# en: Sunless
+dungeon.add.underworld.sunless.var1	Бессолнечное
+
+# en: Sunless
+dungeon.add.underworld.sunless.var2	Бессолнечный
+
+# en: Sunless
+dungeon.add.underworld.sunless.var3	Бессолнечная
+
+# en: Sunless
+dungeon.add.underworld.sunless.var4	Бессолнечные
+
+# en: of Many Eyes
+dungeon.add.underworld.of.many.eyes.var1	Тысячи Глаз
+
+# en: of Many Eyes
+dungeon.add.underworld.of.many.eyes.var2	Тысячи Глаз
+
+# en: of Many Eyes
+dungeon.add.underworld.of.many.eyes.var3	Тысячи Глаз
+
+# en: of Many Eyes
+dungeon.add.underworld.of.many.eyes.var4	Тысячи Глаз
+
+# en: of the Blind
+dungeon.add.underworld.of.the.blind.var1	Слепцов
+
+# en: of the Blind
+dungeon.add.underworld.of.the.blind.var2	Слепцов
+
+# en: of the Blind
+dungeon.add.underworld.of.the.blind.var3	Слепцов
+
+# en: of the Blind
+dungeon.add.underworld.of.the.blind.var4	Слепцов
+
+# en: of the Brood
+dungeon.add.underworld.of.the.brood.var1	Выводка
+
+# en: of the Brood
+dungeon.add.underworld.of.the.brood.var2	Выводка
+
+# en: of the Brood
+dungeon.add.underworld.of.the.brood.var3	Выводка
+
+# en: of the Brood
+dungeon.add.underworld.of.the.brood.var4	Выводка
+
+# en: of the Deep
+dungeon.add.underworld.of.the.deep.var1	Бездны
+
+# en: of the Deep
+dungeon.add.underworld.of.the.deep.var2	Бездны
+
+# en: of the Deep
+dungeon.add.underworld.of.the.deep.var3	Бездны
+
+# en: of the Deep
+dungeon.add.underworld.of.the.deep.var4	Бездны
+
+# en: of Terror
+dungeon.add.underworld.of.terror.var1	Кошмаров
+
+# en: of Terror
+dungeon.add.underworld.of.terror.var2	Кошмаров
+
+# en: of Terror
+dungeon.add.underworld.of.terror.var3	Кошмаров
+
+# en: of Terror
+dungeon.add.underworld.of.terror.var4	Кошмаров
+
+# en: Buried
+dungeon.add.sandstorm.buried.var1	Погребённое
+
+# en: Buried
+dungeon.add.sandstorm.buried.var2	Погребённый
+
+# en: Buried
+dungeon.add.sandstorm.buried.var3	Погребённая
+
+# en: Buried
+dungeon.add.sandstorm.buried.var4	Погребённые
+
+# en: Deserted
+dungeon.add.sandstorm.deserted.var1	Безлюдное
+
+# en: Deserted
+dungeon.add.sandstorm.deserted.var2	Безлюдный
+
+# en: Deserted
+dungeon.add.sandstorm.deserted.var3	Безлюдная
+
+# en: Deserted
+dungeon.add.sandstorm.deserted.var4	Безлюдные
+
+# en: Gilded
+dungeon.add.sandstorm.gilded.var1	Позолоченное
+
+# en: Gilded
+dungeon.add.sandstorm.gilded.var2	Позолоченный
+
+# en: Gilded
+dungeon.add.sandstorm.gilded.var3	Позолоченная
+
+# en: Gilded
+dungeon.add.sandstorm.gilded.var4	Позолоченные
+
+# en: Parched
+dungeon.add.sandstorm.parched.var1	Иссохшее
+
+# en: Parched
+dungeon.add.sandstorm.parched.var2	Иссохший
+
+# en: Parched
+dungeon.add.sandstorm.parched.var3	Иссохшая
+
+# en: Parched
+dungeon.add.sandstorm.parched.var4	Иссохшие
+
+# en: Sunbaked
+dungeon.add.sandstorm.sunbaked.var1	Знойное
+
+# en: Sunbaked
+dungeon.add.sandstorm.sunbaked.var2	Знойный
+
+# en: Sunbaked
+dungeon.add.sandstorm.sunbaked.var3	Знойная
+
+# en: Sunbaked
+dungeon.add.sandstorm.sunbaked.var4	Знойные
+
+# en: of Dust
+dungeon.add.sandstorm.of.dust.var1	Пыли
+
+# en: of Dust
+dungeon.add.sandstorm.of.dust.var2	Пыли
+
+# en: of Dust
+dungeon.add.sandstorm.of.dust.var3	Пыли
+
+# en: of Dust
+dungeon.add.sandstorm.of.dust.var4	Пыли
+
+# en: of the Sands
+dungeon.add.sandstorm.of.the.sands.var1	Пустыни
+
+# en: of the Sands
+dungeon.add.sandstorm.of.the.sands.var2	Пустыни
+
+# en: of the Sands
+dungeon.add.sandstorm.of.the.sands.var3	Пустыни
+
+# en: of the Sands
+dungeon.add.sandstorm.of.the.sands.var4	Пустыни
+
+# en: of the Scorpion
+dungeon.add.sandstorm.of.the.scorpion.var1	Скорпиона
+
+# en: of the Scorpion
+dungeon.add.sandstorm.of.the.scorpion.var2	Скорпиона
+
+# en: of the Scorpion
+dungeon.add.sandstorm.of.the.scorpion.var3	Скорпиона
+
+# en: of the Scorpion
+dungeon.add.sandstorm.of.the.scorpion.var4	Скорпиона
+
+# en: of the Swarm
+dungeon.add.sandstorm.of.the.swarm.var1	Роя
+
+# en: of the Swarm
+dungeon.add.sandstorm.of.the.swarm.var2	Роя
+
+# en: of the Swarm
+dungeon.add.sandstorm.of.the.swarm.var3	Роя
+
+# en: of the Swarm
+dungeon.add.sandstorm.of.the.swarm.var4	Роя
+
+# en: Accursed
+dungeon.add.accursed.var1	Окаянное
+
+# en: Accursed
+dungeon.add.accursed.var2	Окаянный
+
+# en: Accursed
+dungeon.add.accursed.var3	Окаянная
+
+# en: Accursed
+dungeon.add.accursed.var4	Окаянные
+
+# en: Ancient
+dungeon.add.ancient.var1	Древнее
+
+# en: Ancient
+dungeon.add.ancient.var2	Древний
+
+# en: Ancient
+dungeon.add.ancient.var3	Древняя
+
+# en: Ancient
+dungeon.add.ancient.var4	Древние
+
+# en: Baleful
+dungeon.add.baleful.var1	Пагубное
+
+# en: Baleful
+dungeon.add.baleful.var2	Пагубный
+
+# en: Baleful
+dungeon.add.baleful.var3	Пагубная
+
+# en: Baleful
+dungeon.add.baleful.var4	Пагубные
+
+# en: Benighted
+dungeon.add.benighted.var1	Помрачённое
+
+# en: Benighted
+dungeon.add.benighted.var2	Помрачённый
+
+# en: Benighted
+dungeon.add.benighted.var3	Помрачённая
+
+# en: Benighted
+dungeon.add.benighted.var4	Помрачённые
+
+# en: Blackened
+dungeon.add.blackened.var1	Почерневшее
+
+# en: Blackened
+dungeon.add.blackened.var2	Почерневший
+
+# en: Blackened
+dungeon.add.blackened.var3	Почерневшая
+
+# en: Blackened
+dungeon.add.blackened.var4	Почерневшие
+
+# en: Bleak
+dungeon.add.bleak.var1	Угрюмое
+
+# en: Bleak
+dungeon.add.bleak.var2	Угрюмый
+
+# en: Bleak
+dungeon.add.bleak.var3	Угрюмая
+
+# en: Bleak
+dungeon.add.bleak.var4	Угрюмые
+
+# en: Dread
+dungeon.add.dread.var1	Грозное
+
+# en: Dread
+dungeon.add.dread.var2	Грозный
+
+# en: Dread
+dungeon.add.dread.var3	Грозная
+
+# en: Dread
+dungeon.add.dread.var4	Грозные
+
+# en: Fallen
+dungeon.add.fallen.var1	Падшее
+
+# en: Fallen
+dungeon.add.fallen.var2	Падший
+
+# en: Fallen
+dungeon.add.fallen.var3	Падшая
+
+# en: Fallen
+dungeon.add.fallen.var4	Падшие
+
+# en: Forgotten
+dungeon.add.forgotten.var1	Забытое
+
+# en: Forgotten
+dungeon.add.forgotten.var2	Забытый
+
+# en: Forgotten
+dungeon.add.forgotten.var3	Забытая
+
+# en: Forgotten
+dungeon.add.forgotten.var4	Забытые
+
+# en: Forlorn
+dungeon.add.forlorn.var1	Сиротливое
+
+# en: Forlorn
+dungeon.add.forlorn.var2	Сиротливый
+
+# en: Forlorn
+dungeon.add.forlorn.var3	Сиротливая
+
+# en: Forlorn
+dungeon.add.forlorn.var4	Сиротливые
+
+# en: Hidden
+dungeon.add.hidden.var1	Скрытое
+
+# en: Hidden
+dungeon.add.hidden.var2	Скрытый
+
+# en: Hidden
+dungeon.add.hidden.var3	Скрытая
+
+# en: Hidden
+dungeon.add.hidden.var4	Скрытые
+
+# en: Moonless
+dungeon.add.moonless.var1	Безлунное
+
+# en: Moonless
+dungeon.add.moonless.var2	Безлунный
+
+# en: Moonless
+dungeon.add.moonless.var3	Безлунная
+
+# en: Moonless
+dungeon.add.moonless.var4	Безлунные
+
+# en: Nameless
+dungeon.add.nameless.var1	Безымянное
+
+# en: Nameless
+dungeon.add.nameless.var2	Безымянный
+
+# en: Nameless
+dungeon.add.nameless.var3	Безымянная
+
+# en: Nameless
+dungeon.add.nameless.var4	Безымянные
+
+# en: Ominous
+dungeon.add.ominous.var1	Недоброе
+
+# en: Ominous
+dungeon.add.ominous.var2	Недобрый
+
+# en: Ominous
+dungeon.add.ominous.var3	Недобрая
+
+# en: Ominous
+dungeon.add.ominous.var4	Недобрые
+
+# en: Profane
+dungeon.add.profane.var1	Осквернённое
+
+# en: Profane
+dungeon.add.profane.var2	Осквернённый
+
+# en: Profane
+dungeon.add.profane.var3	Осквернённая
+
+# en: Profane
+dungeon.add.profane.var4	Осквернённые
+
+# en: Ruined
+dungeon.add.ruined.var1	Разорённое
+
+# en: Ruined
+dungeon.add.ruined.var2	Разорённый
+
+# en: Ruined
+dungeon.add.ruined.var3	Разорённая
+
+# en: Ruined
+dungeon.add.ruined.var4	Разорённые
+
+# en: Silent
+dungeon.add.silent.var1	Безмолвное
+
+# en: Silent
+dungeon.add.silent.var2	Безмолвный
+
+# en: Silent
+dungeon.add.silent.var3	Безмолвная
+
+# en: Silent
+dungeon.add.silent.var4	Безмолвные
+
+# en: Sunken
+dungeon.add.sunken.var1	Затопленное
+
+# en: Sunken
+dungeon.add.sunken.var2	Затопленный
+
+# en: Sunken
+dungeon.add.sunken.var3	Затопленная
+
+# en: Sunken
+dungeon.add.sunken.var4	Затопленные
+
+# en: Tenebrous
+dungeon.add.tenebrous.var1	Мглистое
+
+# en: Tenebrous
+dungeon.add.tenebrous.var2	Мглистый
+
+# en: Tenebrous
+dungeon.add.tenebrous.var3	Мглистая
+
+# en: Tenebrous
+dungeon.add.tenebrous.var4	Мглистые
+
+# en: Umbral
+dungeon.add.umbral.var1	Теневое
+
+# en: Umbral
+dungeon.add.umbral.var2	Теневой
+
+# en: Umbral
+dungeon.add.umbral.var3	Теневая
+
+# en: Umbral
+dungeon.add.umbral.var4	Теневые
+
+# en: Unholy
+dungeon.add.unholy.var1	Нечестивое
+
+# en: Unholy
+dungeon.add.unholy.var2	Нечестивый
+
+# en: Unholy
+dungeon.add.unholy.var3	Нечестивая
+
+# en: Unholy
+dungeon.add.unholy.var4	Нечестивые
+
+# en: Wicked
+dungeon.add.wicked.var1	Порочное
+
+# en: Wicked
+dungeon.add.wicked.var2	Порочный
+
+# en: Wicked
+dungeon.add.wicked.var3	Порочная
+
+# en: Wicked
+dungeon.add.wicked.var4	Порочные
+
+# en: Wretched
+dungeon.add.wretched.var1	Злосчастное
+
+# en: Wretched
+dungeon.add.wretched.var2	Злосчастный
+
+# en: Wretched
+dungeon.add.wretched.var3	Злосчастная
+
+# en: Wretched
+dungeon.add.wretched.var4	Злосчастные
+
+# en: of Doom
+dungeon.add.of.doom.var1	Рока
+
+# en: of Doom
+dungeon.add.of.doom.var2	Рока
+
+# en: of Doom
+dungeon.add.of.doom.var3	Рока
+
+# en: of Doom
+dungeon.add.of.doom.var4	Рока
+
+# en: of Dread
+dungeon.add.of.dread.var1	Страха
+
+# en: of Dread
+dungeon.add.of.dread.var2	Страха
+
+# en: of Dread
+dungeon.add.of.dread.var3	Страха
+
+# en: of Dread
+dungeon.add.of.dread.var4	Страха
+
+# en: of Echoes
+dungeon.add.of.echoes.var1	Отголосков
+
+# en: of Echoes
+dungeon.add.of.echoes.var2	Отголосков
+
+# en: of Echoes
+dungeon.add.of.echoes.var3	Отголосков
+
+# en: of Echoes
+dungeon.add.of.echoes.var4	Отголосков
+
+# en: of Madness
+dungeon.add.of.madness.var1	Безумия
+
+# en: of Madness
+dungeon.add.of.madness.var2	Безумия
+
+# en: of Madness
+dungeon.add.of.madness.var3	Безумия
+
+# en: of Madness
+dungeon.add.of.madness.var4	Безумия
+
+# en: of Night
+dungeon.add.of.night.var1	Ночи
+
+# en: of Night
+dungeon.add.of.night.var2	Ночи
+
+# en: of Night
+dungeon.add.of.night.var3	Ночи
+
+# en: of Night
+dungeon.add.of.night.var4	Ночи
+
+# en: of Ruin
+dungeon.add.of.ruin.var1	Погибели
+
+# en: of Ruin
+dungeon.add.of.ruin.var2	Погибели
+
+# en: of Ruin
+dungeon.add.of.ruin.var3	Погибели
+
+# en: of Ruin
+dungeon.add.of.ruin.var4	Погибели
+
+# en: of Shadows
+dungeon.add.of.shadows.var1	Теней
+
+# en: of Shadows
+dungeon.add.of.shadows.var2	Теней
+
+# en: of Shadows
+dungeon.add.of.shadows.var3	Теней
+
+# en: of Shadows
+dungeon.add.of.shadows.var4	Теней
+
+# en: of Sorrow
+dungeon.add.of.sorrow.var1	Скорби
+
+# en: of Sorrow
+dungeon.add.of.sorrow.var2	Скорби
+
+# en: of Sorrow
+dungeon.add.of.sorrow.var3	Скорби
+
+# en: of Sorrow
+dungeon.add.of.sorrow.var4	Скорби
+
+# en: of the Damned
+dungeon.add.of.the.damned.var1	Проклятых
+
+# en: of the Damned
+dungeon.add.of.the.damned.var2	Проклятых
+
+# en: of the Damned
+dungeon.add.of.the.damned.var3	Проклятых
+
+# en: of the Damned
+dungeon.add.of.the.damned.var4	Проклятых
+
+# en: of the Fallen
+dungeon.add.of.the.fallen.var1	Павших
+
+# en: of the Fallen
+dungeon.add.of.the.fallen.var2	Павших
+
+# en: of the Fallen
+dungeon.add.of.the.fallen.var3	Павших
+
+# en: of the Fallen
+dungeon.add.of.the.fallen.var4	Павших
+
+# en: of the Forgotten
+dungeon.add.of.the.forgotten.var1	Забытых
+
+# en: of the Forgotten
+dungeon.add.of.the.forgotten.var2	Забытых
+
+# en: of the Forgotten
+dungeon.add.of.the.forgotten.var3	Забытых
+
+# en: of the Forgotten
+dungeon.add.of.the.forgotten.var4	Забытых
+
+# en: of Torment
+dungeon.add.of.torment.var1	Мучений
+
+# en: of Torment
+dungeon.add.of.torment.var2	Мучений
+
+# en: of Torment
+dungeon.add.of.torment.var3	Мучений
+
+# en: of Torment
+dungeon.add.of.torment.var4	Мучений
+
+# en: of Whispers
+dungeon.add.of.whispers.var1	Шёпота
+
+# en: of Whispers
+dungeon.add.of.whispers.var2	Шёпота
+
+# en: of Whispers
+dungeon.add.of.whispers.var3	Шёпота
+
+# en: of Whispers
+dungeon.add.of.whispers.var4	Шёпота
+
+# en: Befouled
+dungeon.add.vilehalls.befouled.var1	Опоганенное
+
+# en: Befouled
+dungeon.add.vilehalls.befouled.var2	Опоганенный
+
+# en: Befouled
+dungeon.add.vilehalls.befouled.var3	Опоганенная
+
+# en: Befouled
+dungeon.add.vilehalls.befouled.var4	Опоганенные
+
+# en: Corrupted
+dungeon.add.vilehalls.corrupted.var1	Порченое
+
+# en: Corrupted
+dungeon.add.vilehalls.corrupted.var2	Порченый
+
+# en: Corrupted
+dungeon.add.vilehalls.corrupted.var3	Порченая
+
+# en: Corrupted
+dungeon.add.vilehalls.corrupted.var4	Порченые
+
+# en: Festering
+dungeon.add.vilehalls.festering.var1	Гноящееся
+
+# en: Festering
+dungeon.add.vilehalls.festering.var2	Гноящийся
+
+# en: Festering
+dungeon.add.vilehalls.festering.var3	Гноящаяся
+
+# en: Festering
+dungeon.add.vilehalls.festering.var4	Гноящиеся
+
+# en: Fetid
+dungeon.add.vilehalls.fetid.var1	Смрадное
+
+# en: Fetid
+dungeon.add.vilehalls.fetid.var2	Смрадный
+
+# en: Fetid
+dungeon.add.vilehalls.fetid.var3	Смрадная
+
+# en: Fetid
+dungeon.add.vilehalls.fetid.var4	Смрадные
+
+# en: Miasmic
+dungeon.add.vilehalls.miasmic.var1	Удушливое
+
+# en: Miasmic
+dungeon.add.vilehalls.miasmic.var2	Удушливый
+
+# en: Miasmic
+dungeon.add.vilehalls.miasmic.var3	Удушливая
+
+# en: Miasmic
+dungeon.add.vilehalls.miasmic.var4	Удушливые
+
+# en: Noxious
+dungeon.add.vilehalls.noxious.var1	Ядовитое
+
+# en: Noxious
+dungeon.add.vilehalls.noxious.var2	Ядовитый
+
+# en: Noxious
+dungeon.add.vilehalls.noxious.var3	Ядовитая
+
+# en: Noxious
+dungeon.add.vilehalls.noxious.var4	Ядовитые
+
+# en: Pestilent
+dungeon.add.vilehalls.pestilent.var1	Заразное
+
+# en: Pestilent
+dungeon.add.vilehalls.pestilent.var2	Заразный
+
+# en: Pestilent
+dungeon.add.vilehalls.pestilent.var3	Заразная
+
+# en: Pestilent
+dungeon.add.vilehalls.pestilent.var4	Заразные
+
+# en: Putrid
+dungeon.add.vilehalls.putrid.var1	Гнилое
+
+# en: Putrid
+dungeon.add.vilehalls.putrid.var2	Гнилой
+
+# en: Putrid
+dungeon.add.vilehalls.putrid.var3	Гнилая
+
+# en: Putrid
+dungeon.add.vilehalls.putrid.var4	Гнилые
+
+# en: Rancid
+dungeon.add.vilehalls.rancid.var1	Прогорклое
+
+# en: Rancid
+dungeon.add.vilehalls.rancid.var2	Прогорклый
+
+# en: Rancid
+dungeon.add.vilehalls.rancid.var3	Прогорклая
+
+# en: Rancid
+dungeon.add.vilehalls.rancid.var4	Прогорклые
+
+# en: Rotting
+dungeon.add.vilehalls.rotting.var1	Прелое
+
+# en: Rotting
+dungeon.add.vilehalls.rotting.var2	Прелый
+
+# en: Rotting
+dungeon.add.vilehalls.rotting.var3	Прелая
+
+# en: Rotting
+dungeon.add.vilehalls.rotting.var4	Прелые
+
+# en: Toxic
+dungeon.add.vilehalls.toxic.var1	Токсичное
+
+# en: Toxic
+dungeon.add.vilehalls.toxic.var2	Токсичный
+
+# en: Toxic
+dungeon.add.vilehalls.toxic.var3	Токсичная
+
+# en: Toxic
+dungeon.add.vilehalls.toxic.var4	Токсичные
+
+# en: Oozing
+dungeon.add.vilehalls.oozing.var1	Сочащееся
+
+# en: Oozing
+dungeon.add.vilehalls.oozing.var2	Сочащийся
+
+# en: Oozing
+dungeon.add.vilehalls.oozing.var3	Сочащаяся
+
+# en: Oozing
+dungeon.add.vilehalls.oozing.var4	Сочащиеся
+
+# en: of Decay
+dungeon.add.vilehalls.of.decay.var1	Распада
+
+# en: of Decay
+dungeon.add.vilehalls.of.decay.var2	Распада
+
+# en: of Decay
+dungeon.add.vilehalls.of.decay.var3	Распада
+
+# en: of Decay
+dungeon.add.vilehalls.of.decay.var4	Распада
+
+# en: of Filth
+dungeon.add.vilehalls.of.filth.var1	Нечистот
+
+# en: of Filth
+dungeon.add.vilehalls.of.filth.var2	Нечистот
+
+# en: of Filth
+dungeon.add.vilehalls.of.filth.var3	Нечистот
+
+# en: of Filth
+dungeon.add.vilehalls.of.filth.var4	Нечистот
+
+# en: of Pestilence
+dungeon.add.vilehalls.of.pestilence.var1	Мора
+
+# en: of Pestilence
+dungeon.add.vilehalls.of.pestilence.var2	Мора
+
+# en: of Pestilence
+dungeon.add.vilehalls.of.pestilence.var3	Мора
+
+# en: of Pestilence
+dungeon.add.vilehalls.of.pestilence.var4	Мора
+
+# en: of Rot
+dungeon.add.vilehalls.of.rot.var1	Гнили
+
+# en: of Rot
+dungeon.add.vilehalls.of.rot.var2	Гнили
+
+# en: of Rot
+dungeon.add.vilehalls.of.rot.var3	Гнили
+
+# en: of Rot
+dungeon.add.vilehalls.of.rot.var4	Гнили
+
+# en: of the Ooze
+dungeon.add.vilehalls.of.the.ooze.var1	Слизи
+
+# en: of the Ooze
+dungeon.add.vilehalls.of.the.ooze.var2	Слизи
+
+# en: of the Ooze
+dungeon.add.vilehalls.of.the.ooze.var3	Слизи
+
+# en: of the Ooze
+dungeon.add.vilehalls.of.the.ooze.var4	Слизи
+
+# en: of the Plague
+dungeon.add.vilehalls.of.the.plague.var1	Чумы
+
+# en: of the Plague
+dungeon.add.vilehalls.of.the.plague.var2	Чумы
+
+# en: of the Plague
+dungeon.add.vilehalls.of.the.plague.var3	Чумы
+
+# en: of the Plague
+dungeon.add.vilehalls.of.the.plague.var4	Чумы
+
+# en: Ashen
+dungeon.add.lavaforge.ashen.var1	Пепельное
+
+# en: Ashen
+dungeon.add.lavaforge.ashen.var2	Пепельный
+
+# en: Ashen
+dungeon.add.lavaforge.ashen.var3	Пепельная
+
+# en: Ashen
+dungeon.add.lavaforge.ashen.var4	Пепельные
+
+# en: Blazing
+dungeon.add.lavaforge.blazing.var1	Пылающее
+
+# en: Blazing
+dungeon.add.lavaforge.blazing.var2	Пылающий
+
+# en: Blazing
+dungeon.add.lavaforge.blazing.var3	Пылающая
+
+# en: Blazing
+dungeon.add.lavaforge.blazing.var4	Пылающие
+
+# en: Brimstone
+dungeon.add.lavaforge.brimstone.var1	Серное
+
+# en: Brimstone
+dungeon.add.lavaforge.brimstone.var2	Серный
+
+# en: Brimstone
+dungeon.add.lavaforge.brimstone.var3	Серная
+
+# en: Brimstone
+dungeon.add.lavaforge.brimstone.var4	Серные
+
+# en: Charred
+dungeon.add.lavaforge.charred.var1	Обугленное
+
+# en: Charred
+dungeon.add.lavaforge.charred.var2	Обугленный
+
+# en: Charred
+dungeon.add.lavaforge.charred.var3	Обугленная
+
+# en: Charred
+dungeon.add.lavaforge.charred.var4	Обугленные
+
+# en: Cindered
+dungeon.add.lavaforge.cindered.var1	Испепелённое
+
+# en: Cindered
+dungeon.add.lavaforge.cindered.var2	Испепелённый
+
+# en: Cindered
+dungeon.add.lavaforge.cindered.var3	Испепелённая
+
+# en: Cindered
+dungeon.add.lavaforge.cindered.var4	Испепелённые
+
+# en: Crimson
+dungeon.add.lavaforge.crimson.var1	Багровое
+
+# en: Crimson
+dungeon.add.lavaforge.crimson.var2	Багровый
+
+# en: Crimson
+dungeon.add.lavaforge.crimson.var3	Багровая
+
+# en: Crimson
+dungeon.add.lavaforge.crimson.var4	Багровые
+
+# en: Flaming
+dungeon.add.lavaforge.flaming.var1	Огненное
+
+# en: Flaming
+dungeon.add.lavaforge.flaming.var2	Огненный
+
+# en: Flaming
+dungeon.add.lavaforge.flaming.var3	Огненная
+
+# en: Flaming
+dungeon.add.lavaforge.flaming.var4	Огненные
+
+# en: Molten
+dungeon.add.lavaforge.molten.var1	Расплавленное
+
+# en: Molten
+dungeon.add.lavaforge.molten.var2	Расплавленный
+
+# en: Molten
+dungeon.add.lavaforge.molten.var3	Расплавленная
+
+# en: Molten
+dungeon.add.lavaforge.molten.var4	Расплавленные
+
+# en: Searing
+dungeon.add.lavaforge.searing.var1	Палящее
+
+# en: Searing
+dungeon.add.lavaforge.searing.var2	Палящий
+
+# en: Searing
+dungeon.add.lavaforge.searing.var3	Палящая
+
+# en: Searing
+dungeon.add.lavaforge.searing.var4	Палящие
+
+# en: Seething
+dungeon.add.lavaforge.seething.var1	Кипящее
+
+# en: Seething
+dungeon.add.lavaforge.seething.var2	Кипящий
+
+# en: Seething
+dungeon.add.lavaforge.seething.var3	Кипящая
+
+# en: Seething
+dungeon.add.lavaforge.seething.var4	Кипящие
+
+# en: Smoldering
+dungeon.add.lavaforge.smoldering.var1	Тлеющее
+
+# en: Smoldering
+dungeon.add.lavaforge.smoldering.var2	Тлеющий
+
+# en: Smoldering
+dungeon.add.lavaforge.smoldering.var3	Тлеющая
+
+# en: Smoldering
+dungeon.add.lavaforge.smoldering.var4	Тлеющие
+
+# en: Sulfurous
+dungeon.add.lavaforge.sulfurous.var1	Сернистое
+
+# en: Sulfurous
+dungeon.add.lavaforge.sulfurous.var2	Сернистый
+
+# en: Sulfurous
+dungeon.add.lavaforge.sulfurous.var3	Сернистая
+
+# en: Sulfurous
+dungeon.add.lavaforge.sulfurous.var4	Сернистые
+
+# en: Volcanic
+dungeon.add.lavaforge.volcanic.var1	Вулканическое
+
+# en: Volcanic
+dungeon.add.lavaforge.volcanic.var2	Вулканический
+
+# en: Volcanic
+dungeon.add.lavaforge.volcanic.var3	Вулканическая
+
+# en: Volcanic
+dungeon.add.lavaforge.volcanic.var4	Вулканические
+
+# en: of Ash
+dungeon.add.lavaforge.of.ash.var1	Пепла
+
+# en: of Ash
+dungeon.add.lavaforge.of.ash.var2	Пепла
+
+# en: of Ash
+dungeon.add.lavaforge.of.ash.var3	Пепла
+
+# en: of Ash
+dungeon.add.lavaforge.of.ash.var4	Пепла
+
+# en: of Brimstone
+dungeon.add.lavaforge.of.brimstone.var1	Серы
+
+# en: of Brimstone
+dungeon.add.lavaforge.of.brimstone.var2	Серы
+
+# en: of Brimstone
+dungeon.add.lavaforge.of.brimstone.var3	Серы
+
+# en: of Brimstone
+dungeon.add.lavaforge.of.brimstone.var4	Серы
+
+# en: of Embers
+dungeon.add.lavaforge.of.embers.var1	Углей
+
+# en: of Embers
+dungeon.add.lavaforge.of.embers.var2	Углей
+
+# en: of Embers
+dungeon.add.lavaforge.of.embers.var3	Углей
+
+# en: of Embers
+dungeon.add.lavaforge.of.embers.var4	Углей
+
+# en: of Flame
+dungeon.add.lavaforge.of.flame.var1	Пламени
+
+# en: of Flame
+dungeon.add.lavaforge.of.flame.var2	Пламени
+
+# en: of Flame
+dungeon.add.lavaforge.of.flame.var3	Пламени
+
+# en: of Flame
+dungeon.add.lavaforge.of.flame.var4	Пламени
+
+# en: of the Imps
+dungeon.add.lavaforge.of.the.imps.var1	Бесов
+
+# en: of the Imps
+dungeon.add.lavaforge.of.the.imps.var2	Бесов
+
+# en: of the Imps
+dungeon.add.lavaforge.of.the.imps.var3	Бесов
+
+# en: of the Imps
+dungeon.add.lavaforge.of.the.imps.var4	Бесов
+
+# en: Barren
+dungeon.add.crypts.barren.var1	Бесплодное
+
+# en: Barren
+dungeon.add.crypts.barren.var2	Бесплодный
+
+# en: Barren
+dungeon.add.crypts.barren.var3	Бесплодная
+
+# en: Barren
+dungeon.add.crypts.barren.var4	Бесплодные
+
+# en: Deathless
+dungeon.add.crypts.deathless.var1	Нетленное
+
+# en: Deathless
+dungeon.add.crypts.deathless.var2	Нетленный
+
+# en: Deathless
+dungeon.add.crypts.deathless.var3	Нетленная
+
+# en: Deathless
+dungeon.add.crypts.deathless.var4	Нетленные
+
+# en: Derelict
+dungeon.add.crypts.derelict.var1	Заброшенное
+
+# en: Derelict
+dungeon.add.crypts.derelict.var2	Заброшенный
+
+# en: Derelict
+dungeon.add.crypts.derelict.var3	Заброшенная
+
+# en: Derelict
+dungeon.add.crypts.derelict.var4	Заброшенные
+
+# en: Immortal
+dungeon.add.crypts.immortal.var1	Бессмертное
+
+# en: Immortal
+dungeon.add.crypts.immortal.var2	Бессмертный
+
+# en: Immortal
+dungeon.add.crypts.immortal.var3	Бессмертная
+
+# en: Immortal
+dungeon.add.crypts.immortal.var4	Бессмертные
+
+# en: Entombed
+dungeon.add.crypts.entombed.var1	Замурованное
+
+# en: Entombed
+dungeon.add.crypts.entombed.var2	Замурованный
+
+# en: Entombed
+dungeon.add.crypts.entombed.var3	Замурованная
+
+# en: Entombed
+dungeon.add.crypts.entombed.var4	Замурованные
+
+# en: Moldering
+dungeon.add.crypts.moldering.var1	Истлевшее
+
+# en: Moldering
+dungeon.add.crypts.moldering.var2	Истлевший
+
+# en: Moldering
+dungeon.add.crypts.moldering.var3	Истлевшая
+
+# en: Moldering
+dungeon.add.crypts.moldering.var4	Истлевшие
+
+# en: Restless
+dungeon.add.crypts.restless.var1	Неупокоенное
+
+# en: Restless
+dungeon.add.crypts.restless.var2	Неупокоенный
+
+# en: Restless
+dungeon.add.crypts.restless.var3	Неупокоенная
+
+# en: Restless
+dungeon.add.crypts.restless.var4	Неупокоенные
+
+# en: Sepulchral
+dungeon.add.crypts.sepulchral.var1	Замогильное
+
+# en: Sepulchral
+dungeon.add.crypts.sepulchral.var2	Замогильный
+
+# en: Sepulchral
+dungeon.add.crypts.sepulchral.var3	Замогильная
+
+# en: Sepulchral
+dungeon.add.crypts.sepulchral.var4	Замогильные
+
+# en: Spectral
+dungeon.add.crypts.spectral.var1	Бесплотное
+
+# en: Spectral
+dungeon.add.crypts.spectral.var2	Бесплотный
+
+# en: Spectral
+dungeon.add.crypts.spectral.var3	Бесплотная
+
+# en: Spectral
+dungeon.add.crypts.spectral.var4	Бесплотные
+
+# en: Unhallowed
+dungeon.add.crypts.unhallowed.var1	Неосвящённое
+
+# en: Unhallowed
+dungeon.add.crypts.unhallowed.var2	Неосвящённый
+
+# en: Unhallowed
+dungeon.add.crypts.unhallowed.var3	Неосвящённая
+
+# en: Unhallowed
+dungeon.add.crypts.unhallowed.var4	Неосвящённые
+
+# en: Undying
+dungeon.add.crypts.undying.var1	Неумирающее
+
+# en: Undying
+dungeon.add.crypts.undying.var2	Неумирающий
+
+# en: Undying
+dungeon.add.crypts.undying.var3	Неумирающая
+
+# en: Undying
+dungeon.add.crypts.undying.var4	Неумирающие
+
+# en: of Bones
+dungeon.add.crypts.of.bones.var1	Костей
+
+# en: of Bones
+dungeon.add.crypts.of.bones.var2	Костей
+
+# en: of Bones
+dungeon.add.crypts.of.bones.var3	Костей
+
+# en: of Bones
+dungeon.add.crypts.of.bones.var4	Костей
+
+# en: of the Dead
+dungeon.add.crypts.of.the.dead.var1	Мертвецов
+
+# en: of the Dead
+dungeon.add.crypts.of.the.dead.var2	Мертвецов
+
+# en: of the Dead
+dungeon.add.crypts.of.the.dead.var3	Мертвецов
+
+# en: of the Dead
+dungeon.add.crypts.of.the.dead.var4	Мертвецов
+
+# en: of the Lich
+dungeon.add.crypts.of.the.lich.var1	Лича
+
+# en: of the Lich
+dungeon.add.crypts.of.the.lich.var2	Лича
+
+# en: of the Lich
+dungeon.add.crypts.of.the.lich.var3	Лича
+
+# en: of the Lich
+dungeon.add.crypts.of.the.lich.var4	Лича
+
+# en: Boreal
+dungeon.add.frostbound.boreal.var1	Северное
+
+# en: Boreal
+dungeon.add.frostbound.boreal.var2	Северный
+
+# en: Boreal
+dungeon.add.frostbound.boreal.var3	Северная
+
+# en: Boreal
+dungeon.add.frostbound.boreal.var4	Северные
+
+# en: Frigid
+dungeon.add.frostbound.frigid.var1	Студёное
+
+# en: Frigid
+dungeon.add.frostbound.frigid.var2	Студёный
+
+# en: Frigid
+dungeon.add.frostbound.frigid.var3	Студёная
+
+# en: Frigid
+dungeon.add.frostbound.frigid.var4	Студёные
+
+# en: Frostbitten
+dungeon.add.frostbound.frostbitten.var1	Промёрзшее
+
+# en: Frostbitten
+dungeon.add.frostbound.frostbitten.var2	Промёрзший
+
+# en: Frostbitten
+dungeon.add.frostbound.frostbitten.var3	Промёрзшая
+
+# en: Frostbitten
+dungeon.add.frostbound.frostbitten.var4	Промёрзшие
+
+# en: Frozen
+dungeon.add.frostbound.frozen.var1	Оледеневшее
+
+# en: Frozen
+dungeon.add.frostbound.frozen.var2	Оледеневший
+
+# en: Frozen
+dungeon.add.frostbound.frozen.var3	Оледеневшая
+
+# en: Frozen
+dungeon.add.frostbound.frozen.var4	Оледеневшие
+
+# en: Glacial
+dungeon.add.frostbound.glacial.var1	Стылое
+
+# en: Glacial
+dungeon.add.frostbound.glacial.var2	Стылый
+
+# en: Glacial
+dungeon.add.frostbound.glacial.var3	Стылая
+
+# en: Glacial
+dungeon.add.frostbound.glacial.var4	Стылые
+
+# en: Rimed
+dungeon.add.frostbound.rimed.var1	Заиндевелое
+
+# en: Rimed
+dungeon.add.frostbound.rimed.var2	Заиндевелый
+
+# en: Rimed
+dungeon.add.frostbound.rimed.var3	Заиндевелая
+
+# en: Rimed
+dungeon.add.frostbound.rimed.var4	Заиндевелые
+
+# en: Wintry
+dungeon.add.frostbound.wintry.var1	Зимнее
+
+# en: Wintry
+dungeon.add.frostbound.wintry.var2	Зимний
+
+# en: Wintry
+dungeon.add.frostbound.wintry.var3	Зимняя
+
+# en: Wintry
+dungeon.add.frostbound.wintry.var4	Зимние
+
+# en: of Winter
+dungeon.add.frostbound.of.winter.var1	Зимы
+
+# en: of Winter
+dungeon.add.frostbound.of.winter.var2	Зимы
+
+# en: of Winter
+dungeon.add.frostbound.of.winter.var3	Зимы
+
+# en: of Winter
+dungeon.add.frostbound.of.winter.var4	Зимы
+
+# en: of Ice
+dungeon.add.frostbound.of.ice.var1	Льда
+
+# en: of Ice
+dungeon.add.frostbound.of.ice.var2	Льда
+
+# en: of Ice
+dungeon.add.frostbound.of.ice.var3	Льда
+
+# en: of Ice
+dungeon.add.frostbound.of.ice.var4	Льда
+
+# en: of the Frost
+dungeon.add.frostbound.of.the.frost.var1	Мороза
+
+# en: of the Frost
+dungeon.add.frostbound.of.the.frost.var2	Мороза
+
+# en: of the Frost
+dungeon.add.frostbound.of.the.frost.var3	Мороза
+
+# en: of the Frost
+dungeon.add.frostbound.of.the.frost.var4	Мороза
+
+# en: Crackling
+dungeon.add.stormgrave.crackling.var1	Трескучее
+
+# en: Crackling
+dungeon.add.stormgrave.crackling.var2	Трескучий
+
+# en: Crackling
+dungeon.add.stormgrave.crackling.var3	Трескучая
+
+# en: Crackling
+dungeon.add.stormgrave.crackling.var4	Трескучие
+
+# en: Galvanic
+dungeon.add.stormgrave.galvanic.var1	Гальваническое
+
+# en: Galvanic
+dungeon.add.stormgrave.galvanic.var2	Гальванический
+
+# en: Galvanic
+dungeon.add.stormgrave.galvanic.var3	Гальваническая
+
+# en: Galvanic
+dungeon.add.stormgrave.galvanic.var4	Гальванические
+
+# en: Howling
+dungeon.add.stormgrave.howling.var1	Воющее
+
+# en: Howling
+dungeon.add.stormgrave.howling.var2	Воющий
+
+# en: Howling
+dungeon.add.stormgrave.howling.var3	Воющая
+
+# en: Howling
+dungeon.add.stormgrave.howling.var4	Воющие
+
+# en: Tempestuous
+dungeon.add.stormgrave.tempestuous.var1	Штормовое
+
+# en: Tempestuous
+dungeon.add.stormgrave.tempestuous.var2	Штормовой
+
+# en: Tempestuous
+dungeon.add.stormgrave.tempestuous.var3	Штормовая
+
+# en: Tempestuous
+dungeon.add.stormgrave.tempestuous.var4	Штормовые
+
+# en: Thunderous
+dungeon.add.stormgrave.thunderous.var1	Громовое
+
+# en: Thunderous
+dungeon.add.stormgrave.thunderous.var2	Громовой
+
+# en: Thunderous
+dungeon.add.stormgrave.thunderous.var3	Громовая
+
+# en: Thunderous
+dungeon.add.stormgrave.thunderous.var4	Громовые
+
+# en: of Lightning
+dungeon.add.stormgrave.of.lightning.var1	Молний
+
+# en: of Lightning
+dungeon.add.stormgrave.of.lightning.var2	Молний
+
+# en: of Lightning
+dungeon.add.stormgrave.of.lightning.var3	Молний
+
+# en: of Lightning
+dungeon.add.stormgrave.of.lightning.var4	Молний
+
+# en: of the Drowned
+dungeon.add.stormgrave.of.the.drowned.var1	Утопленников
+
+# en: of the Drowned
+dungeon.add.stormgrave.of.the.drowned.var2	Утопленников
+
+# en: of the Drowned
+dungeon.add.stormgrave.of.the.drowned.var3	Утопленников
+
+# en: of the Drowned
+dungeon.add.stormgrave.of.the.drowned.var4	Утопленников
+
+# en: of the Tempest
+dungeon.add.stormgrave.of.the.tempest.var1	Бури
+
+# en: of the Tempest
+dungeon.add.stormgrave.of.the.tempest.var2	Бури
+
+# en: of the Tempest
+dungeon.add.stormgrave.of.the.tempest.var3	Бури
+
+# en: of the Tempest
+dungeon.add.stormgrave.of.the.tempest.var4	Бури
+
+# en: of Thunder
+dungeon.add.stormgrave.of.thunder.var1	Грома
+
+# en: of Thunder
+dungeon.add.stormgrave.of.thunder.var2	Грома
+
+# en: of Thunder
+dungeon.add.stormgrave.of.thunder.var3	Грома
+
+# en: of Thunder
+dungeon.add.stormgrave.of.thunder.var4	Грома

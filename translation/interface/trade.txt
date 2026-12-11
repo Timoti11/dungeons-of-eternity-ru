@@ -1,0 +1,164 @@
+# Обмен между игроками
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Approve
+ui.trade.approve	Одобрить
+
+# en: Available: {0}
+ui.trade.available	Доступно: {0}
+
+# en: Cancel Trade
+ui.trade.cancel	Отменить обмен
+
+# en: Change Offer
+ui.trade.changeoffer	Изменить предложение
+
+# en: Trade Complete
+ui.trade.complete	Обмен завершён
+
+# en: Offer Declined
+ui.trade.declined	Предложение отклонено
+
+# en: {0} does not agree to the trade.
+ui.trade.declined.msg	{0} отказывается от обмена.
+
+# en: Disapprove
+ui.trade.disapprove	Отклонить
+
+# en: Done
+ui.trade.done	Готово
+
+# en: {0} cancelled the trade.
+ui.trade.ended.cancelled	{0} отменяет обмен.
+
+# en: The trade didn't go through. Nothing was exchanged.
+ui.trade.ended.failed	Обмен не состоялся. Ничего не передано.
+
+# en: {0} left the game.
+ui.trade.ended.left	{0} выходит из игры.
+
+# en: {0} walked away.
+ui.trade.ended.walked	{0} отходит от стола.
+
+# en: Improve Offer
+ui.trade.improve	Улучшить предложение
+
+# en: {0} and {1} are trading.
+ui.trade.inuse	{0} и {1} меняются оружием.
+
+# en: Minimum Gold: {0}
+ui.trade.minimum	Минимум золота: {0}
+
+# en: No weapon
+ui.trade.noweapon	Без оружия
+
+# en: Offer Ready
+ui.trade.offerready	Предложение готово
+
+# en: Ready
+ui.trade.ready	Готово
+
+# en: You Receive
+ui.trade.received	Ты получаешь
+
+# en: Add a weapon or gold to your offer.
+ui.trade.rule.empty	Добавь в предложение оружие или золото.
+
+# en: You don't have that much gold.
+ui.trade.rule.gold	У тебя нет столько золота.
+
+# en: That weapon isn't in your armory any more.
+ui.trade.rule.missing	Этого оружия больше нет в твоём арсенале.
+
+# en: Mythic weapons can't be traded.
+ui.trade.rule.mythic	Мифическое оружие нельзя обменять.
+
+# en: Too powerful for {0} Lvl{1}.  Requires Lvl{2}
+ui.trade.rule.tier	Слишком мощное для {0} (ур. {1}). Нужен ур. {2}
+
+# en: {0} needs at least {1} gold from you.
+ui.trade.rule.value	{0} хочет от тебя не меньше {1} золота.
+
+# en: {0} approved
+ui.trade.status.approved	{0} одобряет
+
+# en: {0} is choosing...
+ui.trade.status.choosing	{0} выбирает...
+
+# en: {0} is improving their offer...
+ui.trade.status.improving	{0} улучшает предложение...
+
+# en: {0} is ready
+ui.trade.status.ready	{0}: готово
+
+# en: {0} is reviewing...
+ui.trade.status.reviewing	{0} изучает предложение...
+
+# en: Their Offer
+ui.trade.theiroffer	Предложение партнёра
+
+# en: Weapon Trading
+ui.trade.title	Обмен оружием
+
+# en: <color="green">E<color="white"> to trade
+ui.trade.use	<color="green">E<color="white">, чтобы обменяться
+
+# en: VS
+ui.trade.vs	VS
+
+# en: Waiting for a trade partner...
+ui.trade.waiting	Ждём партнёра по обмену...
+
+# en: Ask another player to stand across the table.
+ui.trade.waiting.hint	Попроси другого игрока встать по ту сторону стола.
+
+# en: Waiting for {0}...
+ui.trade.waitingfor	Ожидание: {0}...
+
+# en: Withdraw Approval
+ui.trade.withdraw	Отозвать одобрение
+
+# en: You Disapproved
+ui.trade.youdisapproved	Ты отклоняешь
+
+# en: Waiting for {0} to improve their offer...
+ui.trade.youdisapproved.msg	Ждём, пока {0} улучшит предложение...
+
+# en: Your Approval
+ui.trade.yourapproval	Твоё одобрение
+
+# en: Your Offer
+ui.trade.youroffer	Твоё предложение
+
+# en: Weapons to Trade
+ui.trade.yourweapons	Оружие для обмена
+
+# en: Select a weapon to trade or offer coins
+ui.trade.selectprompt	Выбери оружие для обмена или предложи золото
+
+# en: Take coins off your offer (hold to go faster)
+ui.trade.goldminus.tip	Убрать золото из предложения (зажми, чтобы быстрее)
+
+# en: Add coins to your offer (hold to go faster)
+ui.trade.goldplus.tip	Добавить золото в предложение (зажми, чтобы быстрее)
+
+# en: {0}'s Offer
+ui.trade.partneroffer	Предложение: {0}
+
+# en: Completing the trade...
+ui.trade.exchanging	Завершаем обмен...
+
+# en: Equipped
+ui.trade.equipped.badge	Экипировано
+
+# en: Call It Off
+ui.trade.calloff	Отказаться
+
+# en: {0} left the game. Nothing was exchanged.
+ui.trade.ended.leftmid	{0} выходит из игры. Обмен не состоялся.
+
+# en: Minimum Bid: {0}
+ui.trade.minimumbid	Минимальная ставка: {0}

@@ -1,0 +1,344 @@
+# Кольца
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Fortune
+module.mind.fortune.name	Богатство
+
+# en: Level {0}: Increases gold reward at endgame by {1}%
+module.mind.fortune.description	Уровень {0}: повышает награду золотом в конце забега на {1}%
+
+# en: Grounded
+module.mind.grounded.name	Заземление
+
+# en: Level {0}: Disables enemy jumping attacks
+module.mind.grounded.description	Уровень {0}: враги не атакуют в прыжке
+
+# en: Mystify
+module.mind.mystify.name	Морок
+
+# en: Level {0}: Decreases ranged enemy accuracy by {1}%
+module.mind.mystify.description	Уровень {0}: снижает меткость врагов дальнего боя на {1}%
+
+# en: Stillness
+module.mind.stillness.name	Покой
+
+# en: Level {0}: Recover health every {1:F2} seconds when not moving
+module.mind.stillness.description	Уровень {0}: восстанавливает здоровье каждые {1:F2} с, пока стоишь на месте
+
+# en: All Weapons
+module.all.0.name	Всё оружие
+
+# en: Sonic Veil
+module.mind.sonicveil.name	Звуковой полог
+
+# en: Level {0}: Increases time between bat attacks by {1}%
+module.mind.sonicveil.description	Уровень {0}: увеличивает время между атаками летучих мышей на {1}%
+
+# en: Predator's Ring
+module.attack.criticalstrike.name	Кольцо хищника
+
+# en: Critical Strike
+module.attack.criticalstrike.stat	Критический урон
+
+# en: Increases critical damage by {0} percentage points
+module.attack.criticalstrike.description	Повышает критический урон на {0} п. п.
+
+# en: Breaker's Band
+module.attack.staggermastery.name	Кольцо крушителя
+
+# en: Stagger Mastery
+module.attack.staggermastery.stat	Мастерство оглушения
+
+# en: Increases damage to staggered enemies by {0}
+module.attack.staggermastery.description	Повышает урон по оглушённым врагам на {0}
+
+# en: Shadowstrike Ring
+module.attack.backstab.name	Кольцо теневого удара
+
+# en: Backstab
+module.attack.backstab.stat	Удар в спину
+
+# en: Increases damage to enemies facing away by {0}
+module.attack.backstab.description	Повышает урон по врагам, повёрнутым к тебе спиной, на {0}
+
+# en: Scout's Signet
+module.attack.precisionshot.name	Перстень разведчика
+
+# en: Precision Shot
+module.attack.precisionshot.stat	Точный выстрел
+
+# en: Increases headshot damage by {0}
+module.attack.precisionshot.description	Повышает урон при попадании в голову на {0}
+
+# en: Sundering Ring
+module.attack.armorpenetration.name	Кольцо раскола
+
+# en: Armor Penetration
+module.attack.armorpenetration.stat	Пробитие брони
+
+# en: Deals damage as if enemy's armor is {0} lower
+module.attack.armorpenetration.description	Бьёт так, будто броня врага ниже на {0}
+
+# en: Ring of Fortitude
+module.defense.damagecap.name	Кольцо стойкости
+
+# en: Damage Cap
+module.defense.damagecap.stat	Предел урона
+
+# en: Protects from taking more than {0} damage at once
+module.defense.damagecap.description	Не даёт получить больше {0} урона за раз
+
+# en: Undying Band
+module.defense.overheal.name	Кольцо бессмертия
+
+# en: Overheal
+module.defense.overheal.stat	Сверхлечение
+
+# en: Allows healing over your maximum health by {0}
+module.defense.overheal.description	Позволяет лечиться сверх максимума здоровья на {0}
+
+# en: Guardian's Signet
+module.defense.shieldguard.name	Перстень стража
+
+# en: Shield Guard
+module.defense.shieldguard.stat	Защита щитом
+
+# en: Reduces damage taken while holding a shield by {0}
+module.defense.shieldguard.description	Снижает получаемый урон на {0}, пока в руке щит
+
+# en: Survivor's Ring
+module.defense.laststand.name	Кольцо выжившего
+
+# en: Last Stand
+module.defense.laststand.stat	Последний шанс
+
+# en: Reduces damage taken when below 50% health by {0}
+module.defense.laststand.description	Снижает получаемый урон на {0}, когда здоровья меньше 50%
+
+# en: Band of Salvation
+module.defense.medicspecialist.name	Кольцо спасения
+
+# en: Medic Specialist
+module.defense.medicspecialist.stat	Полевой медик
+
+# en: Allows instant revive ({0} cooldown). Also increases revive speed by 25%
+module.defense.medicspecialist.description	Позволяет мгновенно поднять союзника (перезарядка {0}). Также ускоряет воскрешение на 25%
+
+# en: Power Conduit
+module.defense.ironmuscle.name	Проводник силы
+
+# en: Iron Muscle
+module.defense.ironmuscle.stat	Железные мышцы
+
+# en: Increases melee damage reduction by {0} while holding strength weapons
+module.defense.ironmuscle.description	Повышает снижение урона в ближнем бою на {0}, пока в руке силовое оружие
+
+# en: Purity Ring
+module.elemental.purity.name	Кольцо чистоты
+
+# en: Purity
+module.elemental.purity.stat	Чистота
+
+# en: Increases debuff resistance by {0}
+module.elemental.purity.description	Повышает сопротивление ослаблениям на {0}
+
+# en: Venomfang Ring
+module.elemental.toxinamplifier.name	Кольцо ядовитого клыка
+
+# en: Toxin Amplifier
+module.elemental.toxinamplifier.stat	Усилитель яда
+
+# en: Increases damage to poisoned enemies by {0}
+module.elemental.toxinamplifier.description	Повышает урон по отравленным врагам на {0}
+
+# en: Alchemist's Ring
+module.elemental.potionmaster.name	Кольцо алхимика
+
+# en: Potion Master
+module.elemental.potionmaster.stat	Мастер зелий
+
+# en: Increases buff duration by {0}
+module.elemental.potionmaster.description	Увеличивает время действия усилений на {0}
+
+# en: Conquest Ring
+module.elemental.killmomentum.name	Кольцо завоевателя
+
+# en: Kill Momentum
+module.elemental.killmomentum.stat	Кураж
+
+# en: Extends active buffs on kill by {0}
+module.elemental.killmomentum.description	При убийстве продлевает активные усиления на {0}
+
+# en: Ice Conduit
+module.elemental.arcticwarrior.name	Проводник льда
+
+# en: Arctic Warrior
+module.elemental.arcticwarrior.stat	Полярный воин
+
+# en: Increases ice resistance by {0} while holding ice weapons
+module.elemental.arcticwarrior.description	Повышает сопротивление льду на {0}, пока в руке ледяное оружие
+
+# en: Heat Conduit
+module.elemental.blastproof.name	Проводник жара
+
+# en: Blastproof
+module.elemental.blastproof.stat	Взрывостойкость
+
+# en: Increases explosion resistance by {0} while holding explosive weapons
+module.elemental.blastproof.description	Повышает сопротивление взрывам на {0}, пока в руке взрывное оружие
+
+# en: Toxic Conduit
+module.elemental.biohazard.name	Проводник яда
+
+# en: Biohazard
+module.elemental.biohazard.stat	Биоугроза
+
+# en: Increases poison and debuff resistance by {0} while holding poison weapons
+module.elemental.biohazard.description	Повышает сопротивление яду и ослаблениям на {0}, пока в руке ядовитое оружие
+
+# en: Time Bender Ring
+module.aura.mythichaste.name	Кольцо хрономанта
+
+# en: Mythic Haste
+module.aura.mythichaste.stat	Мифическая спешка
+
+# en: Reduces mythic charge cooldown by {0}
+module.aura.mythichaste.description	Сокращает перезарядку мифического заряда на {0}
+
+# en: Vampiric Signet
+module.aura.bloodlust.name	Перстень вампира
+
+# en: Bloodlust
+module.aura.bloodlust.stat	Жажда крови
+
+# en: When killing an enemy, restores {0} health
+module.aura.bloodlust.description	При убийстве врага восстанавливает {0} здоровья
+
+# en: Rush Ring
+module.aura.combatrush.name	Кольцо натиска
+
+# en: Combat Rush
+module.aura.combatrush.stat	Боевой порыв
+
+# en: When healing, increases movement speed by {0} for 2 seconds
+module.aura.combatrush.description	При лечении повышает скорость передвижения на {0} на 2 с
+
+# en: Berserker's Loop
+module.aura.battlefrenzy.name	Кольцо берсерка
+
+# en: Battle Frenzy
+module.aura.battlefrenzy.stat	Боевое безумие
+
+# en: When attacking an enemy, increases movement speed by {0} for 1 second
+module.aura.battlefrenzy.description	При атаке повышает скорость передвижения на {0} на 1 с
+
+# en: Reaper's Ring
+module.aura.killingspree.name	Кольцо жнеца
+
+# en: Killing Spree
+module.aura.killingspree.stat	Серия убийств
+
+# en: When killing an enemy, increases movement speed by {0} for 3 seconds
+module.aura.killingspree.description	При убийстве врага повышает скорость передвижения на {0} на 3 с
+
+# en: Micro Amplifier
+module.aura.nanitesurge.name	Микроусилитель
+
+# en: Nanite Surge
+module.aura.nanitesurge.stat	Всплеск нанитов
+
+# en: Increases exo perk effectiveness by {0}
+module.aura.nanitesurge.description	Повышает эффективность перков экзокостюма на {0}
+
+# en: Chrono Conduit
+module.aura.slipstream.name	Проводник времени
+
+# en: Slipstream
+module.aura.slipstream.stat	Попутный поток
+
+# en: Increases movement speed by {0} while holding slowing weapons
+module.aura.slipstream.description	Повышает скорость передвижения на {0}, пока в руке замедляющее оружие
+
+# en: Treasure Ring
+module.lucky.goldrush.name	Кольцо сокровищ
+
+# en: Gold Rush
+module.lucky.goldrush.stat	Золотая лихорадка
+
+# en: Increases chance for enemy loot drop by {0} (party perk)
+module.lucky.goldrush.description	Повышает шанс выпадения добычи с врагов на {0} (действует на отряд)
+
+# en: Scavenger's Ring
+module.lucky.weaponfinder.name	Кольцо мародёра
+
+# en: Weapon Finder
+module.lucky.weaponfinder.stat	Искатель оружия
+
+# en: When finding a weapon or equippable, gives {0} chance to increase weapon tier by 1 (cannot exceed maximum)
+module.lucky.weaponfinder.description	При находке оружия или снаряжения шанс {0} повысить его ранг на 1 (не выше максимума)
+
+# en: Scary Ring
+module.lucky.attackdelay.name	Кольцо ужаса
+
+# en: Attack Delay
+module.lucky.attackdelay.stat	Задержка атаки
+
+# en: {0} chance to delay an enemy's next melee attack (party perk)
+module.lucky.attackdelay.description	Шанс {0} задержать следующую атаку врага в ближнем бою (действует на отряд)
+
+# en: Lucky Conduit
+module.lucky.agility.name	Проводник удачи
+
+# en: Agility
+module.lucky.agility.stat	Ловкость
+
+# en: {0} chance to nullify damage while holding crit weapons
+module.lucky.agility.description	Шанс {0} избежать урона, пока в руке оружие с критами
+
+# en: Hex Weaver Band
+module.lucky.elementboost.name	Кольцо чароплёта
+
+# en: Element Boost
+module.lucky.elementboost.stat	Усиление стихий
+
+# en: Increases element activation chance by {0} percentage points
+module.lucky.elementboost.description	Повышает шанс срабатывания стихии на {0} п. п.
+
+# en: Duelist's Ring
+module.lucky.riposte.name	Кольцо дуэлянта
+
+# en: Riposte
+module.lucky.riposte.stat	Ответный удар
+
+# en: {0} chance to knock back attackers when hit
+module.lucky.riposte.description	Шанс {0} отбросить атакующего, когда по тебе попали
+
+# en: Blacksmith's Ring
+module.lucky.imbuedstrength.name	Кольцо кузнеца
+
+# en: Imbued Strength
+module.lucky.imbuedstrength.stat	Закалка
+
+# en: Increases weapon perk activation chance by {0} percentage points
+module.lucky.imbuedstrength.description	Повышает шанс срабатывания перков оружия на {0} п. п.
+
+# en: Attack Rings
+module.rings.attack.name	Кольца атаки
+
+# en: Defense Rings
+module.rings.defense.name	Кольца защиты
+
+# en: Elemental Rings
+module.rings.elemental.name	Кольца стихий
+
+# en: Aura Rings
+module.rings.aura.name	Кольца ауры
+
+# en: Lucky Rings
+module.rings.lucky.name	Кольца удачи
+
+# en: All Rings
+module.allrings.0.name	Все кольца

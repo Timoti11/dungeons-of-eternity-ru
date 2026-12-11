@@ -1,0 +1,686 @@
+# Аванпост: сундук, фабрикатор, экзо-очки, торговец, склепы и прочие панели
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Hold Trigger to Deselect
+ui.triggerdeselect	Зажми Курок, чтобы снять выбор
+
+# en: Hold Trigger to Select
+ui.triggerselect	Зажми Курок, чтобы выбрать
+
+# en: Hold <sprite=14> to Activate
+ui.aactivate	Зажми <sprite=14>, чтобы запустить
+
+# en: Hold <sprite=14> to Collect Loot
+ui.acollectloot	Зажми <sprite=14>, чтобы собрать добычу
+
+# en: You Found {0} Coins!
+ui.chest.coins	Золото: +{0}!
+
+# en: You Found a Power Gem!
+ui.chest.gem	Находка: самоцвет силы!
+
+# en: You Found a {0}!
+ui.chest.object	Находка: {0}!
+
+# en: All Cosmetics have been unlocked!
+ui.chest.allcosmetics	Вся косметика открыта!
+
+# en: You Found the '{0}' cosmetic!
+ui.chest.cosmetic	Находка: косметика «{0}»!
+
+# en: You Found the '{0}' accent color!
+ui.chest.accentcolor	Находка: цвет отделки «{0}»!
+
+# en: You Found the '{0}' accessory!
+ui.chest.accessory	Находка: аксессуар «{0}»!
+
+# en: You Found the '{0}' eye color!
+ui.chest.eyecolor	Находка: цвет глаз «{0}»!
+
+# en: You Found the '{0}' hair color!
+ui.chest.haircolor	Находка: цвет волос «{0}»!
+
+# en: You Found the '{0}' skin color!
+ui.chest.skincolor	Находка: цвет кожи «{0}»!
+
+# en: Console Locked...
+ui.console.locked	Консоль заблокирована...
+
+# en: Saved Dungeons
+ui.saveddungeons	Сохранённые подземелья
+
+# en: Save the last dungeon to play again?
+ui.saveddungeons.save.prompt	Сохранить последнее подземелье, чтобы сыграть ещё раз?
+
+# en: Save Dungeon
+ui.saveddungeons.save.confirm	Сохранить подземелье
+
+# en: {0} save slot(s) remaining
+ui.saveddungeon.save.remaining	Свободных ячеек: {0}
+
+# en: {0} Slot(s) \nRemaining
+ui.saveddungeons.select.remaining	Свободных \nячеек: {0}
+
+# en: \nYou can save the last\ndungeon played at this console
+ui.saveddungeons.select.prompt	\nНа этой консоли можно сохранить\nпоследнее сыгранное подземелье
+
+# en: Dungeon Saved on {0}
+ui.saveddungeons.select.date	Сохранено: {0}
+
+# en: Launch Dungeon
+ui.saveddungeons.select.launch	Запустить подземелье
+
+# en: Select Dungeon
+ui.saveddungeons.select.dungeon	Выбрать подземелье
+
+# en: Are you sure you want to delete this dungeon?
+ui.saveddungeon.delete.confirm	Точно удалить это подземелье?
+
+# en: Leaderboards
+ui.leaderboards	Рейтинги
+
+# en: Name
+ui.leaderboards.player.name	Имя
+
+# en: Rank
+ui.leaderboards.player.rank	Место
+
+# en: Score
+ui.leaderboards.player.score	Очки
+
+# en: Combat Training
+ui.training.header	Боевая подготовка
+
+# en: Training Settings
+ui.training.console.prompt	Настройки тренировки
+
+# en: Enemy Count
+ui.training.console.count	Число врагов
+
+# en: Activate Training
+ui.training.console.button	Начать тренировку
+
+# en: Training In Progress
+ui.training.console.inprogress	Идёт тренировка
+
+# en: Cancel Training
+ui.training.console.cancel	Прервать тренировку
+
+# en: Credits
+ui.credits	Авторы
+
+# en: Fabricator
+ui.fabricator	Фабрикатор
+
+# en: <color=white>Cost:</color>  <color=green>{0}</color> <size=120%><sprite=13></size>
+ui.fabricator.cost	<color=white>Цена:</color>  <color=green>{0}</color> <size=120%><sprite=13></size>
+
+# en: Salvage:  +{0} <size=120%><sprite=13></size>
+ui.fabricator.salvage	За разбор:  +{0} <size=120%><sprite=13></size>
+
+# en: <color=white>Gold:</color> <color=green>{0}</color>
+ui.fabricator.gold	<color=white>Золото:</color> <color=green>{0}</color>
+
+# en: <color=white>Souls:</color> <color=green>{0}</color>
+ui.fabricator.souls	<color=white>Души:</color> <color=green>{0}</color>
+
+# en: Fabricate Potions
+ui.fabricator.potions	Создать зелья
+
+# en: Potions
+ui.fabricator.potions.header	Зелья
+
+# en: <color=red>{0}</color> more souls needed to unlock
+ui.fabricator.potions.notunlocked	Для открытия нужно ещё душ: <color=red>{0}</color>
+
+# en: Store In Inventory
+ui.fabricator.potions.store	В инвентарь
+
+# en: Click to store this potion in your avatar's inventory\nor grab it off the fabricator deck
+ui.fabricator.potions.store.tooltip	Нажми, чтобы убрать это зелье в инвентарь аватара,\nили просто возьми его с платформы фабрикатора
+
+# en: Fabricate
+ui.fabricator.fabricate	Создать
+
+# en: Fabricating...
+ui.fabricator.fabricating	Создание...
+
+# en: Fabrication Completed
+ui.fabricator.complete	Создание завершено
+
+# en: Fabricate Gear
+ui.fabricator.weapons	Создать снаряжение
+
+# en: Gear
+ui.fabricator.weapons.header	Снаряжение
+
+# en: Equip Left
+ui.fabricator.weapons.left	На пояс слева
+
+# en: Click to equip this weapon in your left sidearm holster
+ui.fabricator.weapons.left.tooltip	Нажми, чтобы повесить это оружие в левое боковое крепление
+
+# en: Equip Right
+ui.fabricator.weapons.right	На пояс справа
+
+# en: Click to equip this weapon in your right sidearm holster
+ui.fabricator.weapons.right.tooltip	Нажми, чтобы повесить это оружие в правое боковое крепление
+
+# en: Equip Back
+ui.fabricator.weapons.back	За спину
+
+# en: Click to equip this item in your over the shoulder back holster
+ui.fabricator.weapons.back.tooltip	Нажми, чтобы повесить этот предмет в крепление за спиной
+
+# en: Store In Armory
+ui.fabricator.weapons.store	В арсенал
+
+# en: Click to store this item in your armory where it can be equipped later
+ui.fabricator.weapons.store.tooltip	Нажми, чтобы убрать этот предмет в арсенал. Экипировать его можно позже
+
+# en: Perk Info
+ui.fabricator.perkinfo	О перках
+
+# en: Perk Info - {0}
+ui.fabricator.perkinfo.header	О перках: {0}
+
+# en: Exo Points
+ui.exopoints	Экзо-очки
+
+# en: <color=white>ExoPoints:</color> <color=green>{0}</color>
+ui.exopoints.exopoints	<color=white>Экзо-очки:</color> <color=green>{0}</color>
+
+# en: Mind
+ui.exopoints.mind	Разум
+
+# en: Chest
+ui.exopoints.chest	Торс
+
+# en: Arms
+ui.exopoints.arms	Руки
+
+# en: Legs
+ui.exopoints.legs	Ноги
+
+# en: <color=white>Cost:</color>  <color=green>{0}</color> <size=120%><sprite=10></size>
+ui.exopoints.cost	<color=white>Цена:</color>  <color=green>{0}</color> <size=120%><sprite=10></size>
+
+# en: \n<color=red>Unlocked at Level {0}</color>
+ui.exopoints.notunlocked	\n<color=red>Откроется на уровне {0}</color>
+
+# en: Unlock
+ui.exopoints.unlock	Открыть
+
+# en: Upgrade
+ui.exopoints.upgrade	Улучшить
+
+# en: Exosuit Perk {0}
+ui.exopoints.completed.header	Перк экзокостюма {0}
+
+# en: Equip Perk
+ui.exopoints.completed.equip	Поставить перк
+
+# en: Click to equip this perk in the proper slot
+ui.exopoints.completed.equip.tooltip	Нажми, чтобы поставить этот перк в нужную ячейку
+
+# en: Store Perk
+ui.exopoints.completed.store	Убрать перк
+
+# en: Click to store this perk in your inventory where it can be equipped later
+ui.exopoints.completed.store.tooltip	Нажми, чтобы убрать этот перк в инвентарь. Поставить его можно позже
+
+# en: Visit the Avatar Hologram to assign Exosuit Perks
+ui.exopoints.completed.prompt	Перки экзокостюма назначаются у голограммы аватара
+
+# en: No Saved Dungeons
+ui.saveddungeons.none	Нет сохранённых подземелий
+
+# en: Dungeon removed from list
+ui.saveddungeons.dungeon.removed	Подземелье удалено из списка
+
+# en: Last dungeon played was saved!
+ui.saveddungeons.last.dungeon.saved	Последнее подземелье сохранено!
+
+# en: Hold <sprite=14> to Rescue
+ui.hold.to.rescue	Зажми <sprite=14>, чтобы спасти
+
+# en: Hold <sprite=14> to Start
+ui.hold.to.start	Зажми <sprite=14>, чтобы начать
+
+# en: Hold <sprite=14> to Sit
+ui.hold.to.sit	Зажми <sprite=14>, чтобы сесть
+
+# en: Unlocked
+ui.unlocked	Открыто
+
+# en: Haptics devices: <color=green>FOUND</color>
+ui.haptics.devices.found	Тактильные устройства: <color=green>НАЙДЕНЫ</color>
+
+# en: Haptics devices: <color=red>NOT FOUND</color>
+ui.haptics.devices.not.found	Тактильные устройства: <color=red>НЕ НАЙДЕНЫ</color>
+
+# en: Upgraded
+ui.upgraded	Улучшено
+
+# en: <color=orange>{0}</color> is ready to launch!
+ui.saveddungeons.ready.to.launch	<color=orange>{0}</color>: всё готово к запуску!
+
+# en: <color=red>Inventory slot full!</color>
+ui.inventory.slot.full	<color=red>Ячейка инвентаря занята!</color>
+
+# en: Resurrect
+ui.inventory.resurrect	Воскрешение
+
+# en: Health
+ui.inventory.health	Здоровье
+
+# en: Bomb
+ui.inventory.bomb	Бомба
+
+# en: Ice
+ui.inventory.ice	Лёд
+
+# en: Power
+ui.inventory.power	Сила
+
+# en: Haste
+ui.inventory.haste	Ускорение
+
+# en: Invisibility
+ui.inventory.invisibility	Невидимость
+
+# en: Crystal
+ui.inventory.crystal	Кристалл
+
+# en: Power Gem
+ui.inventory.powergem	Самоцвет силы
+
+# en: Key
+ui.inventory.key	Ключ
+
+# en: Skeleton Key
+ui.inventory.skeletonkey	Ключ-отмычка
+
+# en: Map
+ui.inventory.map	Карта
+
+# en: This was meant to be a friends only game
+ui.kicked.reason1	Эта игра задумывалась только для друзей
+
+# en: I have my reasons
+ui.kicked.reason2	У меня свои причины
+
+# en: Inappropriate behavior
+ui.kicked.reason3	Неподобающее поведение
+
+# en: You have kicked too many players this session.
+ui.kicked.toomany	За этот сеанс выгнано слишком много игроков.
+
+# en: Rate the Game!
+ui.mainmenu.ratethegame	Оцени игру!
+
+# en: If you've enjoyed the game, please click and leave a rating or review to claim a special gift from Othergate!
+ui.mainmenu.ratethegame.tooltip	Если игра тебе нравится, нажми и оставь оценку или отзыв, чтобы получить особый подарок от Othergate!
+
+# en: We thank you very much and appreciate all your support.  Please check your loadouts for your special gift!
+ui.mainmenu.ratethegame.thanks	Огромное спасибо за поддержку!  Загляни в свои комплекты: там тебя ждёт особый подарок!
+
+# en: You Found a Victory Move cosmetic!
+ui.chest.victorymove	Находка: победный жест!
+
+# en: You Found a Thumbnail Expression cosmetic!
+ui.chest.loadface	Находка: выражение на портрете!
+
+# en: You Found the '{0}' Thumbnail Color!
+ui.chest.thumbnailcolor	Находка: цвет портрета «{0}»!
+
+# en: Dungeon Rewards
+ui.missiondata.title	Награды за подземелье
+
+# en: Base XP
+ui.missiondata.base.xp	Базовый опыт
+
+# en: Base Gold
+ui.missiondata.base.gold	Базовое золото
+
+# en: Weapon Loot Tier<pos=70%><color=red>Tier {0} {1}</color>
+ui.missiondata.weapon.loot.bonus	Ранг оружия в добыче<pos=70%><color=red>Ранг {0} {1}</color>
+
+# en: XP Difficulty Bonus<pos=70%>+{0}% <color=red>XP</color>\nGold Difficulty Bonus<pos=70%>+{1}% <sprite=0013>
+ui.missiondata.bonuses	Бонус опыта за сложность<pos=70%>+{0}% <color=red>опыта</color>\nБонус золота за сложность<pos=70%>+{1}% <sprite=0013>
+
+# en: Play Time
+ui.settings.playtime	Время в игре
+
+# en: hours
+ui.settings.hours	ч
+
+# en: Hold <sprite name="ps_l2"> or <sprite name="ps_r2"> to Deselect
+ui.triggerdeselect.psvr2	Зажми <sprite name="ps_l2"> или <sprite name="ps_r2">, чтобы снять выбор
+
+# en: Hold <sprite name="ps_l2"> or <sprite name="ps_r2"> to Select
+ui.triggerselect.psvr2	Зажми <sprite name="ps_l2"> или <sprite name="ps_r2">, чтобы выбрать
+
+# en: Hold <sprite name="ps_cross"> to Rescue
+ui.hold.to.rescue.psvr2	Зажми <sprite name="ps_cross">, чтобы спасти
+
+# en: Hold <sprite name="ps_cross"> to Start
+ui.hold.to.start.psvr2	Зажми <sprite name="ps_cross">, чтобы начать
+
+# en: Hold <sprite name="ps_cross"> to Sit
+ui.hold.to.sit.psvr2	Зажми <sprite name="ps_cross">, чтобы сесть
+
+# en: Hold <sprite name="ps_cross"> to Activate
+ui.aactivate.psvr2	Зажми <sprite name="ps_cross">, чтобы запустить
+
+# en: Hold <sprite name="ps_cross"> to Collect Loot
+ui.acollectloot.psvr2	Зажми <sprite name="ps_cross">, чтобы собрать добычу
+
+# en: Store Cosmetic
+ui.vendor.cosmetic.store	Убрать косметику
+
+# en: Equip Cosmetic
+ui.cosmetic.vendor.equip	Экипировать косметику
+
+# en: Cosmetic Unlocked
+ui.vendor.cosmetic.unlocked	Косметика открыта
+
+# en: Buy Item
+ui.vendor.cosmetic.buy	Купить
+
+# en: Current Weapon
+ui.vendor.current.item	Текущее оружие
+
+# en: Weapon Stats
+ui.vendor.stats.header	Характеристики оружия
+
+# en: Merchant
+ui.vendor.merchant	Торговец
+
+# en: Armorer
+ui.vendor.armorer	Оружейник
+
+# en: Vendors
+ui.vendor.header	Торговцы
+
+# en: {0} <sprite=013> Bonus
+ui.promotion.rewards.gold	Бонус: {0} <sprite=013>
+
+# en: Mythic Weapon
+ui.promotion.rewards.mythicweapon	Мифическое оружие
+
+# en: Rollover to <color=yellow>Level 1</color> while keeping \nall your gear
+ui.promotion.rollover	Возврат на <color=yellow>уровень 1</color> с сохранением \nвсего снаряжения
+
+# en: Character Promotion<voffset=-0.2em><size=140%>+</size></voffset>
+ui.promotion.title	Повышение персонажа<voffset=-0.2em><size=140%>+</size></voffset>
+
+# en: Next Promotion:  <color=yellow>Level 60</color>
+ui.promotion.nextpromotion	Следующее повышение:  <color=yellow>Уровень 60</color>
+
+# en: Nova Guild Armor Unlocked
+ui.promotion.rewards.novaguild	Открыта броня Гильдии Новы
+
+# en: Hazard Level 1
+ui.hazards.level.1	Уровень опасности 1
+
+# en: Hazard Level 2
+ui.hazards.level.2	Уровень опасности 2
+
+# en: Hazard Level 3
+ui.hazards.level.3	Уровень опасности 3
+
+# en: Death Encounter
+ui.hazards.death.name	Встреча со Смертью
+
+# en: No Potions
+ui.hazards.nopotions.name	Без зелий
+
+# en: Half Power Potions
+ui.hazards.halfpotions.name	Зелья вполсилы
+
+# en: No Revives
+ui.hazards.norevives.name	Без воскрешений
+
+# en: Enemy Swarms
+ui.hazards.swarms.name	Орды врагов
+
+# en: 1.5x Damage Taken
+ui.hazards.150damage.name	Получаемый урон х1.5
+
+# en: 2x Damage Taken
+ui.hazards.200damage.name	Получаемый урон х2
+
+# en: Dragon Battle
+ui.hazards.dragon.name	Бой с драконом
+
+# en: Miniboss Battle
+ui.hazards.miniboss.name	Бой с мини-боссом
+
+# en: Boss Battle
+ui.hazards.boss.name	Бой с боссом
+
+# en: Random Weapons
+ui.hazards.randomweapons.name	Случайное оружие
+
+# en: XP Bonus<pos=65%>+{0}% <color=red>XP</color>\nGold Bonus<pos=65%>+{1}% <sprite=0013>
+ui.hazards.bonuses.total	Бонус опыта<pos=65%>+{0}% <color=red>опыта</color>\nБонус золота<pos=65%>+{1}% <sprite=0013>
+
+# en: +{0}% Bonus
+ui.hazards.bonus	Бонус: +{0}%
+
+# en: <color=red>Cannot transfer the game host right now.\nTry again momentarily.</color>
+ui.transfer.not.now	<color=red>Сейчас нельзя передать роль хоста.\nПопробуй чуть позже.</color>
+
+# en: You appear to have overused or abused the Kick feature recently. Please try again later.
+ui.kicked.abuse	Похоже, в последнее время ты слишком часто выгоняешь игроков. Попробуй позже.
+
+# en: All-Time
+ui.leaderboard.alltime	За всё время
+
+# en: Monthly
+ui.leaderboard.monthly	За месяц
+
+# en: <color=yellow>Congratulations!</color>
+ui.promotion.congratulations	<color=yellow>Поздравляем!</color>
+
+# en: <align="center"><size=120%><color=red>Promotion Rewards:</color></size></align>
+ui.promotion.rewards.header	<align="center"><size=120%><color=red>Награды за повышение:</color></size></align>
+
+# en: <color=yellow>Promotion Available</color>
+ui.promotion.available	<color=yellow>Доступно повышение</color>
+
+# en: Promote Character
+ui.promotion.confirm	Повысить персонажа
+
+# en: <color=red>Out Of Stock
+ui.vendor.cosmetic.outofstock	<color=red>Распродано
+
+# en: Click to equip this cosmetic on your avatar
+ui.vendor.cosmetic.equip.tooltip	Нажми, чтобы надеть эту косметику на аватар
+
+# en: Click to store this cosmetic in your inventory where it can be equipped later
+ui.vendor.cosmetic.store.tooltip	Нажми, чтобы убрать эту косметику в инвентарь. Надеть её можно позже
+
+# en: Click to purchase this cosmetic
+ui.vendor.cosmetic.buy.tooltip	Нажми, чтобы купить эту косметику
+
+# en: Click to fabricate this weapon
+ui.fabricator.buy.tooltip	Нажми, чтобы создать это оружие
+
+# en: Click to fabricate potions
+ui.fabricator.buy.potions.tooltip	Нажми, чтобы создать зелья
+
+# en: Click to purchase one more potion
+ui.fabricator.plus.tooltip	Нажми, чтобы добавить ещё одно зелье
+
+# en: Click to purchase one less potion
+ui.fabricator.minus.tooltip	Нажми, чтобы убрать одно зелье
+
+# en: Press and hold to salvage this weapon for gold
+ui.fabricator.salvage.tooltip	Зажми, чтобы разобрать это оружие на золото
+
+# en: Click to fabricate weapons
+ui.fabricator.gear.tooltip	Нажми, чтобы создать оружие
+
+# en: Click to view weapon perk info
+ui.fabricator.perkinfo.tooltip	Нажми, чтобы посмотреть перки оружия
+
+# en: Click to view arms perks
+ui.exopoints.walkup.arms.tooltip	Нажми, чтобы посмотреть перки рук
+
+# en: Click to view chest perks
+ui.exopoints.walkup.chest.tooltip	Нажми, чтобы посмотреть перки торса
+
+# en: Click to view legs perks
+ui.exopoints.walkup.legs.tooltip	Нажми, чтобы посмотреть перки ног
+
+# en: Click to view mind perks
+ui.exopoints.walkup.mind.tooltip	Нажми, чтобы посмотреть перки разума
+
+# en: Click to purchase this perk
+ui.exopoints.buy	Нажми, чтобы купить этот перк
+
+# en: Press and hold to unlock this mythic weapon
+ui.promotion.confirmweapon.tooltip	Зажми, чтобы открыть это мифическое оружие
+
+# en: Click to promote this character
+ui.promotion.confirm.tooltip	Нажми, чтобы повысить этого персонажа
+
+# en: Buy Weapon
+ui.vendor.weapons.buy	Купить
+
+# en: Click to purchase this weapon
+ui.vendor.weapons.buy.tooltip	Нажми, чтобы купить это оружие
+
+# en: The Skeleton Key has been returned to the pedestal
+ui.skeleton.key.returned	Ключ-отмычка вернулся на пьедестал
+
+# en: <size=150%><color=yellow>*</color></size> Recommended Quality Settings for your PC
+ui.settings.recommended	<size=150%><color=yellow>*</color></size> Рекомендуемые настройки качества для твоего ПК
+
+# en: LIV Tablet
+ui.inventory.livtablet	Планшет LIV
+
+# en: Comms Tower
+ui.commstower.header	Башня связи
+
+# en: Current
+ui.leaderboard.current	Текущий
+
+# en: Cheating Detected
+ui.mainmenu.cheat.title	Обнаружены читы
+
+# en: Your account has triggered our cheat detection system. Further violations may lead to suspensions or other disciplinary action.  If you think this detection is incorrect, visit www.othergate.com/support to appeal.
+ui.mainmenu.cheat.description	Система защиты от читов зафиксировала нарушение на твоём аккаунте. Повторные нарушения могут привести к блокировке или другим мерам.  Если считаешь, что это ошибка, подай апелляцию на www.othergate.com/support.
+
+# en: The Loot Goblin has escaped!
+ui.message.loot.goblin	Гоблин-хапуга сбежал!
+
+# en: Cluster Bomb
+ui.inventory.cluster.bomb	Кассетная бомба
+
+# en: Dice
+ui.inventory.dice	Кубик
+
+# en: Enter a Crypt Rune Sequence...
+ui.crypt.location_prompt	Введи последовательность рун склепа...
+
+# en: Scanning Crypts...
+ui.crypt.scanning	Поиск склепов...
+
+# en: Crypt Discovered!
+ui.crypt.found	Склеп найден!
+
+# en: Ready to Launch
+ui.crypt.ready_to_launch	Готово к запуску
+
+# en: Press the Orb to Launch
+ui.crypt.press_orb_prompt	Нажми на сферу, чтобы начать
+
+# en: Press the Orb Again to Abort
+ui.crypt.abort_prompt	Нажми на сферу ещё раз, чтобы отменить
+
+# en: No Crypts Found!
+ui.crypt.not_found	Склепы не найдены!
+
+# en: Select your mythic weapon's type and 2 perks
+ui.promotion.selectmythic	Выбери тип мифического оружия и 2 перка
+
+# en: Confirm Mythic Weapon
+ui.promotion.confirmmythic	Подтвердить мифическое оружие
+
+# en: Mythic Weapon Completed
+ui.promotion.mythiccomplete	Мифическое оружие готово
+
+# en: Shield
+ui.inventory.shield	Щит
+
+# en: Compass
+ui.inventory.compass	Компас
+
+# en: Rune Key
+ui.inventory.runekey	Рунный ключ
+
+# en: Crypt dungeon teleport already activated!
+ui.scanner.crypt_teleport_active	Телепорт в склеп уже активирован!
+
+# en: Dungeon Scanner teleport already activated!
+ui.crypt.scanner_teleport_active	Телепорт сканера подземелий уже активирован!
+
+# en: A Crypt Gem is required
+ui.crypt.gem_required	Нужен самоцвет склепа
+
+# en: You Found a Crypt Gem!
+ui.chest.cryptgem	Находка: самоцвет склепа!
+
+# en: You Found a Crypt Rune!
+ui.chest.rune	Находка: руна склепа!
+
+# en: Lute
+ui.inventory.lute	Лютня
+
+# en: Possible Loot Found:
+ui.crypt.loot.title	Возможная добыча:
+
+# en: More...
+ui.crypt.loot.more	Ещё...
+
+# en: Torch
+ui.weaponwheel.torch	Факел
+
+# en: Store All
+ui.inventorychest.storeall	Убрать всё
+
+# en: +1
+ui.inventorychest.takeone	+1
+
+# en: +All
+ui.inventorychest.takeall	+Всё
+
+# en: Drop items here to store them
+ui.inventorychest.drophint	Положи предметы сюда, чтобы убрать их в сундук
+
+# en: No more room in the chest for that
+ui.inventorychest.full	В сундуке больше нет места для этого
+
+# en: That can't be stored in the chest
+ui.inventorychest.cantstore	Это нельзя убрать в сундук
+
+# en: Nothing in your inventory can be stored
+ui.inventorychest.nothingtostore	В инвентаре нет ничего, что можно убрать
+
+# en: <color=green>E<color=white> to use the chest
+ui.inventorychest.use	<color=green>E<color=white>, чтобы открыть сундук
+
+# en: Hold <sprite=14> to Pull Up
+ui.hold.to.pull.up	Зажми <sprite=14>, чтобы вытянуть
+
+# en: The chest could not take that
+ui.inventorychest.storefailed	Сундук не смог это принять
+
+# en: Wooden Stake
+ui.inventory.woodenstake	Деревянный кол

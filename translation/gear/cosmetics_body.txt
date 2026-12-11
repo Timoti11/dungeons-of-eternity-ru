@@ -1,0 +1,602 @@
+# Косметика: тело, плащи, цвета
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Black and Blue
+module.accents.black.blue.name	Чёрно-синий
+
+# en: Black and Orange
+module.accents.black.orange.name	Чёрно-оранжевый
+
+# en: Pure Black
+module.accents.black.pure.name	Угольно-чёрный
+
+# en: Black and White
+module.accents.black.white.name	Чёрно-белый
+
+# en: Blue
+module.accents.blue.blue.name	Синий
+
+# en: Blue and Cyan
+module.accents.blue.cyan.name	Сине-голубой
+
+# en: Blue and Orange
+module.accents.blue.orange.name	Сине-оранжевый
+
+# en: Blue and Red
+module.accents.blue.red.name	Сине-красный
+
+# en: Brown and Cyan
+module.accents.brown.cyan.name	Коричнево-голубой
+
+# en: Brown and Orange
+module.accents.brown.orange.name	Коричнево-оранжевый
+
+# en: Dark Purple
+module.accents.brown.purple.name	Тёмно-фиолетовый
+
+# en: Brown and Red
+module.accents.brown.red.name	Коричнево-красный
+
+# en: Brown and Yellow
+module.accents.brown.yellow.name	Коричнево-жёлтый
+
+# en: Sky Blue
+module.accents.cyan.cyan.name	Небесно-голубой
+
+# en: Ocean Blue
+module.accents.cyan.orange.name	Морской синий
+
+# en: Dark Blue
+module.accents.dark.blue.name	Тёмно-синий
+
+# en: Dark Green
+module.accents.dark.green.name	Тёмно-зелёный
+
+# en: Dark Orange
+module.accents.dark.orange.name	Тёмно-оранжевый
+
+# en: Dark Red
+module.accents.dark.red.name	Тёмно-красный
+
+# en: Dark and White
+module.accents.dark.white.name	Тёмный с белым
+
+# en: Default Colors
+module.accents.default.name	Стандартные цвета
+
+# en: Neon Green
+module.accents.green.blue.name	Неоново-зелёный
+
+# en: Forest Green
+module.accents.green.green.name	Лесной зелёный
+
+# en: Green and Red
+module.accents.green.red.name	Зелёно-красный
+
+# en: Green and White
+module.accents.green.white.name	Зелёно-белый
+
+# en: Green and Ivory
+module.accents.green.white.02.name	Зелёно-молочный
+
+# en: Green and Yellow
+module.accents.green.yellow.name	Зелёно-жёлтый
+
+# en: Grey and Blue
+module.accents.grey.blue.name	Серо-синий
+
+# en: Grey and Green
+module.accents.grey.green.name	Серо-зелёный
+
+# en: Grey and Red
+module.accents.grey.red.name	Серо-красный
+
+# en: Grey and Yellow
+module.accents.grey.yellow.name	Серо-жёлтый
+
+# en: Deep Red
+module.accents.maroon.red.name	Багровый
+
+# en: Bright Orange
+module.accents.orange.blue.name	Ярко-оранжевый
+
+# en: Orange
+module.accents.orange.red.name	Оранжевый
+
+# en: Pink 
+module.accents.pink.blue.name	Розовый 
+
+# en: Royal Pink
+module.accents.pink.white.name	Королевский розовый
+
+# en: Royal Purple
+module.accents.purple.blue.name	Королевский пурпур
+
+# en: Strong Purple 
+module.accents.purple.purple.name	Густой фиолетовый 
+
+# en: Purple and White
+module.accents.purple.white.name	Фиолетово-белый
+
+# en: Purple and Yellow
+module.accents.purple.yellow.name	Фиолетово-жёлтый
+
+# en: Red and Green
+module.accents.red.green.name	Красно-зелёный
+
+# en: Red and Orange
+module.accents.red.orange.name	Красно-оранжевый
+
+# en: Red
+module.accents.red.red.name	Красный
+
+# en: Red and White
+module.accents.red.white.name	Красно-белый
+
+# en: Santa Red
+module.accents.santa.red.name	Красный Санты
+
+# en: Santa White
+module.accents.santa.white.name	Белый Санты
+
+# en: Violet
+module.accents.violet.blue.name	Лиловый
+
+# en: Violet and White
+module.accents.violet.white.name	Лилово-белый
+
+# en: Blue Glow
+module.accents.white.blue.name	Синее сияние
+
+# en: Green Glow
+module.accents.white.green.name	Зелёное сияние
+
+# en: Orange Glow
+module.accents.white.orange.name	Оранжевое сияние
+
+# en: White Glow
+module.accents.white.pure.name	Белое сияние
+
+# en: Purple Glow
+module.accents.white.purple.name	Фиолетовое сияние
+
+# en: Red Glow
+module.accents.white.red.name	Красное сияние
+
+# en: Yellow and Blue
+module.accents.yellow.blue.name	Жёлто-синий
+
+# en: Yellow and Green
+module.accents.yellow.green.name	Жёлто-зелёный
+
+# en: Yellow and Orange
+module.accents.yellow.orange.name	Жёлто-оранжевый
+
+# en: Yellow
+module.accents.yellow.yellow.name	Жёлтый
+
+# en: Alchemist's Kit
+module.accessory.alchemists.kit.name	Набор алхимика
+
+# en: Back Pouch
+module.accessory.back.pouch.name	Заплечная сумка
+
+# en: Bandaged Eye
+module.accessory.bandaged.eye.name	Повязка на глазу
+
+# en: Dual Pouches
+module.accessory.dual.pouches.name	Два подсумка
+
+# en: Exosuit Bracelet
+module.accessory.exosuit.bracelet.name	Браслет экзокостюма
+
+# en: Full Kit
+module.accessory.full.kit.name	Полный набор
+
+# en: Day Kit
+module.accessory.hicker.name	Походный набор
+
+# en: Hip Knapsack
+module.accessory.hip.knapsack.name	Набедренная сумка
+
+# en: Large Satchel
+module.accessory.large.satchel.name	Большая сумка
+
+# en: No Accessories
+module.accessory.none.name	Без аксессуаров
+
+# en: Pirate
+module.accessory.pirate.name	Пират
+
+# en: Reserve Potion
+module.accessory.reserve.potion.name	Запасное зелье
+
+# en: Simple Kit
+module.accessory.simple.kit.name	Простой набор
+
+# en: Single Pouch
+module.accessory.single.pouch.name	Один подсумок
+
+# en: Small Pouch
+module.accessory.small.pouch.name	Малый подсумок
+
+# en: Traveler
+module.accessory.traveller.name	Странник
+
+# en: Vendor
+module.accessory.vendor.name	Торговец
+
+# en: Veteran Alchemist
+module.accessory.veteran.alchemist.name	Бывалый алхимик
+
+# en: Veteran's Belt
+module.accessory.veterans.belt.name	Пояс ветерана
+
+# en: Warm Scarf
+module.accessory.warm.scarf.name	Тёплый шарф
+
+# en: Well Prepared
+module.accessory.well.prepared.name	Во всеоружии
+
+# en: Adventurer's Gear
+module.torso.adventurer.gear.name	Снаряжение авантюриста
+
+# en: Colored Shirt
+module.torso.aketon.name	Цветная рубаха
+
+# en: Tough Shirt
+module.torso.arbalist.armor.name	Плотная рубаха
+
+# en: Archer's Armor
+module.torso.archer.armor.name	Броня лучника
+
+# en: Arming Doublet
+module.torso.arming.doublet.name	Поддоспешник
+
+# en: Assassin's Attire
+module.torso.assassins.attire.name	Наряд ассасина
+
+# en: Berserker Plate
+module.torso.beserker.plate.name	Латы берсерка
+
+# en: Cheap Armor
+module.torso.cheap.armor.name	Дешёвая броня
+
+# en: Courtier's Armor
+module.torso.courtier.armor.name	Броня придворного
+
+# en: Nova Warplate
+module.torso.founders.name	Латы Новы
+
+# en: Layered Shirt
+module.torso.gambeson.name	Стёганка
+
+# en: Guard's Armor
+module.torso.guard.armor.name	Броня стражника
+
+# en: Knight's Armor
+module.torso.knights.armor.name	Рыцарская броня
+
+# en: Leather Bracing
+module.torso.leather.bracing.name	Кожаная портупея
+
+# en: Valkyrie's Radiance
+module.torso.leather.founders.name	Сияние валькирии
+
+# en: Leather Gear
+module.torso.leather.gear.name	Кожаное снаряжение
+
+# en: Light Armor
+module.torso.light.armor.name	Лёгкая броня
+
+# en: Dwarven Armor
+module.torso.mail.dwarven.name	Гномья броня
+
+# en: Dreadstar Guard
+module.torso.mail.founder.name	Страж Грозной звезды
+
+# en: Mail Garb
+module.torso.mail.garb.name	Кольчуга
+
+# en: Raider's Armor
+module.torso.mail.raider.name	Броня налётчика
+
+# en: Reinforced Mail
+module.torso.mail.reinforced.name	Усиленная кольчуга
+
+# en: Sergeant's Armor
+module.torso.mail.sergeant.name	Броня сержанта
+
+# en: Viking Armor
+module.torso.mail.viking.name	Броня викинга
+
+# en: Ranger's Armor
+module.torso.ranger.armor.name	Броня следопыта
+
+# en: Christmas Elf Jacket
+module.torso.santa.green.name	Куртка новогоднего эльфа
+
+# en: Santa's Jacket 
+module.torso.santa.red.name	Куртка Санты 
+
+# en: Christmas Jacket
+module.torso.santa.name	Новогодняя куртка
+
+# en: Saxon Armor
+module.torso.saxon.armor.name	Саксонская броня
+
+# en: Scout Gear
+module.torso.scout.gear.name	Снаряжение разведчика
+
+# en: Squire's Armor
+module.torso.squire.armor.name	Броня оруженосца
+
+# en: Villager's Shirt
+module.torso.villager.shirt.name	Крестьянская рубаха
+
+# en: Wizard's Attire
+module.torso.wizards.attire.name	Одеяние мага
+
+# en: Worn Shirt
+module.torso.worn.shirt.name	Поношенная рубаха
+
+# en: Aged Shirt
+module.torso.worn.shirt.var1.name	Ветхая рубаха
+
+# en: Old Shirt
+module.torso.worn.shirt.var2.name	Старая рубаха
+
+# en: Faded Shirt
+module.torso.worn.shirt.var3.name	Выцветшая рубаха
+
+# en: Yeoman's Garb
+module.torso.yeomans.garb.name	Наряд землепашца
+
+# en: Blue <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.blue.name	Синий <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Dark Red <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.dark.red.name	Тёмно-красный <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Default <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.default.name	Стандартный <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Dim <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.dim.name	Приглушённый <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Green <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.green.name	Зелёный <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Orange <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.orange.name	Оранжевый <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Purple <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.purple.name	Фиолетовый <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Red <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.red.name	Красный <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: White <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.white.name	Белый <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Yellow <color=yellow><size=120%><sup>Supporter</sup></size></color>
+module.accents.supporter.yellow.name	Жёлтый <color=yellow><size=120%><sup>Меценат</sup></size></color>
+
+# en: Patron Breastplate
+module.torso.supporter.name	Нагрудник мецената
+
+# en: Zombie Torso
+module.torso.zombie.name	Торс зомби
+
+# en: Painful Arrows
+module.accessories.arrows.name	Застрявшие стрелы
+
+# en: Skeleton Torso
+module.torso.skeleton.name	Торс скелета
+
+# en: Desert Garb
+module.torso.sandstorm.name	Пустынный наряд
+
+# en: Desert Scarf
+module.accessories.sandstorm.scarf.name	Пустынный шарф
+
+# en: Basic Cape
+module.cape.basic	Простой плащ
+
+# en: Colored Cape
+module.cape.colored	Цветной плащ
+
+# en: Regal Cape
+module.cape.crested	Королевский плащ
+
+# en: Dusty Cape
+module.cape.dusty	Пыльный плащ
+
+# en: Star Guild Cloak
+module.cape.star	Накидка Звёздной гильдии
+
+# en: Nova Guild Cloak
+module.cape.nova	Накидка Гильдии Новы
+
+# en: Ornate Mantle
+module.cape.ornate	Узорная мантия
+
+# en: Purple Robe
+module.cape.purple	Пурпурная мантия
+
+# en: No Cape
+module.cape.none	Без плаща
+
+# en: Ragged Cloak
+module.cape.ragged	Рваная накидка
+
+# en: Mercenary's Cloak
+module.cape.mercs	Накидка наёмника
+
+# en: Two Sided Cape
+module.cape.twosided	Двусторонний плащ
+
+# en: Furry Cloak
+module.cape.furry	Меховая накидка
+
+# en: Viking's Cloak
+module.cape.viking	Накидка викинга
+
+# en: Frosty Suit
+module.torso.frosty	Морозный костюм
+
+# en: Reindeer Antlers
+module.accessory.antlers	Оленьи рога
+
+# en: Green Scarf
+module.accessory.scarf.green	Зелёный шарф
+
+# en: Striped Green Scarf
+module.accessory.scarf.green.striped	Зелёный полосатый шарф
+
+# en: Red Scarf
+module.accessory.scarf.red	Красный шарф
+
+# en: Striped Red Scarf
+module.accessory.scarf.red.striped	Красный полосатый шарф
+
+# en: Light Pink
+module.accents.valentines.pink.light.name	Светло-розовый
+
+# en: Rosy Pink
+module.accents.valentines.pink.name	Нежно-розовый
+
+# en: Hot Pink
+module.accents.valentines.pink.bright.name	Ярко-розовый
+
+# en: Light Crimson
+module.accents.valentines.red.light.name	Светло-алый
+
+# en: Rosy Crimson
+module.accents.valentines.red.name	Розово-алый
+
+# en: Crimson
+module.accents.valentines.red.dark.name	Алый
+
+# en: Valentine's Shades
+module.accessory.valentines.heartglasses.name	Очки-сердечки
+
+# en: Shining White
+module.accents.valentines.shining.white.name	Сияющий белый
+
+# en: Nova Guild Armor
+module.torso.novaguild.name	Броня Гильдии Новы
+
+# en: Nova Guild Belt
+module.accessory.novaguild.name	Пояс Гильдии Новы
+
+# en: Threadbare Rag
+module.cape.tattered.name	Ветхие лохмотья
+
+# en: Chainmail Cape
+module.cape.mail.name	Кольчужный плащ
+
+# en: Raider's Cape
+module.cape.raider	Плащ налётчика
+
+# en: Overseer's Mantle
+module.cape.overseer	Мантия надзирателя
+
+# en: Nomad's Wandering
+module.cape.nomad	Путь кочевника
+
+# en: Desert Leader Regalia
+module.cape.desert	Регалии вождя пустыни
+
+# en: Sandworn Shroud
+module.cape.shroud	Саван песков
+
+# en: Serpent's Tail
+module.cape.serpent	Змеиный хвост
+
+# en: Mantle of Bravery
+module.cape.brave	Мантия храбреца
+
+# en: Royal Guard's Mantle
+module.cape.guard	Мантия королевской стражи
+
+# en: Mantle of the Exalted Arm
+module.cape.exalted	Мантия Вознесённой длани
+
+# en: Skull Clan's Oath
+module.cape.skull	Клятва клана Черепа
+
+# en: Nova Kit
+module.torso.novakit.name	Набор Новы
+
+# en: Vampiric Collar
+module.accessory.vampire.collar.name	Вампирский воротник
+
+# en: Nightglider
+module.wings.bat.name	Ночной летун
+
+# en: Raven Wings
+module.wings.bird.name	Вороньи крылья
+
+# en: Crypt Strider
+module.wings.bones.name	Скиталец склепов
+
+# en: Beetle's Rumble
+module.wings.bug.name	Гул жука
+
+# en: Dance of the Fae
+module.wings.butterfly.name	Танец фей
+
+# en: Dragon's Ascent
+module.wings.dragon.name	Взлёт дракона
+
+# en: Curse of the Chimera
+module.wings.fairy.name	Проклятие химеры
+
+# en: Legana's Descent
+module.wings.mech.name	Десант с Леганы
+
+# en: Legana Flight Array
+module.wings.scifi.name	Лётная система Леганы
+
+# en: Appendages
+module.wings.spider.name	Отростки
+
+# en: Black and Blue <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.blue	Чёрно-синий <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Dark Black <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.dark	Чернее чёрного <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Black and  Green <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.green	Чёрно-зелёный <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Black and Red <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.red	Чёрно-красный <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Black and White <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.white	Чёрно-белый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Black and Yellow <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.black.yellow	Чёрно-жёлтый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Orange and Blue <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.blue	Оранжево-синий <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Dark Orange <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.dark	Тёмно-оранжевый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Orange and Green <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.green	Оранжево-зелёный <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Orange and Red <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.red	Оранжево-красный <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Orange and White <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.white	Оранжево-белый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Orange and Yellow <color=yellow><size=120%><sup>Halloween</sup></size></color>
+module.accents.halloween.orange.yellow	Оранжево-жёлтый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>

@@ -1,0 +1,686 @@
+# Косметика: голова и лицо
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Black
+module.hair.black.name	Чёрный
+
+# en: Dark Blonde
+module.hair.blond.dark.name	Тёмно-русый
+
+# en: Light Blonde
+module.hair.blond.light.name	Светло-русый
+
+# en: Blond
+module.hair.blond.name	Блонд
+
+# en: Ash Blonde
+module.hair.blonde.ash.name	Пепельный блонд
+
+# en: Brown
+module.hair.brown.name	Русый
+
+# en: Brunette
+module.hair.brunette.name	Каштановый
+
+# en: Copper
+module.hair.copper.name	Медный
+
+# en: Cyan
+module.hair.cyan.name	Голубой
+
+# en: Dark Brown
+module.hair.dark.brown.name	Тёмно-каштановый
+
+# en: Ginger
+module.hair.ginger.name	Рыжий
+
+# en: Gold
+module.hair.gold.name	Золотой
+
+# en: Gray
+module.hair.gray.name	Седой
+
+# en: Green
+module.hair.green.name	Зелёный
+
+# en: Lavender
+module.hair.lavender.name	Лавандовый
+
+# en: Lemon
+module.hair.lemon.name	Лимонный
+
+# en: Light Red
+module.hair.light.red.name	Светло-рыжий
+
+# en: Mahogany
+module.hair.mahogany.name	Махагон
+
+# en: Maroon
+module.hair.maroon.name	Бордовый
+
+# en: Metal
+module.hair.metal.name	Стальной
+
+# en: Mint Green
+module.hair.mint.green.name	Мятный
+
+# en: Olive
+module.hair.olive.name	Оливковый
+
+# en: Pastel Pink
+module.hair.pastel.pink.name	Пастельно-розовый
+
+# en: Peach
+module.hair.peach.name	Персиковый
+
+# en: Pink
+module.hair.pink.name	Розовый
+
+# en: Purple
+module.hair.purple.name	Фиолетовый
+
+# en: Rose
+module.hair.rose.name	Розоватый
+
+# en: Turquoise
+module.hair.turquoise.name	Бирюзовый
+
+# en: White
+module.hair.white.name	Белый
+
+# en: Amber
+module.skin.amber.name	Янтарный
+
+# en: Bronze
+module.skin.bronze.name	Бронзовый
+
+# en: Caramel
+module.skin.caramel.name	Карамельный
+
+# en: Chestnut
+module.skin.chestnut.name	Каштановый
+
+# en: Dark
+module.skin.dark.name	Тёмный
+
+# en: Light Brown
+module.skin.light.brown.name	Светло-коричневый
+
+# en: Flush
+module.skin.medium.name	С румянцем
+
+# en: Neutral
+module.skin.neutral.name	Нейтральный
+
+# en: Orc
+module.skin.orc.name	Орочий
+
+# en: Pale
+module.skin.pale.name	Бледный
+
+# en: Tawny
+module.skin.rose.name	Смуглый
+
+# en: Ruddy
+module.skin.ruddy.name	Красноватый
+
+# en: Tan
+module.skin.tan.name	Загорелый
+
+# en: Vampiric Pale
+module.skin.varmpiric.pale.name	Мертвенно-бледный
+
+# en: Warm
+module.skin.warm.name	Тёплый
+
+# en: Android
+module.eyes.android.name	Андроид
+
+# en: Aqua
+module.eyes.aqua.name	Аквамариновые
+
+# en: Beige
+module.eyes.beige.name	Бежевые
+
+# en: Enhanced
+module.eyes.center.name	Усиленные
+
+# en: Crimson
+module.eyes.crimson.name	Багровые
+
+# en: Accented
+module.eyes.custom.name	Контрастные
+
+# en: Dead
+module.eyes.dead.name	Мёртвые
+
+# en: Glowing
+module.eyes.glow.name	Светящиеся
+
+# en: Honey
+module.eyes.honey.name	Медовые
+
+# en: Light Green
+module.eyes.light.green.name	Светло-зелёные
+
+# en: Hazel
+module.eyes.nude.name	Карие
+
+# en: Softly Glowing
+module.eyes.soft.glow.name	Мерцающие
+
+# en: Tired
+module.eyes.tired.name	Усталые
+
+# en: Basic Beard
+module.beard.basic.name	Обычная борода
+
+# en: Goatee
+module.beard.goatee.name	Эспаньолка
+
+# en: Long Beard
+module.beard.long.name	Длинная борода
+
+# en: Small Mustache
+module.beard.mustache.small.name	Усики
+
+# en: Mustache
+module.beard.mustache.name	Усы
+
+# en: No Beard
+module.beard.none.name	Без бороды
+
+# en: Santa's Beard
+module.beard.santa.name	Борода Санты
+
+# en: Short Beard
+module.beard.short.name	Короткая борода
+
+# en: Elven I
+module.head.elf.1.name	Эльф I
+
+# en: Elven II
+module.head.elf.2.name	Эльф II
+
+# en: Elven III
+module.head.elf.3.name	Эльф III
+
+# en: Elfling I
+module.head.halfelf.1.name	Полуэльф I
+
+# en: Elfling II
+module.head.halfelf.2.name	Полуэльф II
+
+# en: Elfling III
+module.head.halfelf.3.name	Полуэльф III
+
+# en: Round I
+module.head.var1.1.name	Круглолицый I
+
+# en: Round II
+module.head.var1.2.name	Круглолицый II
+
+# en: Round III
+module.head.var1.3.name	Круглолицый III
+
+# en: Stout I
+module.head.var2.1.name	Крепыш I
+
+# en: Stout II
+module.head.var2.2.name	Крепыш II
+
+# en: Stout III
+module.head.var2.3.name	Крепыш III
+
+# en: Forger I
+module.head.var3.1.name	Кузнец I
+
+# en: Forger II
+module.head.var3.2.name	Кузнец II
+
+# en: Forger III
+module.head.var3.3.name	Кузнец III
+
+# en: Mighty I
+module.head.var4.1.name	Силач I
+
+# en: Mighty II
+module.head.var4.2.name	Силач II
+
+# en: Mighty III
+module.head.var4.3.name	Силач III
+
+# en: Rogue I
+module.head.var5.1.name	Плут I
+
+# en: Rogue II
+module.head.var5.2.name	Плут II
+
+# en: Rogue III
+module.head.var5.3.name	Плут III
+
+# en: Sage I
+module.head.var6.1.name	Мудрец I
+
+# en: Sage II
+module.head.var6.2.name	Мудрец II
+
+# en: Sage III
+module.head.var6.3.name	Мудрец III
+
+# en: Heroic I
+module.head.variation.1.name	Герой I
+
+# en: Heroic II
+module.head.variation.2.name	Герой II
+
+# en: Heroic III
+module.head.variation.3.name	Герой III
+
+# en: Protective Cap
+module.headware.protective.cap.name	Защитная шапка
+
+# en: Archer's Hood
+module.headwear.archer.hood.name	Капюшон лучника
+
+# en: Basic Helmet
+module.headwear.basic.helmet.name	Обычный шлем
+
+# en: Cheap Helmet
+module.headwear.cheap.helmet.name	Дешёвый шлем
+
+# en: Conjurer's Hat
+module.headwear.conjurers.hat.name	Шляпа заклинателя
+
+# en: Elven Crown
+module.headwear.elven.crown.name	Эльфийская корона
+
+# en: Guardian Helmet
+module.headwear.guardian.helmet.name	Шлем стража
+
+# en: Layered Hair
+module.headwear.hair.layered.name	Каскад
+
+# en: Hair Long
+module.headwear.hair.long.name	Длинные волосы
+
+# en: Hair Simple Ponytail
+module.headwear.hair.ponytail.simple.name	Простой хвост
+
+# en: Hair Ponytail
+module.headwear.hair.ponytail.name	Хвост
+
+# en: Hair Short Ponytail
+module.headwear.hair.short.ponytail.name	Короткий хвост
+
+# en: Hair Sparse
+module.headwear.hair.sparse.name	Редкие волосы
+
+# en: Hair 1
+module.headwear.hair.1.name	Причёска 1
+
+# en: Hair 2
+module.headwear.hair.2.name	Причёска 2
+
+# en: Hair 3
+module.headwear.hair.3.name	Причёска 3
+
+# en: Hair 4
+module.headwear.hair.4.name	Причёска 4
+
+# en: Hair 5
+module.headwear.hair.5.name	Причёска 5
+
+# en: Hair 6
+module.headwear.hair.6.name	Причёска 6
+
+# en: Bald
+module.headwear.hair.bald.name	Лысина
+
+# en: Horned Barbute
+module.headwear.horned.barbute.name	Рогатый барбют
+
+# en: Closed Helm
+module.headwear.horned.closedhelm.name	Закрытый шлем
+
+# en: Horned Helm
+module.headwear.horned.helm.name	Рогатый шлем
+
+# en: Knight's Headgear
+module.headwear.knights.headgear.name	Убор рыцаря
+
+# en: Large Hood
+module.headwear.large.hood.name	Большой капюшон
+
+# en: Leather Helmet
+module.headwear.leather.helmet.name	Кожаный шлем
+
+# en: Mage's Hat
+module.headwear.mages.hat.name	Шляпа мага
+
+# en: Mail Coif
+module.headwear.mail.coif.1.name	Кольчужный капюшон
+
+# en: Saxon Coif
+module.headwear.mail.coif.2.name	Саксонский капюшон
+
+# en: Short Mohawk
+module.headwear.mohican.1.name	Короткий ирокез
+
+# en: Long Mohawk
+module.headwear.mohican.2.name	Длинный ирокез
+
+# en: Paladin Cap
+module.headwear.paladin.cap.name	Шапка паладина
+
+# en: Ranger's Hood
+module.headwear.rangers.hood.name	Капюшон следопыта
+
+# en: Salet
+module.headwear.salet.name	Салад
+
+# en: Christmas Elf Hat
+module.headwear.santahat.green.name	Шапка новогоднего эльфа
+
+# en: Santa's Hat
+module.headwear.santahat.red.name	Шапка Санты
+
+# en: Christmas Hat
+module.headwear.santahat.name	Новогодняя шапка
+
+# en: Saxon Helmet
+module.headwear.saxon.helmet.name	Саксонский шлем
+
+# en: Simple Helmet
+module.headwear.simple.helmet.name	Простой шлем
+
+# en: Skeleton Helm
+module.headwear.skeleton.helm.name	Длиннорогий шлем
+
+# en: Skeleton Helmet
+module.headwear.skeleton.helmet.name	Шлем скелета
+
+# en: Soldier Helmet
+module.headwear.soldier.helmet.name	Солдатский шлем
+
+# en: Spacious Hood
+module.headwear.spacious.hood.name	Просторный капюшон
+
+# en: Spartan Helmet
+module.headwear.spartan.helmet.name	Спартанский шлем
+
+# en: Squire's Headpiece
+module.headwear.squires.headpiece.name	Шапка оруженосца
+
+# en: Summoner's Hat
+module.headwear.summoners.hat.name	Шляпа призывателя
+
+# en: Wizard's Hat
+module.headwear.wizards.hat.name	Шляпа волшебника
+
+# en: Beastly Fangs
+module.teeth.beastly.fangs.name	Звериные клыки
+
+# en: Clean Teeth
+module.teeth.clean.name	Чистые зубы
+
+# en: Dark Teeth
+module.teeth.dark.name	Тёмные зубы
+
+# en: Dirty Teeth
+module.teeth.dirty.name	Грязные зубы
+
+# en: Edentulous
+module.teeth.edentulous.name	Без зубов
+
+# en: Metal Teeth
+module.teeth.metal.name	Стальные зубы
+
+# en: Sharp Blades
+module.teeth.sharp.blades.name	Зубы-лезвия
+
+# en: Sharp Fangs
+module.teeth.sharp.fangs.name	Острые клыки
+
+# en: Yellow Teeth
+module.teeth.yellow.name	Жёлтые зубы
+
+# en: Patron Helmet
+module.headwear.supporter.name	Шлем мецената
+
+# en: Zombie Head
+module.head.zombie.name	Голова зомби
+
+# en: Zombie
+module.eyes.zombie.name	Зомби
+
+# en: Skeleton Head
+module.head.skeleton.name	Череп
+
+# en: Desert Hood
+module.headwear.sandstorm.name	Пустынный капюшон
+
+# en: Farmer Hat
+module.headwear.farmer.name	Шляпа фермера
+
+# en: Explorer Hat
+module.headwear.explorer.name	Шляпа исследователя
+
+# en: Slitsight Helm
+module.headwear.slit.name	Шлем с прорезью
+
+# en: Skull Helmet
+module.headwear.skull.name	Шлем-череп
+
+# en: Imp Horns I
+module.headwear.horns.1.name	Рога беса I
+
+# en: Imp Horns II
+module.headwear.horns.2.name	Рога беса II
+
+# en: Imp Horns III
+module.headwear.horns.3.name	Рога беса III
+
+# en: Pumpkin Head
+module.headwear.pumpkin.name	Голова-тыква
+
+# en: Frosty Head
+module.headwear.frosty	Голова снеговика
+
+# en: Frosty Hat
+module.headwear.frosty.hat	Шляпа снеговика
+
+# en: Frosty Beanie
+module.headwear.frosty.beanie	Шапочка снеговика
+
+# en: Antler Cap
+module.headwear.antlers	Оленьи рожки
+
+# en: Red Antler Cap
+module.headwear.antlers.red	Красные рожки
+
+# en: Green Antler Cap
+module.headwear.antlers.green	Зелёные рожки
+
+# en: Winged Helmet
+module.headwear.valentines.winged.name	Крылатый шлем
+
+# en: Wisdom's Crest
+module.headwear.hair.balding.name	Залысины мудреца
+
+# en: No Facewear
+module.facewear.none.name	Без очков и масок
+
+# en: 3D Glasses
+module.facewear.3D.name	3D-очки
+
+# en: Kitty Glasses
+module.facewear.cat.name	Кошачьи очки
+
+# en: Shutter Shades
+module.facewear.cool.name	Очки-жалюзи
+
+# en: Woodland Shades
+module.facewear.druid.name	Лесные очки
+
+# en: Steampunk Goggles
+module.facewear.forged.name	Стимпанк-очки
+
+# en: 8-bit Glasses
+module.facewear.pixel.name	8-битные очки
+
+# en: Mysterious Disguise
+module.facewear.silly.name	Инкогнито
+
+# en: Sporty Glasses
+module.facewear.sport.name	Спортивные очки
+
+# en: Starstruck
+module.facewear.star.name	Звёздная болезнь
+
+# en: Round Glasses
+module.facewear.vintage.name	Круглые очки
+
+# en: Nova Guild Mask
+module.headwear.novaguild.name	Маска Гильдии Новы
+
+# en: Windswept Horns
+module.headwear.avian.name	Рога ветра
+
+# en: Victor's Crown
+module.headwear.crown.name	Корона победителя
+
+# en: Royal Crown
+module.headwear.largecrown.name	Королевская корона
+
+# en: Gladiator's Mask
+module.headwear.gladiator.name	Маска гладиатора
+
+# en: Captain's Crest
+module.headwear.guard.name	Гребень капитана
+
+# en: Morion
+module.headwear.morion.name	Морион
+
+# en: Ramshell Helm
+module.headwear.ram.name	Бараний шлем
+
+# en: Mariner's Companion
+module.headwear.sailor.name	Спутник морехода
+
+# en: Whispering Warrior's Helm
+module.headwear.samurai.name	Шлем шепчущего воина
+
+# en: Rider's Gear
+module.headwear.viking.name	Убор всадника
+
+# en: Shortest Mohawk
+module.headwear.mohican.3.name	Самый короткий ирокез
+
+# en: Merman Mask
+module.headwear.aquatic.name	Маска водяного
+
+# en: Legionaire's Crest
+module.headwear.centurion.name	Гребень легионера
+
+# en: Praetor's Plumage
+module.headwear.praetor.name	Плюмаж претора
+
+# en: Royal Mask
+module.headwear.royalmask.name	Королевская маска
+
+# en: Warden's Veil
+module.facewear.gladiator.01.name	Вуаль смотрителя
+
+# en: Maestro's Mask
+module.facewear.gladiator.02.name	Маска маэстро
+
+# en: Goalie Visage
+module.facewear.hockey.name	Маска вратаря
+
+# en: Lockjaw Mask
+module.facewear.muzzle.name	Намордник
+
+# en: Goblin Mask
+module.facewear.oni.name	Маска гоблина
+
+# en: Plague Doctor
+module.facewear.plague.name	Чумной доктор
+
+# en: Elven IV
+module.head.elf.4.name	Эльф IV
+
+# en: Elfling IV
+module.head.halfelf.4.name	Полуэльф IV
+
+# en: Round IV
+module.head.var1.4.name	Круглолицый IV
+
+# en: Stout IV
+module.head.var2.4.name	Крепыш IV
+
+# en: Forger IV
+module.head.var3.4.name	Кузнец IV
+
+# en: Mighty IV
+module.head.var4.4.name	Силач IV
+
+# en: Rogue IV
+module.head.var5.4.name	Плут IV
+
+# en: Sage IV
+module.head.var6.4.name	Мудрец IV
+
+# en: Heroic IV
+module.head.variation.4.name	Герой IV
+
+# en: Vampire I
+module.head.vampire.1.name	Вампир I
+
+# en: Vampire II
+module.head.vampire.2.name	Вампир II
+
+# en: Vampire III
+module.head.vampire.3.name	Вампир III
+
+# en: Vampire IV
+module.head.vampire.4.name	Вампир IV
+
+# en: Dream Walker
+module.headwear.freddy.name	Сноходец
+
+# en: Dark Forest's Gift
+module.facewear.tree.name	Дар Тёмного леса
+
+# en: Relic Crown I
+module.headwear.crown.hero.1.name	Древняя корона I
+
+# en: Relic Crown II
+module.headwear.crown.hero.2.name	Древняя корона II
+
+# en: Relic Crown III
+module.headwear.crown.hero.3.name	Древняя корона III
+
+# en: Sinister Strawman
+module.headwear.scarecrow.name	Зловещее пугало
+
+# en: Ghoulish Gourd
+module.headwear.dark.pumpkin	Жуткая тыква
+
+# en: Skull Clan's Cowl
+module.headwear.skeleton.hood.name	Капюшон клана Черепа
+
+# en: The Unforgiven
+module.headwear.mummy.name	Непрощённый
+
+# en: Strawman Hat
+module.headwear.scarecrow.hat.name	Шляпа пугала
+
+# en: Vampire Fangs
+module.teeth.vampire.name	Клыки вампира
+
+# en: Dark Forest's Boon
+module.headwear.tree.name	Милость Тёмного леса

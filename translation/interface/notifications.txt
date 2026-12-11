@@ -1,0 +1,374 @@
+# Уведомления, итоги забега, таблицы лидеров, камера LIV
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: <color=orange>{0}</color> Entered the dungeon
+notification.playerentered	<color=orange>{0}</color> входит в подземелье
+
+# en: {0} is already in the dungeon!
+notification.currentplayer	{0} уже в подземелье!
+
+# en: {0} and {1} are already in the dungeon!
+notification.currentplayers	{0} и {1} уже в подземелье!
+
+# en: Error Saving Game...
+notification.saveerror	Ошибка сохранения...
+
+# en: Voice Chat <color=red>timed out</color> trying to login
+notification.vcerror	Голосовой чат: <color=red>время ожидания вышло</color>, войти не удалось
+
+# en: The Connection to the game server has been lost.\nPlease check your WiFi if problems persist.
+notification.disconnected	Связь с игровым сервером потеряна.\nЕсли ошибка повторяется, проверь Wi-Fi.
+
+# en: You are being rescued...
+notification.rescue	Тебя спасают...
+
+# en: Total Kills
+leaderboarddef.kills.title	Всего убийств
+
+# en: Who has slain the most enemies in the dungeons?
+leaderboarddef.kills.description	Кто убил в подземельях больше всех врагов?
+
+# en: Gold Collected
+leaderboarddef.gold.title	Собрано золота
+
+# en: Who has collected the most gold from the dungeons?
+leaderboarddef.gold.description	Кто вынес из подземелий больше всех золота?
+
+# en: Dungeons Completed
+leaderboarddef.dungeons.title	Пройдено подземелий
+
+# en: Who has completed the most dungeons?
+leaderboarddef.dungeons.description	Кто прошёл больше всех подземелий?
+
+# en: Crystals Drained
+leaderboarddef.crystals.title	Осушено кристаллов
+
+# en: Who has collected the most crystals in Crystal Hunt?
+leaderboarddef.crystals.description	Кто собрал больше всех кристаллов в «Охоте за кристаллами»?
+
+# en: Souls Harvested
+leaderboarddef.souls.title	Собрано душ
+
+# en: Who has harvested the most souls in Soul Harvest?
+leaderboarddef.souls.description	Кто собрал больше всех душ в «Жатве душ»?
+
+# en: SUCCESS
+rewards.success	УСПЕХ
+
+# en: FAILURE
+rewards.failure	ПРОВАЛ
+
+# en: {0} <color=red>xp</color> to next level
+rewards.xpprogress	{0} <color=red>оп.</color> до следующего уровня
+
+# en: <color=yellow>Max Level!
+rewards.maxlevel	<color=yellow>Максимальный уровень!
+
+# en: <color=#00FFFC>+{0} Exo Points</color>
+rewards.crystalhunt.exopoints	<color=#00FFFC>Экзо-очки: +{0}</color>
+
+# en: Looted
+rewards.gold.looted	Добыча
+
+# en: Quest
+rewards.gold.quest	Задание
+
+# en: {0} <color=red>xp</color>
+rewards.xp.value	{0} <color=red>оп.</color>
+
+# en: Performance
+rewards.xp.performance	За результат
+
+# en: +{0} Souls
+rewards.soulharvest.souls	Души: +{0}
+
+# en: +{0} Weapon Module{1}\n+{2} Cosmetic Module{3}
+rewards.dungeonraid.modules	Модули оружия: +{0}\nКосметические модули: +{2}
+
+# en: LAST STAND! Kill an enemy or use a potion!
+playerstate.lastchance	ПОСЛЕДНИЙ ШАНС! Убей врага или выпей зелье!
+
+# en: QUAD DAMAGE!
+playerstate.quaddamage	УРОН Х4!
+
+# en: HASTE!
+playerstate.haste	УСКОРЕНИЕ!
+
+# en: INVISIBILITY!
+playerstate.invisibility	НЕВИДИМОСТЬ!
+
+# en: KILL THE GUARDIANS!
+playerstate.crystalhunt	УБЕЙ СТРАЖЕЙ!
+
+# en: QUARTER DAMAGE CURSE!
+playerstate.quarterdamagecurse	ПРОКЛЯТИЕ: ЧЕТВЕРТЬ УРОНА!
+
+# en: Waiting for Rescue!
+notification.waiting.for.rescue	Жди спасения!
+
+# en: <color=orange>{0}</color> is waiting for rescue!
+notification.player.waiting.for.rescue	<color=orange>{0}</color> ждёт спасения!
+
+# en: You ran out of time!
+notification.out.of.time	Время вышло!
+
+# en: <color=orange>{0}</color> ran out of time!
+notification.player.out.of.time	<color=orange>{0}</color> не успевает по времени!
+
+# en: Mission Failed!
+notification.mission.failed	Задание провалено!
+
+# en: {0} is already in the dungeon!
+notification.in.the.dungeon	{0} уже в подземелье!
+
+# en: {0} and {1} are already in the dungeon!
+notification.in.the.dungeon.plural	{0} и {1} уже в подземелье!
+
+# en: Most Enemies Killed
+rewards.mostkills	Больше всех убийств
+
+# en: Least Enemies Killed
+rewards.leastkills	Меньше всех убийств
+
+# en: Most Gold Collected
+rewards.mostgold	Больше всех золота
+
+# en: Most Times Revived
+rewards.mostrevives	Больше всех воскрешений
+
+# en: Most HP Healed
+rewards.mostheals	Больше всех лечения
+
+# en: Most Buffs Used
+rewards.mostbuffs	Больше всех усилений
+
+# en: Was spiked!
+notification.spikepit.1	Попадает на шипы!
+
+# en: Was impaled!
+notification.spikepit.2	Насаживается на колья!
+
+# en: Found a spike pit!
+notification.spikepit.3	Находит яму с шипами!
+
+# en: Fell out of the world!
+notification.fell.out.of.world.1	Выпадает из мира!
+
+# en: Found a collision bug!
+notification.fell.out.of.world.2	Проваливается под текстуры!
+
+# en: Found a secret hatch!
+notification.fell.out.of.world.3	Находит секретный люк!
+
+# en: Feels refreshed!
+notification.fell.out.of.world.4	Чувствует прилив бодрости!
+
+# en: was devoured!
+notification.was.devoured	идёт на корм!
+
+# en: got crushed!
+notification.got.crushed	превращается в лепёшку!
+
+# en: got stung!
+notification.got.stung	попадает под жало!
+
+# en: got grabbed!
+notification.got.grabbed	попадает в захват!
+
+# en: was crushed!
+notification.was.crushed	попадает под пресс!
+
+# en: was pulverized!
+notification.was.pulverized	стирается в порошок!
+
+# en: was mashed!
+notification.was.mashed	превращается в пюре!
+
+# en: was sliced and diced!
+notification.was.sliced	идёт на нарезку!
+
+# en: was perforated!
+notification.was.perforated	теперь в дырочку!
+
+# en: was melted!
+notification.was.melted	плавится!
+
+# en: was scorched!
+notification.was.scorched	поджаривается до корочки!
+
+# en: Revived!
+notification.revived	Снова в строю!
+
+# en: Stole Health!
+notification.stole.health	Крадёт здоровье!
+
+# en: Voice Chat Disconnected
+notification.voicechat.disconnected	Голосовой чат отключён
+
+# en: <color=red>Error connecting to game server!\nGame is full or no longer exists</color>"
+notification.gameserver.error.connect	<color=red>Не удалось подключиться к серверу игры!\nИгра заполнена или уже закрыта</color>"
+
+# en: <color=red>Error creating game server!\nTry again and check your WiFi connection</color>
+notification.gameserver.error.create	<color=red>Не удалось создать сервер игры!\nПроверь Wi-Fi и попробуй ещё раз</color>
+
+# en: <color=red>Could not join game invite!\nGame is full or no longer exists</color>
+notification.gameserver.error.join	<color=red>Не удалось зайти по приглашению!\nИгра заполнена или уже закрыта</color>
+
+# en: <sprite=04> Deaths
+scoreboard.deaths	<sprite=04> Смерти
+
+# en: <sprite=1> Kills
+scoreboard.kills	<sprite=1> Убийства
+
+# en: Respawning in {0} second(s)...
+scoreboard.respawning	Возрождение через {0} с...
+
+# en: Was touched by Death!
+notification.death.1	Встречает Смерть!
+
+# en: Was claimed by the Reaper!
+notification.death.2	Достаётся Жнецу!
+
+# en: Was sent to the afterlife!
+notification.death.3	Отправляется на тот свет!
+
+# en: Voice Chat Reconnected
+notification.voicechat.reconnected	Голосовой чат снова работает
+
+# en: Voice Chat Reconnect Timeout\n Try Again Later
+notification.voicechat.channel.timeout	Голосовой чат не переподключился\n Попробуй позже
+
+# en: Difficulty
+rewards.gold.difficulty	Сложность
+
+# en: Gold Bonus
+rewards.gold.bonus	Бонус золота
+
+# en: was impaled!
+notification.got.impaled	насаживается на колья!
+
+# en: Selfie
+liv.selfie	Селфи
+
+# en: First Person
+liv.first.person	От первого лица
+
+# en: Third Person
+liv.third.person	От третьего лица
+
+# en: Smoothing
+liv.smoothing	Сглаживание
+
+# en: FOV
+liv.fov	Угол обзора
+
+# en: Roll Lock
+liv.roll.lock	Без крена
+
+# en: Disabled
+liv.disabled	Выкл.
+
+# en: Enabled
+liv.enabled	Вкл.
+
+# en: Names
+liv.names	Имена
+
+# en: RECORD
+liv.record	ЗАПИСЬ
+
+# en: Distance
+liv.distance	Дистанция
+
+# en: ERROR
+liv.error	ОШИБКА
+
+# en: PAUSED
+liv.paused	ПАУЗА
+
+# en: SAVING
+liv.saving	СОХРАНЕНИЕ
+
+# en: XP Bonus
+rewards.xp.bonus	Бонус опыта
+
+# en: +{0} Ring{1}
+rewards.tombextraction.modules	Кольца: +{0}
+
+# en: heroically revived {0} to save the party!
+notification.heroic.save	героически поднимает {0} и спасает отряд!
+
+# en: revived {0}
+notification.revived.by	поднимает {0}
+
+# en: snatched the party from the jaws of death!
+notification.heroic.save2	вырывает отряд из лап смерти!
+
+# en: refused to let the party fall!
+notification.heroic.save3	не даёт отряду пасть!
+
+# en: defied death and saved the party!
+notification.heroic.save4	обманывает смерть и спасает отряд!
+
+# en: made the ultimate sacrifice!
+notification.heroic.save5	жертвует собой ради отряда!
+
+# en: You are being revived by <color=orange>{0}</color>!
+notification.being.revived	Тебя поднимает <color=orange>{0}</color>!
+
+# en: You are being revived by <color=orange>{0}</color> and <color=orange>{1}</color>!
+notification.being.revived2	Тебя поднимают <color=orange>{0}</color> и <color=orange>{1}</color>!
+
+# en: You have been revived!
+notification.revived.done	Ты снова в строю!
+
+# en: Back to the living!
+notification.revived.done2	С возвращением с того света!
+
+# en: Back on your feet!
+notification.revived.done3	Ты снова на ногах!
+
+# en: Death will have to wait!
+notification.revived.done4	Смерть подождёт!
+
+# en: You live to fight another day!
+notification.revived.done5	Ещё повоюем!
+
+# en: Hang on! A teammate has to pull you up!
+notification.hanging.on.ledge	Держись! Тебя должен вытащить напарник!
+
+# en: <color=orange>{0}</color> is hanging from a ledge!
+notification.player.hanging.on.ledge	<color=orange>{0}</color> висит на уступе!
+
+# en: You are being pulled up by <color=orange>{0}</color>!
+notification.being.pulled.up	Тебя вытягивает <color=orange>{0}</color>!
+
+# en: You are being pulled up by <color=orange>{0}</color> and <color=orange>{1}</color>!
+notification.being.pulled.up2	Тебя вытягивают <color=orange>{0}</color> и <color=orange>{1}</color>!
+
+# en: pulled up {0}
+notification.pulled.up.by	вытягивает {0}
+
+# en: You climbed back up!
+notification.climbed.out	Ты снова наверху!
+
+# en: Year
+trophy.anniversary.year	год
+
+# en: Years
+trophy.anniversary.years	г.
+
+# en: Career
+trophy.anniversary.context	Стаж
+
+# en: Melted into the lava!
+notification.lava.1	Плавится в лаве!
+
+# en: Took a lava bath!
+notification.lava.2	Принимает лавовую ванну!
+
+# en: Forgot the floor is lava!
+notification.lava.3	Забывает, что пол это лава!

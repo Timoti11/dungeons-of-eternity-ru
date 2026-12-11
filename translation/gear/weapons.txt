@@ -1,0 +1,548 @@
+# Оружие, зал оружия, перки
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Axes are reliable melee weapons. Axes can also be thrown at hostiles, making it a great mid-range weapon.
+weaponhall.axe.tooltip	Топоры: надёжное оружие ближнего боя. Их можно метать во врагов, так что они хороши и на средней дистанции.
+
+# en: Axe
+weaponhall.axe	Топор
+
+# en: Bows are great range weapons and are effective on all hostile types. Arrows are unlimited.
+weaponhall.bow.tooltip	Луки: отличное оружие дальнего боя против любых врагов. Стрелы бесконечные.
+
+# en: Bow
+weaponhall.bow	Лук
+
+# en: Crossbows are great one-handed range weapons. To load a bolt, use your off-hand and pull back on the string.
+weaponhall.crossbow.tooltip	Арбалеты: отличное одноручное оружие дальнего боя. Чтобы зарядить болт, оттяни тетиву свободной рукой.
+
+# en: Crossbow
+weaponhall.crossbow	Арбалет
+
+# en: Daggers are useful in close-quarter combat. Daggers can also be thrown with a high velocity with a quick return.
+weaponhall.dagger.tooltip	Кинжалы выручают в ближнем бою на тесном пространстве. Их можно метать: летят быстро и быстро возвращаются.
+
+# en: Dagger
+weaponhall.dagger	Кинжал
+
+# en: Hammers are hard-hitting and more effective on armored hostiles. Hammers can be thrown but distance is limited.
+weaponhall.hammer.tooltip	Молоты бьют тяжело и особенно хороши против врагов в броне. Их можно метать, но недалеко.
+
+# en: Hammer
+weaponhall.hammer	Молот
+
+# en: Shields protect against all hostile attacks and projectiles. A quick shove forward will perform a knockback attack.
+weaponhall.shield.tooltip	Щиты защищают от любых атак и снарядов врагов. Резкий толчок щитом вперёд отбрасывает врага.
+
+# en: Shield
+weaponhall.shield	Щит
+
+# en: Magic Staffs come in a variety of different types, each with unique abilities. Power Gems are required to use magic. Once depleted, insert another gem to continue using.
+weaponhall.staff.tooltip	Магические посохи бывают разных видов, у каждого свои способности. Для магии нужны самоцветы силы. Когда самоцвет иссякнет, вставь новый.
+
+# en: Magic Staff
+weaponhall.staff	Магический посох
+
+# en: Swords come in a variety of blade lengths making them great melee weapons. Swords are good for parrying.
+weaponhall.sword.tooltip	Мечи бывают разной длины клинка и отлично подходят для ближнего боя. Ими удобно парировать.
+
+# en: Sword
+weaponhall.sword	Меч
+
+# en: Attack Power
+perk.attackpower.name	Сила атаки
+
+# en: Increases damage by 5-35%
+perk.attackpower.description	Повышает урон на 5-35%
+
+# en: Criticals
+perk.attackcritical.name	Криты
+
+# en: Gives 20-32% chance to critically strike for 300% damage
+perk.attackcritical.description	Шанс 20-32% нанести критический удар с уроном 300%
+
+# en: Undead Damage
+perk.enemyshatter.name	Урон по нежити
+
+# en: Increases damage by 5-35% to undead enemies
+perk.enemyshatter.description	Повышает урон по нежити на 5-35%
+
+# en: Monster Damage
+perk.enemyvanquish.name	Урон по чудовищам
+
+# en: Increases damage by 5-35% to monsters
+perk.enemyvanquish.description	Повышает урон по чудовищам на 5-35%
+
+# en: Critter Damage
+perk.enemyexterminate.name	Урон по тварям
+
+# en: Increases damage by 5-35% to critters
+perk.enemyexterminate.description	Повышает урон по тварям на 5-35%
+
+# en: Sorcerer Damage
+perk.enemybanish.name	Урон по колдунам
+
+# en: Increases damage by 5-35% to sorcerer enemies
+perk.enemybanish.description	Повышает урон по колдунам на 5-35%
+
+# en: Elemental Damage
+perk.enemydismantle.name	Урон по элементалям
+
+# en: Increases damage by 5-35% to elemental enemies
+perk.enemydismantle.description	Повышает урон по элементалям на 5-35%
+
+# en: Elite Damage
+perk.enemyelite.name	Урон по элите
+
+# en: Increases damage by 5-35% to elite enemies
+perk.enemyelite.description	Повышает урон по элитным врагам на 5-35%
+
+# en: Throw Distance
+perk.axedistance.name	Дальность броска
+
+# en: Increases throwing range by 10-70%
+perk.axedistance.description	Повышает дальность броска на 10-70%
+
+# en: Throw Damage
+perk.axemight.name	Урон броском
+
+# en: Increases throwing damage by 5-35%
+perk.axemight.description	Повышает урон броском на 5-35%
+
+# en: Explosions
+perk.axeexplode.name	Взрывы
+
+# en: Gives 20-32% chance to explode for 200% damage
+perk.axeexplode.description	Шанс 20-32% взрыва с уроном 200%
+
+# en: Shot Distance
+perk.bowfarshot.name	Дальность выстрела
+
+# en: Increases shooting range by 10-70%
+perk.bowfarshot.description	Повышает дальность выстрела на 10-70%
+
+# en: Slowing
+perk.bowslow.name	Замедление
+
+# en: Gives 20-32% chance to slow enemy
+perk.bowslow.description	Шанс 20-32% замедлить врага
+
+# en: Slowing
+perk.crossbowslow.name	Замедление
+
+# en: Gives 20-32% chance to slow enemy
+perk.crossbowslow.description	Шанс 20-32% замедлить врага
+
+# en: Reload: {0} Shots
+perk.crossbowreload.name	Перезарядка: {0} выстр.
+
+# en: Reload
+perk.crossbowreload.displayname	Перезарядка
+
+# en: Gives 1-7 extra shots per reload
+perk.crossbowreload.description	+1-7 выстрелов на одну перезарядку
+
+# en: Throw Distance
+perk.daggerdistance.name	Дальность броска
+
+# en: Increases throwing range by 10-70%
+perk.daggerdistance.description	Повышает дальность броска на 10-70%
+
+# en: Vampire
+perk.daggervampire.name	Вампиризм
+
+# en: Gives 20-32% chance to heal 25% of player health
+perk.daggervampire.description	Шанс 20-32% восстановить 25% здоровья
+
+# en: Poison
+perk.daggerpoison.name	Яд
+
+# en: Gives 20-32% chance to poison enemy
+perk.daggerpoison.description	Шанс 20-32% отравить врага
+
+# en: Throw Distance
+perk.hammerdistance.name	Дальность броска
+
+# en: Increases throwing range by 10-70%
+perk.hammerdistance.description	Повышает дальность броска на 10-70%
+
+# en: Slowing
+perk.hammerslow.name	Замедление
+
+# en: Gives 20-32% chance to slow enemy
+perk.hammerslow.description	Шанс 20-32% замедлить врага
+
+# en: Area Damage
+perk.hammersmash.name	Урон по площади
+
+# en: Gives 20-32% chance to explode for 200% damage
+perk.hammersmash.description	Шанс 20-32% взрыва с уроном 200%
+
+# en: Knockback Distance
+perk.shieldknockback.name	Отбрасывание
+
+# en: Increases shield knockback by 10-70%
+perk.shieldknockback.description	Повышает отбрасывание щитом на 10-70%
+
+# en: Absorb
+perk.shieldabsorb.name	Поглощение
+
+# en: Heals 4-29% of player health when blocking
+perk.shieldabsorb.description	Восстанавливает 4-29% здоровья при блоке
+
+# en: Vampire
+perk.swordvampire.name	Вампиризм
+
+# en: Gives 20-32% chance to heal 25% of player health
+perk.swordvampire.description	Шанс 20-32% восстановить 25% здоровья
+
+# en: Throwable
+perk.swordspire.name	Метательный
+
+# en: Allows sword to be thrown
+perk.swordspire.description	Меч можно метать
+
+# en: Stab Damage
+perk.swordpierce.name	Урон уколом
+
+# en: Increases damage by 50%
+perk.swordpierce.description	Повышает урон на 50%
+
+# en: Sword
+weapon.names.sword.1	Меч
+
+# en: Short Sword
+weapon.names.sword.2	Короткий меч
+
+# en: Bone Cutter
+weapon.names.sword.3	Костолом
+
+# en: Broadsword
+weapon.names.sword.4	Палаш
+
+# en: Medium Sword
+weapon.names.sword.5	Средний меч
+
+# en: Spatha
+weapon.names.sword.6	Спата
+
+# en: Sabre
+weapon.names.sword.7	Сабля
+
+# en: Falchion
+weapon.names.sword.8	Фальшион
+
+# en: Cutlass
+weapon.names.sword.9	Абордажник
+
+# en: Scimitar
+weapon.names.sword.10	Ятаган
+
+# en: Bow
+weapon.names.bow.1	Лук
+
+# en: Long Bow
+weapon.names.bow.2	Длинный лук
+
+# en: Hunter's Bow
+weapon.names.bow.3	Охотничий лук
+
+# en: Exotic Bow
+weapon.names.bow.4	Диковинный лук
+
+# en: Axe
+weapon.names.axe.1	Топор
+
+# en: Battle Axe
+weapon.names.axe.2	Боевой топор
+
+# en: Hatchet
+weapon.names.axe.3	Топорик
+
+# en: Hand Axe
+weapon.names.axe.4	Ручной топор
+
+# en: Dagger
+weapon.names.dagger.1	Кинжал
+
+# en: Shiv
+weapon.names.dagger.2	Заточка
+
+# en: Knife
+weapon.names.dagger.3	Нож
+
+# en: Blade
+weapon.names.dagger.4	Клинок
+
+# en: Carving Knife
+weapon.names.dagger.5	Разделочный нож
+
+# en: Slicing Blade
+weapon.names.dagger.6	Резак
+
+# en: Hammer
+weapon.names.hammer.1	Молот
+
+# en: Maul
+weapon.names.hammer.2	Кувалда
+
+# en: Truncheon
+weapon.names.hammer.3	Дубинка
+
+# en: Bat
+weapon.names.hammer.4	Бита
+
+# en: Mace
+weapon.names.hammer.5	Булава
+
+# en: Club
+weapon.names.hammer.7	Палица
+
+# en: Bludgeon
+weapon.names.hammer.8	Дубина
+
+# en: Crossbow
+weapon.names.crossbow.1	Арбалет
+
+# en: Boltcaster
+weapon.names.crossbow.2	Болтомёт
+
+# en: Ballista
+weapon.names.crossbow.3	Баллиста
+
+# en: Shield
+weapon.names.shield.1	Щит
+
+# en: Buckler
+weapon.names.shield.2	Баклер
+
+# en: Guard
+weapon.names.shield.3	Заслон
+
+# en: Large Shield
+weapon.names.shield.4	Большой щит
+
+# en: Large Buckler
+weapon.names.shield.5	Большой баклер
+
+# en: Large Guard
+weapon.names.shield.6	Большой заслон
+
+# en: Fireball Staff
+weapon.names.staff.1	Посох огненных шаров
+
+# en: Healing Staff
+weapon.names.staff.2	Посох исцеления
+
+# en: Ice Staff
+weapon.names.staff.3	Ледяной посох
+
+# en: Gravity Staff
+weapon.names.staff.4	Посох гравитации
+
+# en: Force Staff
+weapon.names.staff.5	Посох толчка
+
+# en: Shockwave Staff
+weapon.names.staff.6	Посох ударной волны
+
+# en: Chrono Staff
+weapon.names.staff.7	Посох времени
+
+# en: Melee Staff
+weapon.names.staff.8	Боевой посох
+
+# en: Montante
+weapon.names.longsword.1	Монтанте
+
+# en: Long Sword
+weapon.names.longsword.2	Длинный меч
+
+# en: Bastard Sword
+weapon.names.longsword.3	Бастард
+
+# en: Great Sword
+weapon.names.longsword.4	Двуручный меч
+
+# en: Hand and a Half Sword
+weapon.names.longsword.5	Полуторный меч
+
+# en: Cudgel
+weapon.names.hammer.6	Колотушка
+
+# en: Blunt
+weapon.names.hammer.9	Кистень
+
+# en: Common
+weapon.class.common.var1	Обычное
+
+# en: Common
+weapon.class.common.var2	Обычный
+
+# en: Common
+weapon.class.common.var3	Обычная
+
+# en: Common
+weapon.class.common.var4	Обычные
+
+# en: Unique
+weapon.class.unique.var1	Необычное
+
+# en: Unique
+weapon.class.unique.var2	Необычный
+
+# en: Unique
+weapon.class.unique.var3	Необычная
+
+# en: Unique
+weapon.class.unique.var4	Необычные
+
+# en: Rare
+weapon.class.rare.var1	Редкое
+
+# en: Rare
+weapon.class.rare.var2	Редкий
+
+# en: Rare
+weapon.class.rare.var3	Редкая
+
+# en: Rare
+weapon.class.rare.var4	Редкие
+
+# en: Legendary
+weapon.class.legendary.var1	Легендарное
+
+# en: Legendary
+weapon.class.legendary.var2	Легендарный
+
+# en: Legendary
+weapon.class.legendary.var3	Легендарная
+
+# en: Legendary
+weapon.class.legendary.var4	Легендарные
+
+# en: Knockback Distance
+perk.knockback.name	Отбрасывание
+
+# en: Increases knockback by 10-70%
+perk.knockback.description	Повышает отбрасывание на 10-70%
+
+# en: Greataxe
+weapon.names.longaxe.1	Секира
+
+# en: Longaxe
+weapon.names.longaxe.2	Бердыш
+
+# en: Cleaver
+weapon.names.longaxe.3	Колун
+
+# en: Sunderer
+weapon.names.longaxe.4	Крушитель
+
+# en: Reaver
+weapon.names.longaxe.5	Потрошитель
+
+# en: Unblockable
+perk.longswordsmash.name	Неблокируемый
+
+# en: Attacks cannot be blocked
+perk.longswordsmash.description	Удары нельзя заблокировать
+
+# en: Longsword
+weaponhall.longsword	Длинный меч
+
+# en: Spear
+weapon.names.spear.1	Копьё
+
+# en: Polearm
+weapon.names.spear.2	Глефа
+
+# en: Pike
+weapon.names.spear.3	Пика
+
+# en: Lance
+weapon.names.spear.4	Рогатина
+
+# en: Javelin
+weapon.names.spear.5	Дротик
+
+# en: Longswords are powerful two-handed weapons that deliver heavy knockback.
+weaponhall.longsword.tooltip	Длинные мечи: мощное двуручное оружие, которое далеко отбрасывает врагов.
+
+# en: Spear
+weaponhall.spear	Копьё
+
+# en: Spears are versatile long weapons, perfect for stabbing at a distance. They can also be thrown for ranged attacks.
+weaponhall.spear.tooltip	Копья: универсальное длинное оружие, чтобы колоть врага на расстоянии. Их можно и метать.
+
+# en: Santa's Cane
+weapon.names.axe.xmas1	Трость Санты
+
+# en: Candy Cane
+weapon.names.axe.xmas2	Леденцовая трость
+
+# en: Santa's Staff
+weapon.names.staff.xmas1	Посох Санты
+
+# en: Candy Staff
+weapon.names.staff.xmas2	Леденцовый посох
+
+# en: Mythic
+weapon.class.mythic.var1	Мифическое
+
+# en: Mythic
+weapon.class.mythic.var2	Мифический
+
+# en: Mythic
+weapon.class.mythic.var3	Мифическая
+
+# en: Mythic
+weapon.class.mythic.var4	Мифические
+
+# en: Sickle
+weapon.names.axe.halloween.1	Серп
+
+# en: Crescent Blade
+weapon.names.axe.halloween.2	Лунный клинок
+
+# en: Reaper
+weapon.names.axe.halloween.3	Жнец
+
+# en: Spectral Attack
+perk.spectralattack.name	Призрачный удар
+
+# en: Auric
+weapon.class.auric.var1	Золотое
+
+# en: Auric
+weapon.class.auric.var2	Золотой
+
+# en: Auric
+weapon.class.auric.var3	Золотая
+
+# en: Auric
+weapon.class.auric.var4	Золотые
+
+# en: Spectral
+weapon.class.spectral.var1	Призрачное
+
+# en: Spectral
+weapon.class.spectral.var2	Призрачный
+
+# en: Spectral
+weapon.class.spectral.var3	Призрачная
+
+# en: Spectral
+weapon.class.spectral.var4	Призрачные
+
+# en: Gives 20-32% chance to deal random 25-75% damage after a delay
+perk.spectralattack.description	Шанс 20-32% нанести с задержкой случайный урон 25-75%
+
+# en: Undead Fortune
+perk.undeadfortune.name	Золото мертвецов
+
+# en: Gives 10-16% chance to plunder gold on hit
+perk.undeadfortune.description	Шанс 10-16% выбить золото при попадании

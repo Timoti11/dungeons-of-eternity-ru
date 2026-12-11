@@ -1,0 +1,308 @@
+# Экзокостюм
+#
+# Формат: над каждой строкой перевода её английский оригинал, ниже ключ, табуляция и перевод.
+# Меняй только текст после табуляции. \n означает перенос строки, теги в <...> и вставки {0} не трогай.
+# Пустой перевод значит, что строка пока остаётся английской.
+
+# en: Decorated Boots
+module.boots.decorated.name	Узорные сапоги
+
+# en: Elven Boots
+module.boots.elven.name	Эльфийские сапоги
+
+# en: Valkyrie's Radiance Boots
+module.boots.founders.name	Сапоги «Сияние валькирии»
+
+# en: Furry Boots
+module.boots.furry.name	Меховые сапоги
+
+# en: Knight's Footgear
+module.boots.knight.name	Рыцарская обувь
+
+# en: Layered Boots
+module.boots.layered.name	Многослойные сапоги
+
+# en: Leather Boots
+module.boots.leather.name	Кожаные сапоги
+
+# en: Leather Moccasins
+module.boots.leather.moccasins.name	Кожаные мокасины
+
+# en: Reinforced Shoes
+module.boots.reinforced.shoes.name	Укреплённые башмаки
+
+# en: Green Boots
+module.boots.santa.green.name	Зелёные сапоги
+
+# en: Red Boots
+module.boots.santa.red.name	Красные сапоги
+
+# en: Santa Boots
+module.boots.santa.name	Сапоги Санты
+
+# en: Simple Boots
+module.boots.simple.name	Простые сапоги
+
+# en: Bare Hands
+module.hands.bare.name	Голые руки
+
+# en: Chainmail Gloves
+module.hands.chainmail.gloves.name	Кольчужные перчатки
+
+# en: Colored Gloves
+module.hands.colored.gloves.name	Цветные перчатки
+
+# en: Dirt Gloves
+module.hands.dirt.gloves.name	Грязные перчатки
+
+# en: Fabric Gloves
+module.hands.fabric.gloves.name	Тканевые перчатки
+
+# en: Founder's Gloves
+module.hands.founders.name	Перчатки основателя
+
+# en: Leather Gloves
+module.hands.leather.gloves.name	Кожаные перчатки
+
+# en: Santa's Gloves
+module.hands.santa.name	Перчатки Санты
+
+# en: Armored Legs
+module.legs.armored.name	Бронированные штаны
+
+# en: Colored Trousers
+module.legs.colored.pants.name	Цветные штаны
+
+# en: Dark Pants
+module.legs.dark.pants.name	Тёмные штаны
+
+# en: Dirt Pants
+module.legs.dirt.pants.name	Грязные штаны
+
+# en: Nova Warplate Greaves
+module.legs.founders.name	Латные поножи Новы
+
+# en: Knight's Greaves
+module.legs.knights.greaves.name	Рыцарские поножи
+
+# en: Leather Pants
+module.legs.leather.pants.name	Кожаные штаны
+
+# en: Old Pants
+module.legs.old.pants.name	Старые штаны
+
+# en: Christmas Elf Pants
+module.legs.santa.green.pants.name	Штаны новогоднего эльфа
+
+# en: Christmas Pants
+module.legs.santa.pants.name	Новогодние штаны
+
+# en: Santa's Pants
+module.legs.santa.red.pants.name	Штаны Санты
+
+# en: Leather Trousers
+module.legs.tanned.leather.pants.name	Штаны из дублёной кожи
+
+# en: Thick Pants
+module.legs.thick.pants.name	Плотные штаны
+
+# en: Worn Pants
+module.legs.worn.pants.name	Поношенные штаны
+
+# en: Critical
+module.arms.critical.name	Крит
+
+# en: Level {0}: Adds {2}% chance to increase melee damage by {1}%
+module.arms.critical.description	Уровень {0}: даёт шанс {2}% повысить урон в ближнем бою на {1}%
+
+# en: Distance
+module.arms.distance.name	Дальность
+
+# en: Level {0}: Increases throwing distance by {1}%
+module.arms.distance.description	Уровень {0}: повышает дальность броска на {1}%
+
+# en: Farshot
+module.arms.farshot.name	Дальнобой
+
+# en: Level {0}: Increases bow/crossbow range by {1}%
+module.arms.farshot.description	Уровень {0}: повышает дальность выстрела луков и арбалетов на {1}%
+
+# en: Impale
+module.arms.impale.name	Пронзание
+
+# en: Level {0}: Adds {2}% chance to increase bow/crossbow damage by {1}%
+module.arms.impale.description	Уровень {0}: даёт шанс {2}% повысить урон луков и арбалетов на {1}%
+
+# en: Knockback
+module.arms.knockback.name	Отбрасывание
+
+# en: Level {0}: Increases shield knockback by {1}%
+module.arms.knockback.description	Уровень {0}: повышает отбрасывание щитом на {1}%
+
+# en: Might
+module.arms.might.name	Мощь
+
+# en: Level {0}: Increases throwing damage by {1}%
+module.arms.might.description	Уровень {0}: повышает урон броском на {1}%
+
+# en: Pierce
+module.arms.pierce.name	Прокол
+
+# en: Level {0}: Increases stabbing damage by {1}%
+module.arms.pierce.description	Уровень {0}: повышает урон уколом на {1}%
+
+# en: Power
+module.arms.power.name	Сила
+
+# en: Level {0}: Increases melee damage by {1}%
+module.arms.power.description	Уровень {0}: повышает урон в ближнем бою на {1}%
+
+# en: Pullback
+module.arms.pullback.name	Натяг
+
+# en: Level {0}: Increases bow/crossbow damage by {1}%
+module.arms.pullback.description	Уровень {0}: повышает урон луков и арбалетов на {1}%
+
+# en: Antidote
+module.chest.antidote.name	Противоядие
+
+# en: Level {0}: Decreases poison damage taken by {3}%
+module.chest.antidote.description	Уровень {0}: снижает урон от яда на {3}%
+
+# en: Armor
+module.chest.armor.name	Броня
+
+# en: Level {0}: Reduces melee damage taken by {3}%
+module.chest.armor.description	Уровень {0}: снижает получаемый урон в ближнем бою на {3}%
+
+# en: Blast
+module.chest.blast.name	Взрывозащита
+
+# en: Level {0}: Reduces explosion damage taken by {3}%
+module.chest.blast.description	Уровень {0}: снижает урон от взрывов на {3}%
+
+# en: Dispel
+module.chest.dispel.name	Антимагия
+
+# en: Level {0}: Reduces magic damage taken by {3}%
+module.chest.dispel.description	Уровень {0}: снижает урон от магии на {3}%
+
+# en: Heal
+module.chest.heal.name	Лечение
+
+# en: Level {0}: Increases potion health recovery by {1}%
+module.chest.heal.description	Уровень {0}: зелья лечат на {1}% больше
+
+# en: Resilience
+module.chest.resilience.name	Стойкость
+
+# en: Level {0}: Increases Last Stand time by {1}%
+module.chest.resilience.description	Уровень {0}: продлевает Последний шанс на {1}%
+
+# en: Ricochet
+module.chest.ricochet.name	Рикошет
+
+# en: Level {0}: Reduces arrow damage taken by {3}%
+module.chest.ricochet.description	Уровень {0}: снижает урон от стрел на {3}%
+
+# en: Vitality
+module.chest.vitality.name	Живучесть
+
+# en: Level {0}: Recover health every {1:F2} seconds
+module.chest.vitality.description	Уровень {0}: восстанавливает здоровье каждые {1:F2} с
+
+# en: Absorb
+module.legs.absorb.name	Амортизация
+
+# en: Level {0}: Decreases fall damage by {3}%
+module.legs.absorb.description	Уровень {0}: снижает урон от падения на {3}%
+
+# en: Endurance
+module.legs.endurance.name	Выносливость
+
+# en: Level {0}: Reduces slowdowns from poison and Last Stand by {3}%
+module.legs.endurance.description	Уровень {0}: снижает замедление от яда и Последнего шанса на {3}%
+
+# en: Haste
+module.legs.haste.name	Прыть
+
+# en: Level {0}: Increases movement speed by {1}%
+module.legs.haste.description	Уровень {0}: повышает скорость передвижения на {1}%
+
+# en: Jump
+module.legs.jump.name	Прыжок
+
+# en: Level {0}: Increases jump height by {1}%
+module.legs.jump.description	Уровень {0}: повышает высоту прыжка на {1}%
+
+# en: Leap
+module.legs.leap.name	Парение
+
+# en: Level {0}: Increases movement speed in air by {1}%
+module.legs.leap.description	Уровень {0}: повышает скорость передвижения в воздухе на {1}%
+
+# en: Patron Greaves
+module.legs.supporter.name	Поножи мецената
+
+# en: Patron Boots
+module.boots.supporter.name	Сапоги мецената
+
+# en: Zombie Legs
+module.legs.zombie.name	Ноги зомби
+
+# en: Zombie Feet
+module.boots.zombie.name	Ступни зомби
+
+# en: Zombie Hands
+module.hands.zombie.name	Руки зомби
+
+# en: Skeleton Legs
+module.legs.skeleton.name	Ноги скелета
+
+# en: Skeleton Feet
+module.boots.skeleton.name	Ступни скелета
+
+# en: Skeleton Hands
+module.hands.skeleton.name	Руки скелета
+
+# en: Desert Leggings
+module.legs.sandstorm.name	Пустынные поножи
+
+# en: Desert Boots
+module.boots.sandstorm.name	Пустынные сапоги
+
+# en: Unburdened
+module.chest.unburdened.name	Налегке
+
+# en: Level {0}: Increases the capacity of some inventory slots
+module.chest.unburdened.description	Уровень {0}: увеличивает вместимость некоторых ячеек инвентаря
+
+# en: Antifreeze
+module.chest.antifreeze.name	Антифриз
+
+# en: Level {0}: Decreases frozen time by {3}%
+module.chest.antifreeze.description	Уровень {0}: снижает время заморозки на {3}%
+
+# en: Gemini
+module.arms.gemini.name	Огранка
+
+# en: Level {0}: Makes gems last {1}% longer
+module.arms.gemini.description	Уровень {0}: самоцветы действуют на {1}% дольше
+
+# en: Nova Guild Gloves
+module.hands.novaguild.name	Перчатки Гильдии Новы
+
+# en: Nova Guild Pants
+module.legs.novaguild.name	Штаны Гильдии Новы
+
+# en: Nova Guild Boots
+module.boots.novaguild.name	Сапоги Гильдии Новы
+
+# en: Juggernaut
+module.legs.juggernaut.name	Джаггернаут
+
+# en: Level {0}: Unlocks a shield-only holster and increases move speed by {1}%
+module.legs.juggernaut.description	Уровень {0}: открывает отдельное крепление для щита и повышает скорость передвижения на {1}%
+
+# en: Patron Gauntlets
+module.hands.supporter.name	Латные перчатки мецената
