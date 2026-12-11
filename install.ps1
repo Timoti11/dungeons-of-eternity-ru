@@ -1,7 +1,7 @@
 ﻿# Установщик русификатора Dungeons of Eternity.
 # Что делает: находит игру, показывает окно установщика и по кнопке «Установить» берёт её собственный
 # файл DoE_Data\data.unity3d и собирает из него новый, в который вписан русский текст из папки
-# translation и шесть недостающих букв (Ё Ъ Э ё ъ э) из папки fonts. Если поставить галочку
+# translation и буквы из папки fonts (недостающие Ё Ъ Э и исправленную М). Если поставить галочку
 # «Создать копию для отката», оригинал останется рядом как data.unity3d.bak, и кнопка
 # «Вернуть оригинал» вернёт его на место. Без копии оригинал возвращается через Steam.
 # Русский занимает место украинского: в настройках игры пункт «Українська» станет «Русский».
@@ -377,10 +377,10 @@ public static class Patcher
         }
         return false;
     }
-    static bool HasChar(byte[] d, int cPos, int cCount, int unicode)
+    static int CharIndex(byte[] d, int cPos, int cCount, int unicode)   // номер записи буквы в таблице символов или -1
     {
-        for (int i = 0; i < cCount; i++) if (I32(d, cPos + 4 + 16 * i + 4) == unicode) return true;
-        return false;
+        for (int i = 0; i < cCount; i++) if (I32(d, cPos + 4 + 16 * i + 4) == unicode) return i;
+        return -1;
     }
 
     static void PatchFont(Bundle b, SFile sa, DoeFont f, Appender app, Dictionary<string, List<int>> monos, Dictionary<string, List<int>> texs, Dictionary<string, List<int>> mats)
@@ -389,7 +389,7 @@ public static class Patcher
         int fi = monos[f.Name][0]; byte[] d = sa.Obj(fi);
         int gPos, gCount, cPos, cCount;
         if (!FindTables(d, out gPos, out gCount, out cPos, out cCount)) throw new InvalidDataException("Не разобрал шрифт " + f.Name);
-        if (HasChar(d, cPos, cCount, 0x451)) return;   // буквы уже добавлены при прошлой установке
+        if (CharIndex(d, cPos, cCount, 0x451) >= 0) return;   // буквы уже добавлены при прошлой установке
 
         // текстура атласа: сейчас пиксели лежат в .resS, новая версия хранит их внутри объекта
         int ti = texs[f.Name + " Atlas"][0]; byte[] td = sa.Obj(ti);
@@ -431,11 +431,11 @@ public static class Patcher
         tm.Write(new byte[16], 0, 16);
         app.Add(ti, tm.ToArray());
 
-        // новый объект шрифта: записи глифов и символов в конец таблиц, новая высота атласа
+        // новый объект шрифта: глифы в конец таблицы, новым буквам запись символа, старым (М, м) только номер глифа
         uint maxIdx = 0;
         for (int i = 0; i < gCount; i++) { uint ix = U32(d, gPos + 4 + 52 * i); if (ix > maxIdx) maxIdx = ix; }
         int gEnd = gPos + 4 + 52 * gCount; int cEnd = cPos + 4 + 16 * cCount; int n = f.Glyphs.Count;
-        byte[] nd = new byte[d.Length + 68 * n];
+        int[] have = new int[n]; int na = 0; for (int i = 0; i < n; i++) { have[i] = CharIndex(d, cPos, cCount, f.Glyphs[i].Unicode); if (have[i] < 0) na++; } byte[] nd = new byte[d.Length + 52 * n + 16 * na];
         Buffer.BlockCopy(d, 0, nd, 0, gEnd);
         W32(nd, gPos, gCount + n);
         int o = gEnd;
@@ -453,13 +453,13 @@ public static class Patcher
             o += 52;
         }
         Buffer.BlockCopy(d, gEnd, nd, o, cEnd - gEnd);
-        int cPos2 = o + (cPos - gEnd); W32(nd, cPos2, cCount + n);
+        int cPos2 = o + (cPos - gEnd); W32(nd, cPos2, cCount + na);
         o += cEnd - gEnd;
         for (int i = 0; i < n; i++)
         {
+            if (have[i] >= 0) { W32(nd, cPos2 + 4 + 16 * have[i] + 8, (int)(maxIdx + 1 + i)); continue; }
             W32(nd, o, 1); W32(nd, o + 4, f.Glyphs[i].Unicode); W32(nd, o + 8, (int)(maxIdx + 1 + i));
-            Buffer.BlockCopy(BitConverter.GetBytes(1.0f), 0, nd, o + 12, 4);
-            o += 16;
+            Buffer.BlockCopy(BitConverter.GetBytes(1.0f), 0, nd, o + 12, 4); o += 16;
         }
         int tail = o; Buffer.BlockCopy(d, cEnd, nd, o, d.Length - cEnd);
         int fixedH = 0;
@@ -493,7 +493,7 @@ public static class Patcher
             byte[] d = sa.Obj(monos["NotoSans-SemiBold SDF"][0]);
             int gPos, gCount, cPos, cCount;
             if (!FindTables(d, out gPos, out gCount, out cPos, out cCount)) throw new InvalidDataException("Не разобрал шрифт");
-            return HasChar(d, cPos, cCount, 0x451);
+            return CharIndex(d, cPos, cCount, 0x451) >= 0;
         }
     }
 
@@ -503,7 +503,7 @@ public static class Patcher
         using (var b = new Bundle(src))
         {
             var edits = new SortedDictionary<long, byte[]>();
-            Say("Шрифты: добавляю буквы Ё Ъ Э ё ъ э"); Prog(30, 1000);
+            Say("Шрифты: добавляю буквы Ё Ъ Э и правлю М"); Prog(30, 1000);
             var sa = new SFile(b, b.Find("sharedassets0.assets"));
             var app1 = new Appender(sa, edits);
             var names = new HashSet<string>(); foreach (var f in fonts) names.Add(f.Name);
@@ -714,7 +714,7 @@ public static class Patcher
             var monos = sa.Names(114, 4000, 28, delegate(string s) { return s == "NotoSans-SemiBold SDF"; });
             byte[] d = sa.Obj(monos["NotoSans-SemiBold SDF"][0]);
             int gPos, gCount, cPos, cCount; FindTables(d, out gPos, out gCount, out cPos, out cCount);
-            if (!HasChar(d, cPos, cCount, 0x451)) throw new InvalidDataException("В собранном файле нет новых букв");
+            if (CharIndex(d, cPos, cCount, 0x451) < 0) throw new InvalidDataException("В собранном файле нет новых букв");
             return K.Count + " строк, язык: " + name;
         }
     }
@@ -836,7 +836,7 @@ public static class Patcher
             src = bak; srcIsOriginal = true;
             Say(ours ? "Русификатор уже стоит, собираю заново из копии оригинала." : "Стоит другой русификатор. Заменяю его: собираю из копии оригинала.");
         }
-        else if (patched) Say("Русификатор уже стоит, копии оригинала нет: обновляю текст поверх.");
+        else if (patched) Say("Русификатор уже стоит, копии оригинала нет: обновляю только текст, шрифты остаются от прошлой установки.");
         long need = new FileInfo(src).Length + (64L << 20);
         var drive = new DriveInfo(Path.GetPathRoot(Path.GetFullPath(data)));
         if (drive.AvailableFreeSpace < need) { Say(String.Format("На диске {0} мало места: на время установки нужно {1:0.0} ГБ свободных.", drive.Name, need / 1073741824.0)); return 1; }

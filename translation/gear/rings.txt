@@ -44,7 +44,7 @@ module.attack.criticalstrike.name	Кольцо хищника
 module.attack.criticalstrike.stat	Критический урон
 
 # en: Increases critical damage by {0} percentage points
-module.attack.criticalstrike.description	Повышает критический урон на {0} п. п.
+module.attack.criticalstrike.description	Добавляет {0}% к критическому урону
 
 # en: Breaker's Band
 module.attack.staggermastery.name	Кольцо крушителя
@@ -137,13 +137,13 @@ module.defense.ironmuscle.stat	Железные мышцы
 module.defense.ironmuscle.description	Повышает снижение урона в ближнем бою на {0}, пока в руке силовое оружие
 
 # en: Purity Ring
-module.elemental.purity.name	Кольцо чистоты
+module.elemental.purity.name	Кольцо иммунитета
 
 # en: Purity
-module.elemental.purity.stat	Чистота
+module.elemental.purity.stat	Иммунитет
 
 # en: Increases debuff resistance by {0}
-module.elemental.purity.description	Повышает сопротивление ослаблениям на {0}
+module.elemental.purity.description	Повышает сопротивление негативным эффектам на {0}
 
 # en: Venomfang Ring
 module.elemental.toxinamplifier.name	Кольцо ядовитого клыка
@@ -197,16 +197,16 @@ module.elemental.biohazard.name	Проводник яда
 module.elemental.biohazard.stat	Биоугроза
 
 # en: Increases poison and debuff resistance by {0} while holding poison weapons
-module.elemental.biohazard.description	Повышает сопротивление яду и ослаблениям на {0}, пока в руке ядовитое оружие
+module.elemental.biohazard.description	Повышает сопротивление яду и негативным эффектам на {0}, пока в руке ядовитое оружие
 
 # en: Time Bender Ring
-module.aura.mythichaste.name	Кольцо хрономанта
+module.aura.mythichaste.name	Кольцо времени
 
 # en: Mythic Haste
-module.aura.mythichaste.stat	Мифическая спешка
+module.aura.mythichaste.stat	Мифическое ускорение
 
 # en: Reduces mythic charge cooldown by {0}
-module.aura.mythichaste.description	Сокращает перезарядку мифического заряда на {0}
+module.aura.mythichaste.description	Мифическое оружие заряжается на {0} быстрее
 
 # en: Vampiric Signet
 module.aura.bloodlust.name	Перстень вампира
@@ -278,7 +278,7 @@ module.lucky.weaponfinder.name	Кольцо мародёра
 module.lucky.weaponfinder.stat	Искатель оружия
 
 # en: When finding a weapon or equippable, gives {0} chance to increase weapon tier by 1 (cannot exceed maximum)
-module.lucky.weaponfinder.description	При находке оружия или снаряжения шанс {0} повысить его ранг на 1 (не выше максимума)
+module.lucky.weaponfinder.description	При находке оружия или снаряжения с шансом {0} повышает его ранг на 1
 
 # en: Scary Ring
 module.lucky.attackdelay.name	Кольцо ужаса
@@ -287,7 +287,7 @@ module.lucky.attackdelay.name	Кольцо ужаса
 module.lucky.attackdelay.stat	Задержка атаки
 
 # en: {0} chance to delay an enemy's next melee attack (party perk)
-module.lucky.attackdelay.description	Шанс {0} задержать следующую атаку врага в ближнем бою (действует на отряд)
+module.lucky.attackdelay.description	С шансом {0} задерживает следующую атаку врага в ближнем бою (действует на отряд)
 
 # en: Lucky Conduit
 module.lucky.agility.name	Проводник удачи
@@ -296,7 +296,7 @@ module.lucky.agility.name	Проводник удачи
 module.lucky.agility.stat	Ловкость
 
 # en: {0} chance to nullify damage while holding crit weapons
-module.lucky.agility.description	Шанс {0} избежать урона, пока в руке оружие с критами
+module.lucky.agility.description	С шансом {0} полностью гасит урон по тебе, пока в руке оружие с критами
 
 # en: Hex Weaver Band
 module.lucky.elementboost.name	Кольцо чароплёта
@@ -305,7 +305,7 @@ module.lucky.elementboost.name	Кольцо чароплёта
 module.lucky.elementboost.stat	Усиление стихий
 
 # en: Increases element activation chance by {0} percentage points
-module.lucky.elementboost.description	Повышает шанс срабатывания стихии на {0} п. п.
+module.lucky.elementboost.description	Добавляет {0}% к шансу срабатывания стихии
 
 # en: Duelist's Ring
 module.lucky.riposte.name	Кольцо дуэлянта
@@ -314,7 +314,7 @@ module.lucky.riposte.name	Кольцо дуэлянта
 module.lucky.riposte.stat	Ответный удар
 
 # en: {0} chance to knock back attackers when hit
-module.lucky.riposte.description	Шанс {0} отбросить атакующего, когда по тебе попали
+module.lucky.riposte.description	С шансом {0} отбрасывает атакующего, когда по тебе попали
 
 # en: Blacksmith's Ring
 module.lucky.imbuedstrength.name	Кольцо кузнеца
@@ -323,7 +323,7 @@ module.lucky.imbuedstrength.name	Кольцо кузнеца
 module.lucky.imbuedstrength.stat	Закалка
 
 # en: Increases weapon perk activation chance by {0} percentage points
-module.lucky.imbuedstrength.description	Повышает шанс срабатывания перков оружия на {0} п. п.
+module.lucky.imbuedstrength.description	Добавляет {0}% к шансу срабатывания перков оружия
 
 # en: Attack Rings
 module.rings.attack.name	Кольца атаки

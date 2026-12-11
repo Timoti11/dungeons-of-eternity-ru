@@ -116,13 +116,13 @@ traps.beam.melted	{0} плавится!
 traps.beam.scorched	
 
 # en: 1st Crystal Drained
-crystalhunt.drained.1	Первый кристалл осушён
+crystalhunt.drained.1	Первый кристалл разряжен
 
 # en: 2nd Crystal Drained
-crystalhunt.drained.2	Второй кристалл осушён
+crystalhunt.drained.2	Второй кристалл разряжен
 
 # en: All Crystals Drained!
-crystalhunt.drained.3	Все кристаллы осушены!
+crystalhunt.drained.3	Все кристаллы разряжены!
 
 # en: "Excellent!"
 soulkeeper.success.1	«Превосходно!»
@@ -173,13 +173,13 @@ crystalhunt.pyramid.destroyed	Стражи разрушили пирамиду!
 crystalhunt.protect.the.pyramid	Защити пирамиду!
 
 # en: 1st Crystal Drained
-crystalhunt.1st.crystal	Первый кристалл осушён
+crystalhunt.1st.crystal	Первый кристалл разряжен
 
 # en: 2nd Crystal Drained
-crystalhunt.2nd.crystal	Второй кристалл осушён
+crystalhunt.2nd.crystal	Второй кристалл разряжен
 
 # en: All Crystals Drained!
-crystalhunt.all.crystals	Все кристаллы осушены!
+crystalhunt.all.crystals	Все кристаллы разряжены!
 
 # en: Return to Outpost when ready
 soulharvest.return.to.outpost	Когда всё готово, возвращайся на аванпост

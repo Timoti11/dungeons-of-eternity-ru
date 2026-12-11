@@ -353,7 +353,7 @@ module.torso.worn.shirt.var2.name	Старая рубаха
 module.torso.worn.shirt.var3.name	Выцветшая рубаха
 
 # en: Yeoman's Garb
-module.torso.yeomans.garb.name	Наряд землепашца
+module.torso.yeomans.garb.name	Наряд ополченца
 
 # en: Blue <color=yellow><size=120%><sup>Supporter</sup></size></color>
 module.accents.supporter.blue.name	Синий <color=yellow><size=120%><sup>Меценат</sup></size></color>

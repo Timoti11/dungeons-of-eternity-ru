@@ -185,7 +185,7 @@ tutorial.playerroom.01.title	Личная комната
 tutorial.playerroom.01.text	<color=orange>Личная комната</color>\n\nЗдесь ты улучшаешь и настраиваешь персонажа. Осмотрись, тут всё твоё.
 
 # en: <color=orange>Fabricator</color>\n\nThe Fabricator allows you to craft new <color=yellow>random weapon modules</color> you have found in the dungeons. You can also craft <color=#53FFB8>Potions</color> you have unlocked.
-tutorial.playerroom.02.text	<color=orange>Фабрикатор</color>\n\nФабрикатор создаёт оружие из <color=yellow>случайных модулей оружия</color>, найденных в подземельях. Ещё в нём можно делать открытые тобой <color=#53FFB8>зелья</color>.
+tutorial.playerroom.02.text	<color=orange>Фабрикатор</color>\n\nЗдесь за золото собирают оружие по <color=yellow>модулям оружия</color>, найденным в подземельях. Ещё здесь делают открытые тобой <color=#53FFB8>зелья</color>.
 
 # en: <color=orange>Avatar Hologram</color>\n\nThe Avatar Hologram allows you to customize your <color=yellow>Avatar</color>, assign weapon <color=#53FFB8>Loadouts</color>, and apply <color=#53E6FF>Exosuit Upgrades</color>.
 tutorial.playerroom.03.text	<color=orange>Голограмма аватара</color>\n\nЗдесь ты настраиваешь <color=yellow>аватар</color>, собираешь <color=#53FFB8>комплекты</color> оружия и ставишь <color=#53E6FF>улучшения экзокостюма</color>.
@@ -221,13 +221,13 @@ tutorial.quests.01.title	Режимы заданий
 tutorial.quests.01.text	<color=orange>Рейд в подземелье</color>\n\n<color=#56E599>Цель:</color> найти и починить сломанного <color=#FFBA00>дрона-разведчика</color>, чтобы вернуться на <color=orange>аванпост</color>.\n\nОбыскивай <color=#D79064>подземелья</color>: без ценной <color=green>добычи</color> тебе не выжить.
 
 # en: <color=#00FFFD>Crystal Hunt</color>\n\n<color=#56E599>Objective:</color> Find the <color=#00FFFD>Cosmic Crystals</color> and use the ancient machine to disperse the <color=#00FFFD>Cosmic Mana</color> towards the dying star.\n\nEach dispersed Crystal will award an <color=green>Exo Point.</color>
-tutorial.quests.02.text	<color=#00FFFD>Охота за кристаллами</color>\n\n<color=#56E599>Цель:</color> найти <color=#00FFFD>космические кристаллы</color> и с помощью древней машины направить <color=#00FFFD>космическую ману</color> к умирающей звезде.\n\nЗа каждый отданный кристалл ты получаешь <color=green>экзо-очко.</color>
+tutorial.quests.02.text	<color=#00FFFD>Охота за кристаллами</color>\n\n<color=#56E599>Цель:</color> найти <color=#00FFFD>космические кристаллы</color> и разрядить их в древней машине: она отправит <color=#00FFFD>космическую ману</color> к умирающей звезде.\n\nЗа каждый разряженный кристалл дают <color=green>экзо-очко.</color>
 
 # en: <color=green>Soul Harvest</color>\n\n<color=#56E599>Objective:</color> Use the <color=orange>Soul Staff</color> to collect lost souls for the <color=green>Soul Keeper</color> to pass on.\n\nSouls unlock new <color=green>Potions</color> to fabricate.
 tutorial.quests.03.text	<color=green>Жатва душ</color>\n\n<color=#56E599>Цель:</color> собрать <color=orange>посохом душ</color> заблудшие души, чтобы <color=green>Хранитель душ</color> проводил их дальше.\n\nЗа души открываются новые <color=green>зелья</color> для фабрикатора.
 
 # en: <color=orange>Player Level</color>\n\nComplete Quests, collect loot, and defeat hostiles to gain <color=yellow>experience points (XP)</color> and Level UP! \nThe higher your <color=#45EDFF>player level the better the loot rewards</color>. But beware, hostiles also grow stronger. note: <color=green>Max Player level = 60</color>
-tutorial.quests.05.text	<color=orange>Уровень игрока</color>\n\nВыполняй задания, собирай добычу и бей врагов, чтобы получать <color=yellow>очки опыта</color> и расти в уровне! \nЧем выше <color=#45EDFF>уровень, тем лучше добыча</color>. Но и враги становятся сильнее. Учти: <color=green>максимальный уровень игрока 60</color>
+tutorial.quests.05.text	<color=orange>Уровень игрока</color>\n\nВыполняй задания, собирай добычу и бей врагов, чтобы получать <color=yellow>очки опыта (XP)</color> и расти в уровне! \nЧем выше <color=#45EDFF>уровень, тем лучше добыча</color>. Но и враги становятся сильнее. Учти: <color=green>максимальный уровень игрока 60</color>
 
 # en: You are now ready to explore the <color=#D79064>Dungeons of Eternity</color>.\n\nThe survival of <color=#56E599>Legana</color> depends on your valiant efforts!
 tutorial.quests.04.text	Пора исследовать <color=#D79064>Dungeons of Eternity</color>.\n\nСудьба <color=#56E599>Леганы</color> зависит от твоей отваги!
@@ -395,4 +395,4 @@ tutorial.locomotion.08.pcvr.text	<color=orange>Быстрые настройки
 tutorial.quests.06.title	Новый режим
 
 # en: <color=#6496FF>Tomb Extraction</color>\n\n<color=#56E599>Objective:</color> Explore dark crypts in search of powerful <color=orange>Rings</color> and other Loot. Make it out alive to keep your spoils! Collect <#2BD1FF>Crypt Runes</color> in Dungeon Raid to unlock more Crypts to explore. 
-tutorial.quests.06.text	<color=#6496FF>Расхищение гробниц</color>\n\n<color=#56E599>Цель:</color> обыскать тёмные склепы и найти могучие <color=orange>кольца</color> и другую добычу. Добыча останется у тебя, только если выберешься! Собирай <#2BD1FF>руны склепов</color> в рейдах, чтобы открывать новые склепы. 
+tutorial.quests.06.text	<color=#6496FF>Расхищение гробниц</color>\n\n<color=#56E599>Цель:</color> обыскать тёмные склепы и найти могучие <color=orange>кольца</color> и другую добычу. Добыча останется у тебя, только если выберешься! Собирай <#2BD1FF>руны склепов</color> в рейдах: из них набирают код нового склепа. 

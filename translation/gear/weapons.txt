@@ -62,7 +62,7 @@ perk.attackpower.description	Повышает урон на 5-35%
 perk.attackcritical.name	Криты
 
 # en: Gives 20-32% chance to critically strike for 300% damage
-perk.attackcritical.description	Шанс 20-32% нанести критический удар с уроном 300%
+perk.attackcritical.description	С шансом 20-32% наносит критический удар с тройным уроном
 
 # en: Undead Damage
 perk.enemyshatter.name	Урон по нежити
@@ -77,10 +77,10 @@ perk.enemyvanquish.name	Урон по чудовищам
 perk.enemyvanquish.description	Повышает урон по чудовищам на 5-35%
 
 # en: Critter Damage
-perk.enemyexterminate.name	Урон по тварям
+perk.enemyexterminate.name	Урон по живности
 
 # en: Increases damage by 5-35% to critters
-perk.enemyexterminate.description	Повышает урон по тварям на 5-35%
+perk.enemyexterminate.description	Повышает урон по мелкой живности на 5-35%
 
 # en: Sorcerer Damage
 perk.enemybanish.name	Урон по колдунам
@@ -116,7 +116,7 @@ perk.axemight.description	Повышает урон броском на 5-35%
 perk.axeexplode.name	Взрывы
 
 # en: Gives 20-32% chance to explode for 200% damage
-perk.axeexplode.description	Шанс 20-32% взрыва с уроном 200%
+perk.axeexplode.description	С шансом 20-32% взрывается и наносит двойной урон
 
 # en: Shot Distance
 perk.bowfarshot.name	Дальность выстрела
@@ -128,13 +128,13 @@ perk.bowfarshot.description	Повышает дальность выстрела
 perk.bowslow.name	Замедление
 
 # en: Gives 20-32% chance to slow enemy
-perk.bowslow.description	Шанс 20-32% замедлить врага
+perk.bowslow.description	С шансом 20-32% замедляет врага
 
 # en: Slowing
 perk.crossbowslow.name	Замедление
 
 # en: Gives 20-32% chance to slow enemy
-perk.crossbowslow.description	Шанс 20-32% замедлить врага
+perk.crossbowslow.description	С шансом 20-32% замедляет врага
 
 # en: Reload: {0} Shots
 perk.crossbowreload.name	Перезарядка: {0} выстр.
@@ -155,13 +155,13 @@ perk.daggerdistance.description	Повышает дальность броска
 perk.daggervampire.name	Вампиризм
 
 # en: Gives 20-32% chance to heal 25% of player health
-perk.daggervampire.description	Шанс 20-32% восстановить 25% здоровья
+perk.daggervampire.description	С шансом 20-32% восстанавливает 25% здоровья
 
 # en: Poison
 perk.daggerpoison.name	Яд
 
 # en: Gives 20-32% chance to poison enemy
-perk.daggerpoison.description	Шанс 20-32% отравить врага
+perk.daggerpoison.description	С шансом 20-32% отравляет врага
 
 # en: Throw Distance
 perk.hammerdistance.name	Дальность броска
@@ -173,13 +173,13 @@ perk.hammerdistance.description	Повышает дальность броска
 perk.hammerslow.name	Замедление
 
 # en: Gives 20-32% chance to slow enemy
-perk.hammerslow.description	Шанс 20-32% замедлить врага
+perk.hammerslow.description	С шансом 20-32% замедляет врага
 
 # en: Area Damage
 perk.hammersmash.name	Урон по площади
 
 # en: Gives 20-32% chance to explode for 200% damage
-perk.hammersmash.description	Шанс 20-32% взрыва с уроном 200%
+perk.hammersmash.description	С шансом 20-32% взрывается и наносит двойной урон
 
 # en: Knockback Distance
 perk.shieldknockback.name	Отбрасывание
@@ -197,7 +197,7 @@ perk.shieldabsorb.description	Восстанавливает 4-29% здоров�
 perk.swordvampire.name	Вампиризм
 
 # en: Gives 20-32% chance to heal 25% of player health
-perk.swordvampire.description	Шанс 20-32% восстановить 25% здоровья
+perk.swordvampire.description	С шансом 20-32% восстанавливает 25% здоровья
 
 # en: Throwable
 perk.swordspire.name	Метательный
@@ -221,7 +221,7 @@ weapon.names.sword.2	Короткий меч
 weapon.names.sword.3	Костолом
 
 # en: Broadsword
-weapon.names.sword.4	Палаш
+weapon.names.sword.4	Широкий меч
 
 # en: Medium Sword
 weapon.names.sword.5	Средний меч
@@ -362,7 +362,7 @@ weapon.names.longsword.1	Монтанте
 weapon.names.longsword.2	Длинный меч
 
 # en: Bastard Sword
-weapon.names.longsword.3	Бастард
+weapon.names.longsword.3	Меч-бастард
 
 # en: Great Sword
 weapon.names.longsword.4	Двуручный меч
@@ -371,7 +371,7 @@ weapon.names.longsword.4	Двуручный меч
 weapon.names.longsword.5	Полуторный меч
 
 # en: Cudgel
-weapon.names.hammer.6	Колотушка
+weapon.names.hammer.6	Короткая дубина
 
 # en: Blunt
 weapon.names.hammer.9	Кистень
@@ -458,7 +458,7 @@ weaponhall.longsword	Длинный меч
 weapon.names.spear.1	Копьё
 
 # en: Polearm
-weapon.names.spear.2	Глефа
+weapon.names.spear.2	Двузубец
 
 # en: Pike
 weapon.names.spear.3	Пика
@@ -539,10 +539,10 @@ weapon.class.spectral.var3	Призрачная
 weapon.class.spectral.var4	Призрачные
 
 # en: Gives 20-32% chance to deal random 25-75% damage after a delay
-perk.spectralattack.description	Шанс 20-32% нанести с задержкой случайный урон 25-75%
+perk.spectralattack.description	С шансом 20-32% наносит отложенный удар: от 25 до 75% урона
 
 # en: Undead Fortune
 perk.undeadfortune.name	Золото мертвецов
 
 # en: Gives 10-16% chance to plunder gold on hit
-perk.undeadfortune.description	Шанс 10-16% выбить золото при попадании
+perk.undeadfortune.description	С шансом 10-16% выбивает из врага золото при попадании

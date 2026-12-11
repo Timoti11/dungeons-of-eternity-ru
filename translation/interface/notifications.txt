@@ -44,10 +44,10 @@ leaderboarddef.dungeons.title	Пройдено подземелий
 leaderboarddef.dungeons.description	Кто прошёл больше всех подземелий?
 
 # en: Crystals Drained
-leaderboarddef.crystals.title	Осушено кристаллов
+leaderboarddef.crystals.title	Разряжено кристаллов
 
 # en: Who has collected the most crystals in Crystal Hunt?
-leaderboarddef.crystals.description	Кто собрал больше всех кристаллов в «Охоте за кристаллами»?
+leaderboarddef.crystals.description	Кто разрядил больше всех кристаллов в «Охоте за кристаллами»?
 
 # en: Souls Harvested
 leaderboarddef.souls.title	Собрано душ
@@ -62,7 +62,7 @@ rewards.success	УСПЕХ
 rewards.failure	ПРОВАЛ
 
 # en: {0} <color=red>xp</color> to next level
-rewards.xpprogress	{0} <color=red>оп.</color> до следующего уровня
+rewards.xpprogress	{0} <color=red>XP</color> до следующего уровня
 
 # en: <color=yellow>Max Level!
 rewards.maxlevel	<color=yellow>Максимальный уровень!
@@ -77,7 +77,7 @@ rewards.gold.looted	Добыча
 rewards.gold.quest	Задание
 
 # en: {0} <color=red>xp</color>
-rewards.xp.value	{0} <color=red>оп.</color>
+rewards.xp.value	{0} <color=red>XP</color>
 
 # en: Performance
 rewards.xp.performance	За результат

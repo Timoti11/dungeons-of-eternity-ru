@@ -67,7 +67,7 @@ weapon.names.longaxe.3	1	0
 weapon.names.longaxe.4	1	0
 weapon.names.longaxe.5	1	0
 weapon.names.spear.1	0	0
-weapon.names.spear.2	2	0
+weapon.names.spear.2	1	0
 weapon.names.spear.3	2	0
 weapon.names.spear.4	2	0
 weapon.names.spear.5	1	0

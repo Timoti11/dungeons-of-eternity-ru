@@ -140,7 +140,7 @@ ui.customizer.damage	  {0} <color={2}>{1}</color>урона\n
 ui.customizer.exosuitbutton	Экзокостюм
 
 # en: Exosuit Customization
-ui.customizer.exosuitheader	Настройка экзокостюма
+ui.customizer.exosuitheader	Перки экзокостюма
 
 # en: Mind Perk
 ui.customizer.mindperk	Перк разума

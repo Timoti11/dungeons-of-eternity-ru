@@ -53,10 +53,10 @@ module.smallhealthpotion.name	Малое зелье здоровья
 module.smallhealthpotion.description	Восстанавливает 25% здоровья
 
 # en: Wolf Treat
-module.dogbone.name	Лакомство для волка
+module.dogbone.name	Косточка для волка
 
 # en: A tasty treat for hungry wolves
-module.dogbone.description	Вкусняшка для голодных волков
+module.dogbone.description	Угощение для голодного волка
 
 # en: Power Gem
 module.powergem.name	Самоцвет силы
@@ -86,7 +86,7 @@ module.clusterpotion.description	Взрыв кассетной бомбы
 module.dice.name	Кубик
 
 # en: A simple 20-sided die for an unkillable party, or for playing around.
-module.dice.description	Обычный двадцатигранный кубик: для бессмертного отряда или просто поиграться.
+module.dice.description	Двадцатигранный кубик, как в настольных ролевых играх. Бросай с отрядом на удачу или просто играйся.
 
 # en: Crypt Gem
 module.cryptgem.name	Самоцвет склепа

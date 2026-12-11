@@ -797,16 +797,16 @@ dungeon.add.forgotten.var3	Забытая
 dungeon.add.forgotten.var4	Забытые
 
 # en: Forlorn
-dungeon.add.forlorn.var1	Сиротливое
+dungeon.add.forlorn.var1	Тоскливое
 
 # en: Forlorn
-dungeon.add.forlorn.var2	Сиротливый
+dungeon.add.forlorn.var2	Тоскливый
 
 # en: Forlorn
-dungeon.add.forlorn.var3	Сиротливая
+dungeon.add.forlorn.var3	Тоскливая
 
 # en: Forlorn
-dungeon.add.forlorn.var4	Сиротливые
+dungeon.add.forlorn.var4	Тоскливые
 
 # en: Hidden
 dungeon.add.hidden.var1	Скрытое

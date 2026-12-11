@@ -350,7 +350,7 @@ ui.missiondata.base.gold	Базовое золото
 ui.missiondata.weapon.loot.bonus	Ранг оружия в добыче<pos=70%><color=red>Ранг {0} {1}</color>
 
 # en: XP Difficulty Bonus<pos=70%>+{0}% <color=red>XP</color>\nGold Difficulty Bonus<pos=70%>+{1}% <sprite=0013>
-ui.missiondata.bonuses	Бонус опыта за сложность<pos=70%>+{0}% <color=red>опыта</color>\nБонус золота за сложность<pos=70%>+{1}% <sprite=0013>
+ui.missiondata.bonuses	Бонус опыта за сложность<pos=70%>+{0}% <color=red>XP</color>\nБонус золота за сложность<pos=70%>+{1}% <sprite=0013>
 
 # en: Play Time
 ui.settings.playtime	Время в игре
@@ -413,13 +413,13 @@ ui.promotion.rewards.gold	Бонус: {0} <sprite=013>
 ui.promotion.rewards.mythicweapon	Мифическое оружие
 
 # en: Rollover to <color=yellow>Level 1</color> while keeping \nall your gear
-ui.promotion.rollover	Возврат на <color=yellow>уровень 1</color> с сохранением \nвсего снаряжения
+ui.promotion.rollover	Сброс до <color=yellow>уровня 1</color> с сохранением \nвсего снаряжения
 
 # en: Character Promotion<voffset=-0.2em><size=140%>+</size></voffset>
-ui.promotion.title	Повышение персонажа<voffset=-0.2em><size=140%>+</size></voffset>
+ui.promotion.title	Престиж персонажа<voffset=-0.2em><size=140%>+</size></voffset>
 
 # en: Next Promotion:  <color=yellow>Level 60</color>
-ui.promotion.nextpromotion	Следующее повышение:  <color=yellow>Уровень 60</color>
+ui.promotion.nextpromotion	Следующий престиж:  <color=yellow>уровень 60</color>
 
 # en: Nova Guild Armor Unlocked
 ui.promotion.rewards.novaguild	Открыта броня Гильдии Новы
@@ -467,10 +467,10 @@ ui.hazards.boss.name	Бой с боссом
 ui.hazards.randomweapons.name	Случайное оружие
 
 # en: XP Bonus<pos=65%>+{0}% <color=red>XP</color>\nGold Bonus<pos=65%>+{1}% <sprite=0013>
-ui.hazards.bonuses.total	Бонус опыта<pos=65%>+{0}% <color=red>опыта</color>\nБонус золота<pos=65%>+{1}% <sprite=0013>
+ui.hazards.bonuses.total	Бонус опыта<pos=65%>+{0}% <color=red>XP</color>\nБонус золота<pos=65%>+{1}% <sprite=0013>
 
 # en: +{0}% Bonus
-ui.hazards.bonus	Бонус: +{0}%
+ui.hazards.bonus	+{0}%:
 
 # en: <color=red>Cannot transfer the game host right now.\nTry again momentarily.</color>
 ui.transfer.not.now	<color=red>Сейчас нельзя передать роль хоста.\nПопробуй чуть позже.</color>
@@ -488,13 +488,13 @@ ui.leaderboard.monthly	За месяц
 ui.promotion.congratulations	<color=yellow>Поздравляем!</color>
 
 # en: <align="center"><size=120%><color=red>Promotion Rewards:</color></size></align>
-ui.promotion.rewards.header	<align="center"><size=120%><color=red>Награды за повышение:</color></size></align>
+ui.promotion.rewards.header	<align="center"><size=120%><color=red>Награды за престиж:</color></size></align>
 
 # en: <color=yellow>Promotion Available</color>
-ui.promotion.available	<color=yellow>Доступно повышение</color>
+ui.promotion.available	<color=yellow>Доступен престиж</color>
 
 # en: Promote Character
-ui.promotion.confirm	Повысить персонажа
+ui.promotion.confirm	Взять престиж
 
 # en: <color=red>Out Of Stock
 ui.vendor.cosmetic.outofstock	<color=red>Распродано
@@ -548,7 +548,7 @@ ui.exopoints.buy	Нажми, чтобы купить этот перк
 ui.promotion.confirmweapon.tooltip	Зажми, чтобы открыть это мифическое оружие
 
 # en: Click to promote this character
-ui.promotion.confirm.tooltip	Нажми, чтобы повысить этого персонажа
+ui.promotion.confirm.tooltip	Нажми, чтобы взять престиж этим персонажем
 
 # en: Buy Weapon
 ui.vendor.weapons.buy	Купить

@@ -431,7 +431,7 @@ module.teeth.clean.name	Чистые зубы
 module.teeth.dark.name	Тёмные зубы
 
 # en: Dirty Teeth
-module.teeth.dirty.name	Грязные зубы
+module.teeth.dirty.name	Щербатые зубы
 
 # en: Edentulous
 module.teeth.edentulous.name	Без зубов
