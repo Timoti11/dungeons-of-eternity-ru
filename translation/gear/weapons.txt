@@ -236,7 +236,7 @@ weapon.names.sword.7	Сабля
 weapon.names.sword.8	Фальшион
 
 # en: Cutlass
-weapon.names.sword.9	Абордажник
+weapon.names.sword.9	Тесак
 
 # en: Scimitar
 weapon.names.sword.10	Ятаган
