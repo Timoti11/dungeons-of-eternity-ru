@@ -251,7 +251,7 @@ weapon.names.bow.2	Длинный лук
 weapon.names.bow.3	Охотничий лук
 
 # en: Exotic Bow
-weapon.names.bow.4	Диковинный лук
+weapon.names.bow.4	Заморский лук
 
 # en: Axe
 weapon.names.axe.1	Топор
@@ -332,7 +332,7 @@ weapon.names.shield.5	Большой баклер
 weapon.names.shield.6	Большой рыцарский щит
 
 # en: Fireball Staff
-weapon.names.staff.1	Посох огненных шаров
+weapon.names.staff.1	Посох фаерболов
 
 # en: Healing Staff
 weapon.names.staff.2	Посох исцеления

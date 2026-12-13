@@ -296,7 +296,7 @@ sandbox.ui.crossbows.only	Только арбалеты
 sandbox.ui.daggers.only	Только кинжалы
 
 # en: Fireball Staffs Only
-sandbox.ui.fireballs.only	Только посохи огня
+sandbox.ui.fireballs.only	Только посохи фаерболов
 
 # en: Longswords Only
 sandbox.ui.longswords.only	Только длинные мечи

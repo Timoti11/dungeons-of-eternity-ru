@@ -134,7 +134,7 @@ ui.customizer.right	Оружие справа
 ui.customizer.right.tooltip	Нажми, чтобы повесить оружие на пояс справа
 
 # en:   {0} <color={2}>{1}</color>Damage\n
-ui.customizer.damage	  {0} урона <color={2}>{1}</color>\n
+ui.customizer.damage	  Урон: {0} <color={2}>{1}</color>\n
 
 # en: Exosuit
 ui.customizer.exosuitbutton	Экзокостюм
