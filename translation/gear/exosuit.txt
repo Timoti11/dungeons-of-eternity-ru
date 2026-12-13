@@ -146,7 +146,7 @@ module.arms.might.name	Мощь
 module.arms.might.description	Уровень {0}: повышает урон броском на {1}%
 
 # en: Pierce
-module.arms.pierce.name	Прокол
+module.arms.pierce.name	Выпад
 
 # en: Level {0}: Increases stabbing damage by {1}%
 module.arms.pierce.description	Уровень {0}: повышает урон уколом на {1}%
@@ -158,7 +158,7 @@ module.arms.power.name	Сила
 module.arms.power.description	Уровень {0}: повышает урон в ближнем бою на {1}%
 
 # en: Pullback
-module.arms.pullback.name	Натяг
+module.arms.pullback.name	Натяжение
 
 # en: Level {0}: Increases bow/crossbow damage by {1}%
 module.arms.pullback.description	Уровень {0}: повышает урон луков и арбалетов на {1}%
@@ -281,7 +281,7 @@ module.chest.unburdened.description	Уровень {0}: увеличивает �
 module.chest.antifreeze.name	Антифриз
 
 # en: Level {0}: Decreases frozen time by {3}%
-module.chest.antifreeze.description	Уровень {0}: снижает время заморозки на {3}%
+module.chest.antifreeze.description	Уровень {0}: сокращает время заморозки на {3}%
 
 # en: Gemini
 module.arms.gemini.name	Огранка

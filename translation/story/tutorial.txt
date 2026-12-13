@@ -293,10 +293,10 @@ vo.ai.rollover.first.01	Поздравляю, Исследователь. Теб
 vo.ai.rollover.first.02	Благодаря тебе звезда всё ещё горит... а у народа Леганы всё ещё есть надежда.
 
 # en: You have survived the endless trials of Eternity, battled the undead within its dangerous dungeons, and saved countless fellow explorers along the way.
-vo.ai.rollover.first.03	Позади бесконечные испытания Вечности, битвы с нежитью в её опасных подземельях и множество спасённых по пути исследователей.
+vo.ai.rollover.first.03	Позади бесконечные испытания Вечности, битвы с нежитью в её опасных подземельях и множество спасённых по пути Исследователей.
 
 # en: Your name will be remembered—etched into our history as one of the few who stood against oblivion. You are a legend.
-vo.ai.rollover.first.05	Твоё имя запомнят. Оно войдёт в нашу историю как имя одного из немногих, кто встал на пути забвения. Ты легенда.
+vo.ai.rollover.first.05	Твоё имя запомнят. Оно останется в истории среди имён немногих, вставших на пути забвения. Ты легенда.
 
 # en: For your courage, resilience, and unwavering commitment, you are hereby promoted to Nova Guild.
 vo.ai.rollover.first.06	За отвагу, стойкость и верность делу тебя принимают в Гильдию Новы.
@@ -329,7 +329,7 @@ vo.ai.rollover.second.04	Эти реликвии выкованы в забыт�
 vo.ai.rollover.second.05	У каждой свои особые свойства, созданные, чтобы помогать тебе в бою и выживании.
 
 # en: Their myths are ancient. Their power, legendary. And now, their story becomes yours.
-vo.ai.rollover.second.06	Их мифы древние. Их сила легендарна. И теперь их история станет твоей.
+vo.ai.rollover.second.06	Мифы о них древние. Их сила легендарна. И теперь их история станет твоей.
 
 # en: You must choose—but choose wisely, Explorer.
 vo.ai.rollover.second.07	Выбирай. Но выбирай мудро, Исследователь.

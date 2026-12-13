@@ -104,7 +104,7 @@ ui.trade.theiroffer	Предложение партнёра
 ui.trade.title	Обмен оружием
 
 # en: <color="green">E<color="white"> to trade
-ui.trade.use	<color="green">E<color="white">, чтобы обменяться
+ui.trade.use	<color="green">E<color="white">: обмен
 
 # en: VS
 ui.trade.vs	VS
@@ -122,7 +122,7 @@ ui.trade.waitingfor	Ожидание: {0}...
 ui.trade.withdraw	Отозвать одобрение
 
 # en: You Disapproved
-ui.trade.youdisapproved	Ты отклоняешь
+ui.trade.youdisapproved	Отклонено тобой
 
 # en: Waiting for {0} to improve their offer...
 ui.trade.youdisapproved.msg	Ждём, пока {0} улучшит предложение...

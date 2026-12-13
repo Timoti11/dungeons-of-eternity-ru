@@ -83,7 +83,7 @@ dungeonscanner.tutorial.prompt	Выбери <color=white>«Забытые гро
 dungeonscanner.countdown	Обратный отсчёт\n
 
 # en: Destination Locked\n{0}\n{1}
-dungeonscanner.teleporter.info	Пункт назначения задан\n{0}\n{1}
+dungeonscanner.teleporter.info	Координаты заданы\n{0}\n{1}
 
 # en: Waiting for data...
 dungeonscanner.teleporter.waiting	Получение данных...
@@ -338,10 +338,10 @@ sandbox.ui.elite	Элитные
 sandbox.ui.legendary	Легендарные
 
 # en: Small Health Only
-sandbox.ui.small.health.only	Только малое лечение
+sandbox.ui.small.health.only	Только малые зелья
 
 # en: Health Only
-sandbox.ui.health.only	Только лечение
+sandbox.ui.health.only	Только зелья здоровья
 
 # en: Gems Only
 sandbox.ui.gems.only	Только самоцветы
@@ -434,7 +434,7 @@ enemytype.skeleton_warrior	Скелет-воин
 enemytype.slimecube	Слизневый куб
 
 # en: Tentacle Monster
-enemytype.tentacle	Щупальцевое чудище
+enemytype.tentacle	Чудище с щупальцами
 
 # en: Uber Mage
 enemytype.uber_mage	Верховный маг

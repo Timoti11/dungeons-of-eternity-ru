@@ -65,10 +65,10 @@ settings.privacy	Доступ в комнату
 settings.privacy.friends	Только друзья
 
 # en: Public
-settings.privacy.public	Открытая
+settings.privacy.public	Открытый
 
 # en: Private
-settings.privacy.private	Закрытая
+settings.privacy.private	Закрытый
 
 # en: Only the Host can change the room privacy
 settings.privacy.error	Менять доступ в комнату может только хост
@@ -344,7 +344,7 @@ settings.controller.movement	Движение
 settings.controller.inventory	Инвентарь
 
 # en: Use/Jump
-settings.controller.jump	Действие / Прыжок
+settings.controller.jump	Действие/Прыжок
 
 # en: Quick Settings
 settings.controller.quicksettings	Быстрые настройки
@@ -650,7 +650,7 @@ settings.team.kicked.reason	Причина: {0}
 settings.juggernautunholster	Оружие со спины (Джаггернаут)
 
 # en: When using Juggernaut, changes how the game determines which weapon you unholster from your back
-settings.juggernautunholster.tooltip	Как игра с Джаггернаутом выбирает, какое оружие ты достаёшь из-за спины
+settings.juggernautunholster.tooltip	С перком «Джаггернаут»: как игра выбирает, какое оружие ты достаёшь из-за спины
 
 # en: Hand Position
 settings.juggernautunholster.handposition	По положению руки

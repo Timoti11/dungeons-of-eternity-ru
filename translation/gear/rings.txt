@@ -134,7 +134,7 @@ module.defense.ironmuscle.name	Проводник силы
 module.defense.ironmuscle.stat	Железные мышцы
 
 # en: Increases melee damage reduction by {0} while holding strength weapons
-module.defense.ironmuscle.description	Повышает снижение урона в ближнем бою на {0}, пока в руке силовое оружие
+module.defense.ironmuscle.description	Снижает получаемый урон в ближнем бою на {0}, пока в руке силовое оружие
 
 # en: Purity Ring
 module.elemental.purity.name	Кольцо иммунитета
@@ -278,7 +278,7 @@ module.lucky.weaponfinder.name	Кольцо мародёра
 module.lucky.weaponfinder.stat	Искатель оружия
 
 # en: When finding a weapon or equippable, gives {0} chance to increase weapon tier by 1 (cannot exceed maximum)
-module.lucky.weaponfinder.description	При находке оружия или снаряжения с шансом {0} повышает его ранг на 1
+module.lucky.weaponfinder.description	При находке оружия или снаряжения с шансом {0} повышает его ранг на 1 (не выше макс.)
 
 # en: Scary Ring
 module.lucky.attackdelay.name	Кольцо ужаса
@@ -296,7 +296,7 @@ module.lucky.agility.name	Проводник удачи
 module.lucky.agility.stat	Ловкость
 
 # en: {0} chance to nullify damage while holding crit weapons
-module.lucky.agility.description	С шансом {0} полностью гасит урон по тебе, пока в руке оружие с критами
+module.lucky.agility.description	С шансом {0} полностью гасит получаемый урон, пока в руке оружие с критами
 
 # en: Hex Weaver Band
 module.lucky.elementboost.name	Кольцо чароплёта
@@ -314,7 +314,7 @@ module.lucky.riposte.name	Кольцо дуэлянта
 module.lucky.riposte.stat	Ответный удар
 
 # en: {0} chance to knock back attackers when hit
-module.lucky.riposte.description	С шансом {0} отбрасывает атакующего, когда по тебе попали
+module.lucky.riposte.description	С шансом {0} отбрасывает атакующего при получении удара
 
 # en: Blacksmith's Ring
 module.lucky.imbuedstrength.name	Кольцо кузнеца

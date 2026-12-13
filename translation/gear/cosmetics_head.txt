@@ -218,13 +218,13 @@ module.head.halfelf.2.name	Полуэльф II
 module.head.halfelf.3.name	Полуэльф III
 
 # en: Round I
-module.head.var1.1.name	Круглолицый I
+module.head.var1.1.name	Круглое I
 
 # en: Round II
-module.head.var1.2.name	Круглолицый II
+module.head.var1.2.name	Круглое II
 
 # en: Round III
-module.head.var1.3.name	Круглолицый III
+module.head.var1.3.name	Круглое III
 
 # en: Stout I
 module.head.var2.1.name	Крепыш I
@@ -566,7 +566,7 @@ module.headwear.guard.name	Гребень капитана
 module.headwear.morion.name	Морион
 
 # en: Ramshell Helm
-module.headwear.ram.name	Бараний шлем
+module.headwear.ram.name	Шлем барана
 
 # en: Mariner's Companion
 module.headwear.sailor.name	Спутник морехода
@@ -617,7 +617,7 @@ module.head.elf.4.name	Эльф IV
 module.head.halfelf.4.name	Полуэльф IV
 
 # en: Round IV
-module.head.var1.4.name	Круглолицый IV
+module.head.var1.4.name	Круглое IV
 
 # en: Stout IV
 module.head.var2.4.name	Крепыш IV

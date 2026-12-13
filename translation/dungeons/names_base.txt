@@ -116,7 +116,7 @@ dungeon.base.hollows	Низины
 dungeon.base.keep	Донжон
 
 # en: Oubliette
-dungeon.base.oubliette	Каменный Мешок
+dungeon.base.oubliette	Каземат
 
 # en: Passages
 dungeon.base.passages	Коридоры
@@ -230,7 +230,7 @@ dungeon.base.frostbound.glacier	Ледник
 dungeon.base.frostbound.tundra	Тундра
 
 # en: Cairns
-dungeon.base.stormgrave.cairns	Кайрны
+dungeon.base.stormgrave.cairns	Каирны
 
 # en: Maelstrom
 dungeon.base.stormgrave.maelstrom	Водоворот

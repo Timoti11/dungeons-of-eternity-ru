@@ -65,16 +65,16 @@ dungeon.add.cursed.var3	Проклятая
 dungeon.add.cursed.var4	Проклятые
 
 # en: Darkened
-dungeon.add.darkened.var1	Потемневшее
+dungeon.add.darkened.var1	Тёмное
 
 # en: Darkened
-dungeon.add.darkened.var2	Потемневший
+dungeon.add.darkened.var2	Тёмный
 
 # en: Darkened
-dungeon.add.darkened.var3	Потемневшая
+dungeon.add.darkened.var3	Тёмная
 
 # en: Darkened
-dungeon.add.darkened.var4	Потемневшие
+dungeon.add.darkened.var4	Тёмные
 
 # en: Desolate
 dungeon.add.desolate.var1	Опустелое
@@ -221,16 +221,16 @@ dungeon.add.magmar.var3	Магмовая
 dungeon.add.magmar.var4	Магмовые
 
 # en: Maleficent
-dungeon.add.maleficent.var1	Злокозненное
+dungeon.add.maleficent.var1	Злотворное
 
 # en: Maleficent
-dungeon.add.maleficent.var2	Злокозненный
+dungeon.add.maleficent.var2	Злотворный
 
 # en: Maleficent
-dungeon.add.maleficent.var3	Злокозненная
+dungeon.add.maleficent.var3	Злотворная
 
 # en: Maleficent
-dungeon.add.maleficent.var4	Злокозненные
+dungeon.add.maleficent.var4	Злотворные
 
 # en: Malevolent
 dungeon.add.malevolent.var1	Злобное
@@ -341,16 +341,16 @@ dungeon.add.phantom.var3	Фантомная
 dungeon.add.phantom.var4	Фантомные
 
 # en: Profitable
-dungeon.add.profitable.var1	Прибыльное
+dungeon.add.profitable.var1	Богатое
 
 # en: Profitable
-dungeon.add.profitable.var2	Прибыльный
+dungeon.add.profitable.var2	Богатый
 
 # en: Profitable
-dungeon.add.profitable.var3	Прибыльная
+dungeon.add.profitable.var3	Богатая
 
 # en: Profitable
-dungeon.add.profitable.var4	Прибыльные
+dungeon.add.profitable.var4	Богатые
 
 # en: Scorched
 dungeon.add.scorched.var1	Выжженное
@@ -365,16 +365,16 @@ dungeon.add.scorched.var3	Выжженная
 dungeon.add.scorched.var4	Выжженные
 
 # en: Shadowed
-dungeon.add.shadowed.var1	Затенённое
+dungeon.add.shadowed.var1	Сумрачное
 
 # en: Shadowed
-dungeon.add.shadowed.var2	Затенённый
+dungeon.add.shadowed.var2	Сумрачный
 
 # en: Shadowed
-dungeon.add.shadowed.var3	Затенённая
+dungeon.add.shadowed.var3	Сумрачная
 
 # en: Shadowed
-dungeon.add.shadowed.var4	Затенённые
+dungeon.add.shadowed.var4	Сумрачные
 
 # en: Sinister
 dungeon.add.sinister.var1	Зловещее
@@ -581,16 +581,16 @@ dungeon.add.underworld.of.terror.var3	Кошмаров
 dungeon.add.underworld.of.terror.var4	Кошмаров
 
 # en: Buried
-dungeon.add.sandstorm.buried.var1	Погребённое
+dungeon.add.sandstorm.buried.var1	Засыпанное
 
 # en: Buried
-dungeon.add.sandstorm.buried.var2	Погребённый
+dungeon.add.sandstorm.buried.var2	Засыпанный
 
 # en: Buried
-dungeon.add.sandstorm.buried.var3	Погребённая
+dungeon.add.sandstorm.buried.var3	Засыпанная
 
 # en: Buried
-dungeon.add.sandstorm.buried.var4	Погребённые
+dungeon.add.sandstorm.buried.var4	Засыпанные
 
 # en: Deserted
 dungeon.add.sandstorm.deserted.var1	Безлюдное
@@ -725,16 +725,16 @@ dungeon.add.baleful.var3	Пагубная
 dungeon.add.baleful.var4	Пагубные
 
 # en: Benighted
-dungeon.add.benighted.var1	Помрачённое
+dungeon.add.benighted.var1	Беззвёздное
 
 # en: Benighted
-dungeon.add.benighted.var2	Помрачённый
+dungeon.add.benighted.var2	Беззвёздный
 
 # en: Benighted
-dungeon.add.benighted.var3	Помрачённая
+dungeon.add.benighted.var3	Беззвёздная
 
 # en: Benighted
-dungeon.add.benighted.var4	Помрачённые
+dungeon.add.benighted.var4	Беззвёздные
 
 # en: Blackened
 dungeon.add.blackened.var1	Почерневшее
@@ -941,16 +941,16 @@ dungeon.add.unholy.var3	Нечестивая
 dungeon.add.unholy.var4	Нечестивые
 
 # en: Wicked
-dungeon.add.wicked.var1	Порочное
+dungeon.add.wicked.var1	Скверное
 
 # en: Wicked
-dungeon.add.wicked.var2	Порочный
+dungeon.add.wicked.var2	Скверный
 
 # en: Wicked
-dungeon.add.wicked.var3	Порочная
+dungeon.add.wicked.var3	Скверная
 
 # en: Wicked
-dungeon.add.wicked.var4	Порочные
+dungeon.add.wicked.var4	Скверные
 
 # en: Wretched
 dungeon.add.wretched.var1	Злосчастное
@@ -1217,16 +1217,16 @@ dungeon.add.vilehalls.putrid.var3	Гнилая
 dungeon.add.vilehalls.putrid.var4	Гнилые
 
 # en: Rancid
-dungeon.add.vilehalls.rancid.var1	Прогорклое
+dungeon.add.vilehalls.rancid.var1	Зловонное
 
 # en: Rancid
-dungeon.add.vilehalls.rancid.var2	Прогорклый
+dungeon.add.vilehalls.rancid.var2	Зловонный
 
 # en: Rancid
-dungeon.add.vilehalls.rancid.var3	Прогорклая
+dungeon.add.vilehalls.rancid.var3	Зловонная
 
 # en: Rancid
-dungeon.add.vilehalls.rancid.var4	Прогорклые
+dungeon.add.vilehalls.rancid.var4	Зловонные
 
 # en: Rotting
 dungeon.add.vilehalls.rotting.var1	Прелое
@@ -1841,28 +1841,28 @@ dungeon.add.frostbound.of.the.frost.var3	Мороза
 dungeon.add.frostbound.of.the.frost.var4	Мороза
 
 # en: Crackling
-dungeon.add.stormgrave.crackling.var1	Трескучее
+dungeon.add.stormgrave.crackling.var1	Искрящееся
 
 # en: Crackling
-dungeon.add.stormgrave.crackling.var2	Трескучий
+dungeon.add.stormgrave.crackling.var2	Искрящийся
 
 # en: Crackling
-dungeon.add.stormgrave.crackling.var3	Трескучая
+dungeon.add.stormgrave.crackling.var3	Искрящаяся
 
 # en: Crackling
-dungeon.add.stormgrave.crackling.var4	Трескучие
+dungeon.add.stormgrave.crackling.var4	Искрящиеся
 
 # en: Galvanic
-dungeon.add.stormgrave.galvanic.var1	Гальваническое
+dungeon.add.stormgrave.galvanic.var1	Грозовое
 
 # en: Galvanic
-dungeon.add.stormgrave.galvanic.var2	Гальванический
+dungeon.add.stormgrave.galvanic.var2	Грозовой
 
 # en: Galvanic
-dungeon.add.stormgrave.galvanic.var3	Гальваническая
+dungeon.add.stormgrave.galvanic.var3	Грозовая
 
 # en: Galvanic
-dungeon.add.stormgrave.galvanic.var4	Гальванические
+dungeon.add.stormgrave.galvanic.var4	Грозовые
 
 # en: Howling
 dungeon.add.stormgrave.howling.var1	Воющее

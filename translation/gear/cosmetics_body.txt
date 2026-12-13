@@ -446,7 +446,7 @@ module.cape.furry	Меховая накидка
 module.cape.viking	Накидка викинга
 
 # en: Frosty Suit
-module.torso.frosty	Морозный костюм
+module.torso.frosty	Костюм снеговика
 
 # en: Reindeer Antlers
 module.accessory.antlers	Оленьи рога
@@ -530,7 +530,7 @@ module.cape.exalted	Мантия Вознесённой длани
 module.cape.skull	Клятва клана Черепа
 
 # en: Nova Kit
-module.torso.novakit.name	Набор Новы
+module.torso.novakit.name	Костюм Новы
 
 # en: Vampiric Collar
 module.accessory.vampire.collar.name	Вампирский воротник

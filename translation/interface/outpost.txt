@@ -218,7 +218,7 @@ ui.exopoints.unlock	Открыть
 ui.exopoints.upgrade	Улучшить
 
 # en: Exosuit Perk {0}
-ui.exopoints.completed.header	Перк экзокостюма {0}
+ui.exopoints.completed.header	Перк экзокостюма: {0}
 
 # en: Equip Perk
 ui.exopoints.completed.equip	Поставить перк
@@ -347,7 +347,7 @@ ui.missiondata.base.xp	Базовый опыт
 ui.missiondata.base.gold	Базовое золото
 
 # en: Weapon Loot Tier<pos=70%><color=red>Tier {0} {1}</color>
-ui.missiondata.weapon.loot.bonus	Ранг оружия в добыче<pos=70%><color=red>Ранг {0} {1}</color>
+ui.missiondata.weapon.loot.bonus	Ранг оружия<pos=70%><color=red>Ранг {0} {1}</color>
 
 # en: XP Difficulty Bonus<pos=70%>+{0}% <color=red>XP</color>\nGold Difficulty Bonus<pos=70%>+{1}% <sprite=0013>
 ui.missiondata.bonuses	Бонус опыта за сложность<pos=70%>+{0}% <color=red>XP</color>\nБонус золота за сложность<pos=70%>+{1}% <sprite=0013>
@@ -611,7 +611,7 @@ ui.crypt.not_found	Склепы не найдены!
 ui.promotion.selectmythic	Выбери тип мифического оружия и 2 перка
 
 # en: Confirm Mythic Weapon
-ui.promotion.confirmmythic	Подтвердить мифическое оружие
+ui.promotion.confirmmythic	Подтвердить выбор
 
 # en: Mythic Weapon Completed
 ui.promotion.mythiccomplete	Мифическое оружие готово
@@ -674,7 +674,7 @@ ui.inventorychest.cantstore	Это нельзя убрать в сундук
 ui.inventorychest.nothingtostore	В инвентаре нет ничего, что можно убрать
 
 # en: <color=green>E<color=white> to use the chest
-ui.inventorychest.use	<color=green>E<color=white>, чтобы открыть сундук
+ui.inventorychest.use	<color=green>E<color=white>: открыть сундук
 
 # en: Hold <sprite=14> to Pull Up
 ui.hold.to.pull.up	Зажми <sprite=14>, чтобы вытянуть

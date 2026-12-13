@@ -92,7 +92,7 @@ menu.friends.roomcode	Код комнаты
 menu.friends.roomcode.tooltip	Быстро и просто собраться с друзьями\nпо коду комнаты
 
 # en: Create a code below and share it with your\n friends, or if you received a code, enter it now
-menu.friends.roomcode.prompt	Придумай код и отправь его друзьям.\n Если код прислали тебе, введи его здесь
+menu.friends.roomcode.prompt	Придумай код и отправь его друзьям.\nЕсли код прислали тебе, введи его здесь
 
 # en: Join Room
 menu.friends.roomcode.confirm	Войти в комнату
@@ -347,7 +347,7 @@ generic.stormgrave	Грозовой погост
 generic.frostbound	Ледяной плен
 
 # en: <color=orange>{0}</color> attempted to hack the game and was auto kicked!
-netmanager.player.hack.kicked	<color=orange>{0}</color> пытается взломать игру и автоматически исключается!
+netmanager.player.hack.kicked	<color=orange>{0}</color> пытается взломать игру и получает автокик!
 
 # en: To play online, please connect your WiFi
 menu.offline.context	Чтобы играть по сети, подключи Wi-Fi

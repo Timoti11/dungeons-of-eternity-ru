@@ -218,7 +218,7 @@ weapon.names.sword.1	Меч
 weapon.names.sword.2	Короткий меч
 
 # en: Bone Cutter
-weapon.names.sword.3	Костолом
+weapon.names.sword.3	Косторез
 
 # en: Broadsword
 weapon.names.sword.4	Широкий меч

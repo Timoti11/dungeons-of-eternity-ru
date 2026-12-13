@@ -209,7 +209,7 @@ notification.stole.health	Крадёт здоровье!
 notification.voicechat.disconnected	Голосовой чат отключён
 
 # en: <color=red>Error connecting to game server!\nGame is full or no longer exists</color>"
-notification.gameserver.error.connect	<color=red>Не удалось подключиться к серверу игры!\nИгра заполнена или уже закрыта</color>"
+notification.gameserver.error.connect	<color=red>Не удалось подключиться к серверу игры!\nИгра заполнена или уже закрыта</color>
 
 # en: <color=red>Error creating game server!\nTry again and check your WiFi connection</color>
 notification.gameserver.error.create	<color=red>Не удалось создать сервер игры!\nПроверь Wi-Fi и попробуй ещё раз</color>
@@ -239,7 +239,7 @@ notification.death.3	Отправляется на тот свет!
 notification.voicechat.reconnected	Голосовой чат снова работает
 
 # en: Voice Chat Reconnect Timeout\n Try Again Later
-notification.voicechat.channel.timeout	Голосовой чат не переподключился\n Попробуй позже
+notification.voicechat.channel.timeout	Голосовой чат не переподключился\nПопробуй позже
 
 # en: Difficulty
 rewards.gold.difficulty	Сложность
@@ -371,4 +371,4 @@ notification.lava.1	Плавится в лаве!
 notification.lava.2	Принимает лавовую ванну!
 
 # en: Forgot the floor is lava!
-notification.lava.3	Забывает, что пол это лава!
+notification.lava.3	Забывает, что пол - это лава!
