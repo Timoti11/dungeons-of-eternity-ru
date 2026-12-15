@@ -407,19 +407,19 @@ settings.configure.holsters	Настроить положение креплен
 settings.only.the.host.privacy	Менять доступ в комнату может только хост
 
 # en: <color=#FFAB00>Comfort:</color> Less comfortable, Most immersive</color>
-comfort.continuous	<color=#FFAB00>Комфорт:</color> укачивает сильнее, зато полное погружение</color>
+comfort.continuous	<color=#FFAB00>Укачивание:</color> сильное, погружение полное</color>
 
 # en: <color=#D9FF36>Comfort:</color> Most comfortable, Least immersive</color>
-comfort.blink	<color=#D9FF36>Комфорт:</color> комфортнее всего, но погружение самое слабое</color>
+comfort.blink	<color=#D9FF36>Укачивание:</color> минимальное, погружение слабое</color>
 
 # en: <color=#FFDF40>Comfort:</color> More comfortable, Less immersive</color>
-comfort.teleport	<color=#FFDF40>Комфорт:</color> комфортнее, но погружение слабее</color>
+comfort.teleport	<color=#FFDF40>Укачивание:</color> слабое, погружение среднее</color>
 
 # en: <color=#D9FF36>Comfort:</color> More comfortable</color>
-comfort.snapturns	<color=#D9FF36>Комфорт:</color> комфортнее</color>
+comfort.snapturns	<color=#D9FF36>Укачивание:</color> слабое</color>
 
 # en: <color=#FFAB00>Comfort:</color> Least comfortable</color>
-comfort.smoothturns	<color=#FFAB00>Комфорт:</color> укачивает сильнее всего</color>
+comfort.smoothturns	<color=#FFAB00>Укачивание:</color> сильное</color>
 
 # en: Note: The Quest Microphone needs to be unmuted and your Quest's time zone settings need to be set to automatic.
 settings.repairvc.note2	Внимание: микрофон Quest должен быть включён, а в настройках Quest должен стоять автоматический часовой пояс.

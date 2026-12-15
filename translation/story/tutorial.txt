@@ -35,13 +35,13 @@ tutorial.locomotion.03.text	<color=orange>Скачок и телепорт</colo
 tutorial.locomotion.04.text	<color=orange>Способ перемещения</color>\n\nВыбери, как тебе удобнее двигаться.
 
 # en: <color=#62EEFF>Comfort:</color> Less comfortable, more immersive</color>
-tutorial.locomotion.04.immersive	<color=#62EEFF>Комфорт:</color> укачивает сильнее, зато погружение глубже</color>
+tutorial.locomotion.04.immersive	<color=#62EEFF>Укачивание:</color> сильное, погружение полное</color>
 
 # en: <color=#62EEFF>Comfort:</color> Most comfortable, less immersive</color>
-tutorial.locomotion.04.comfort	<color=#62EEFF>Комфорт:</color> комфортнее всего, но погружение слабее</color>
+tutorial.locomotion.04.comfort	<color=#62EEFF>Укачивание:</color> минимальное, погружение слабое</color>
 
 # en: <color=#62EEFF>Comfort:</color> More comfortable, less immersive</color>
-tutorial.locomotion.04.balance	<color=#62EEFF>Комфорт:</color> комфортнее, но погружение слабее</color>
+tutorial.locomotion.04.balance	<color=#62EEFF>Укачивание:</color> слабое, погружение среднее</color>
 
 # en: <color=orange>Turning</color>\n\nThe <color=green>Right Thumbstick</color> is used to turn.
 tutorial.locomotion.05.text	<color=orange>Повороты</color>\n\nПоворачивайся <color=green>правым стиком</color>.
@@ -50,10 +50,10 @@ tutorial.locomotion.05.text	<color=orange>Повороты</color>\n\nПовор
 tutorial.locomotion.06.text	<color=orange>Способ поворота</color>\n\nВыбери, как тебе удобнее поворачиваться.
 
 # en: <color=#D9FF36>Comfort:</color> More comfortable</color>
-tutorial.locomotion.06.comfort	<color=#D9FF36>Комфорт:</color> комфортнее</color>
+tutorial.locomotion.06.comfort	<color=#D9FF36>Укачивание:</color> слабое</color>
 
 # en: <color=#FFAB00>Comfort:</color> Less comfortable</color>
-tutorial.locomotion.06.immersive	<color=#FFAB00>Комфорт:</color> укачивает сильнее</color>
+tutorial.locomotion.06.immersive	<color=#FFAB00>Укачивание:</color> сильное</color>
 
 # en: <color=orange>Tutorial Path</color>\n\nFollow the <color=#B01010>Red Arrows</color> to continue the tutorial.
 tutorial.locomotion.07.text	<color=orange>Маршрут обучения</color>\n\nИди по <color=#B01010>красным стрелкам</color>, чтобы продолжить обучение.
