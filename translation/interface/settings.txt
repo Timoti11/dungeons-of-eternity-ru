@@ -856,8 +856,8 @@ settings.treadmill.enable	Включить дорожку OmniOne
 # en: Enable NPC Voice Commands
 settings.enable.npc.voice.commands	Голосовые команды для Новы
 
-# en: Press B to interact with Nova using voice commands (English only at this time)
-settings.enable.npc.voice.commands.tooltip	Нажми B, чтобы отдать Нове голосовую команду (пока только на английском)
+# en: Press B to interact with Nova using voice commands
+settings.enable.npc.voice.commands.tooltip	Нажми B, чтобы отдать Нове голосовую команду
 
 # en: Your voice is heard only by your party members and Nova. Voice commands are processed on your headset and are never sent to a server, saved, or shared.
 settings.enable.npc.voice.commands.privacy	Твой голос слышат только твой отряд и Нова. Команды распознаются прямо в шлеме: они не уходят на сервер, не сохраняются и никому не передаются.
@@ -882,3 +882,33 @@ settings.enable.haptics	Вибрация
 
 # en: Enables controller haptic feedback
 settings.enable.haptics.tooltip	Включает вибрацию контроллеров
+
+# en: VR Treadmill Support
+settings.treadmill	Поддержка VR-дорожки
+
+# en: Treadmill {0} Not Connected
+settings.treadmill.notconnected	Дорожка {0} не подключена
+
+# en: <sprite=28> Server Region
+settings.region	<sprite=28> Регион сервера
+
+# en: If in doubt, leave the region set to Default for the best matchmaking experience
+settings.region.hint	Если сомневаешься, оставь регион «По умолчанию»: так подбор игроков работает лучше всего
+
+# en: Default (us)
+settings.region.default	По умолчанию (США)
+
+# en: Europe
+settings.region.europe	Европа
+
+# en: Asia
+settings.region.asia	Азия
+
+# en: Region
+settings.region.label	Регион
+
+# en: Could not connect to the selected Server Region.\nTemporarily switching to the Default (us) region.
+settings.region.reverted	Не удалось подключиться к выбранному региону сервера.\nПока включён регион по умолчанию (США).
+
+# en: Mod missions stay private until you return to the Outpost
+settings.modmission.private	Задания с модами остаются закрытыми, пока ты не вернёшься на аванпост

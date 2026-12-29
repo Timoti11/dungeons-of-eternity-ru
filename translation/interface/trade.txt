@@ -162,3 +162,9 @@ ui.trade.ended.leftmid	{0} выходит из игры. Обмен не сос�
 
 # en: Minimum Bid: {0}
 ui.trade.minimumbid	Минимальная ставка: {0}
+
+# en: Mythic weapons can only be traded for another Mythic.
+ui.trade.rule.mythiconly	Мифическое оружие можно обменять только на другое мифическое.
+
+# en: Favorited weapons can’t be traded. Unfavorite it first.
+ui.trade.rule.favorite	Избранное оружие нельзя обменять. Сначала убери его из избранного.

@@ -24,3 +24,15 @@ vendor.timer.refresh	Новый товар через {0}
 
 # en: Invalid login token!
 notifications.logintoken.invalid	Неверный код входа!
+
+# en: Quest Available
+questui.quest.available	Есть задание
+
+# en: Quest In Progress
+questui.quest.inprogress	Задание выполняется
+
+# en: Quest Complete
+questui.quest.complete	Задание выполнено
+
+# en: Back
+questui.back	Назад

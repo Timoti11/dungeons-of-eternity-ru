@@ -600,3 +600,9 @@ module.accents.halloween.orange.white	Оранжево-белый <color=yellow>
 
 # en: Orange and Yellow <color=yellow><size=120%><sup>Halloween</sup></size></color>
 module.accents.halloween.orange.yellow	Оранжево-жёлтый <color=yellow><size=120%><sup>Хеллоуин</sup></size></color>
+
+# en: Tundra Plate
+module.torso.supporter.nova.name	Латы тундры
+
+# en: Arctic Reinforcement
+module.torso.ice.name	Арктический панцирь

@@ -396,3 +396,9 @@ tutorial.quests.06.title	Новый режим
 
 # en: <color=#6496FF>Tomb Extraction</color>\n\n<color=#56E599>Objective:</color> Explore dark crypts in search of powerful <color=orange>Rings</color> and other Loot. Make it out alive to keep your spoils! Collect <#2BD1FF>Crypt Runes</color> in Dungeon Raid to unlock more Crypts to explore. 
 tutorial.quests.06.text	<color=#6496FF>Расхищение гробниц</color>\n\n<color=#56E599>Цель:</color> обыскать тёмные склепы и найти могучие <color=orange>кольца</color> и другую добычу. Добыча останется у тебя, только если выберешься! Собирай <#2BD1FF>руны склепов</color> в рейдах: из них набирают код нового склепа. 
+
+# en: Hold <color=green>Right Thumbstick</color> and aim to give different commands to Nova.  Release to send the command.
+tutorial.nova.01.text	Зажми <color=green>правый стик</color> и наведи, чтобы отдать Нове команду.  Отпусти, чтобы отправить её.
+
+# en: Nova Commands
+tutorial.nova.01	Команды Новы

@@ -303,3 +303,9 @@ ui.customizer.sort.highlow	По убыванию
 
 # en: Low - High
 ui.customizer.sort.lowhigh	По возрастанию
+
+# en: Favorites
+ui.customizer.sort.favorites	Избранное
+
+# en: Coat
+ui.customizer.nova.skinbutton	Шерсть

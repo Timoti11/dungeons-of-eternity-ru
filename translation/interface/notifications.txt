@@ -372,3 +372,54 @@ notification.lava.2	Принимает лавовую ванну!
 
 # en: Forgot the floor is lava!
 notification.lava.3	Забывает, что пол - это лава!
+
+# en: You and <color=orange>{0}</color> are now {1}friends!
+notification.friend.added	Теперь вы с <color=orange>{0}</color> {1}друзья!
+
+# en: Fist bump <color=orange>{0}</color> to become {1}friends!
+notification.friend.highfive	Стукнись кулаками с <color=orange>{0}</color>, чтобы стать {1}друзьями!
+
+# en: Fist bump <color=orange>{0}</color> again to become {1}friends!
+notification.friend.bump.again	Стукнись кулаками с <color=orange>{0}</color> ещё раз, чтобы стать {1}друзьями!
+
+# en: You were away for too long and have been\ndisconnected from the game.
+notification.disconnected.away	Слишком долгое бездействие:\nсвязь с игрой разорвана.
+
+# en: Your party has ended.
+notification.rejoin.gone	Твой отряд распущен.
+
+# en: Your party is full.
+notification.rejoin.full	Твой отряд заполнен.
+
+# en: Your party cannot be joined right now.\nTry again from the friends list in a moment.
+notification.rejoin.closed	Сейчас к отряду нельзя присоединиться.\nПопробуй чуть позже через список друзей.
+
+# en: Could not get back into your party.
+notification.rejoin.failed	Не удалось вернуться в отряд.
+
+# en: LEFT BEHIND
+rewards.leftbehind	БЕЗ ЭВАКУАЦИИ
+
+# en: {0} got snowballed by {1}
+notification.snowball.hit.1	{1} попадает снежком в {0}
+
+# en: {0} got chilled by {1}
+notification.snowball.hit.2	{1} остужает {0}
+
+# en: {0} got iced by {1}
+notification.snowball.hit.3	{1} замораживает {0}
+
+# en: {0} is the new leader with {1}
+notification.snowball.new.leader	{0} выходит в лидеры: {1}
+
+# en: {0} and {1} are in the lead with {2}
+notification.snowball.shared.lead	{0} и {1} лидируют: {2}
+
+# en: score is tied at {0}
+notification.snowball.tied	счёт равный: {0}
+
+# en: {0} needs {1} more to tie
+notification.snowball.to.tie	{0}: до ничьей ещё {1}
+
+# en: {0} is in the lead by {1}
+notification.snowball.lead.by	{0} впереди на {1}

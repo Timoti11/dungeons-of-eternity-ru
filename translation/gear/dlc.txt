@@ -90,3 +90,9 @@ dlc.halloween.bundle	Коллекция «Ужасы Хеллоуина»
 
 # en: Haunt the dungeons with vampire faces and fangs, creepy wings, pumpkin, scarecrow and mummy looks, and more! Bonus: Orange and black metal armor accent colors for all other cosmetics!
 dlc.halloween.bundle.description	Наводи ужас на подземелья: вампирские лица и клыки, жуткие крылья, образы тыквы, пугала и мумии и многое другое! Бонус: оранжевая и чёрная отделка металла для всей остальной косметики!
+
+# en: Nova Supporter Bundle
+dlc.nova.supporter.bundle	Набор мецената «Нова»
+
+# en: Recruit the wolf companion Nova to fight by your side in the dungeons, whether you’re adventuring solo or with friends! The bundle also includes fur and collar cosmetics for Nova and Wolf Clan cosmetics for your Avatar.
+dlc.nova.supporter.bundle.description	Возьми в спутницы волчицу Нову: она будет сражаться рядом с тобой в подземельях, в одиночку или с друзьями! В набор также входят окрасы шерсти и ошейники для Новы и косметика клана Волка для твоего аватара.
