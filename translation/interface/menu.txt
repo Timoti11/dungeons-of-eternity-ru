@@ -217,8 +217,8 @@ language.spanish	Español (España)
 # en: Español (Latinoamérica)
 language.spanish.latam	Español (Latinoamérica)
 
-# en: Select Language
-language.select	Выбор языка
+# en: <sprite=27> Select Language
+language.select	<sprite=27> Выбор языка
 
 # en: Entering {0}
 loadscreen.enteringdungeon	Вход: {0}
@@ -351,3 +351,78 @@ netmanager.player.hack.kicked	<color=orange>{0}</color> пытается взл�
 
 # en: To play online, please connect your WiFi
 menu.offline.context	Чтобы играть по сети, подключи Wi-Fi
+
+# en: All
+friendslist.filter.all	Все
+
+# en: Add
+friendslist.add	Добавить
+
+# en: Convert to {0}
+friendslist.convert	Перенести в {0}
+
+# en: {0} is reconnecting...
+netmanager.player.reconnecting	{0} переподключается...
+
+# en: Quests | Campaigns | Custom
+generic.quests	Задания | Кампании | Свои
+
+# en: Mod Save Active
+mainmenu.header.modsave	Активно сохранение с модами
+
+# en: Offline Character
+mainmenu.header.offline	Офлайн-персонаж
+
+# en: All friends
+friendslist.tip.all	Все друзья
+
+# en: Meta friends
+friendslist.tip.meta	Друзья из Meta
+
+# en: Steam friends
+friendslist.tip.steam	Друзья из Steam
+
+# en: PSN friends
+friendslist.tip.psn	Друзья из PSN
+
+# en: Dungeons of Eternity friends
+friendslist.tip.doe	Друзья в Dungeons of Eternity
+
+# en: What is a {0} friend?
+friendslist.tip.help	Что такое друг {0}?
+
+# en: Make the Meta friends on this page {0} friends
+friendslist.tip.convert	Сделать друзей из Meta на этой странице друзьями {0}
+
+# en: Hold to remove this {0} friend
+friendslist.tip.remove	Зажми, чтобы удалить этого друга {0}
+
+# en: Dungeons of Eternity Friends
+friendslist.help.title	Друзья в Dungeons of Eternity
+
+# en: {0} means a Dungeons of Eternity friend. You can see and join them from any platform.
+friendslist.help.icon	{0} означает друга в Dungeons of Eternity. Его видно с любой платформы, и к нему можно присоединиться.
+
+# en: To add one, fist bump another player in the Outpost, then fist bump again to confirm. A high five or a handshake works too, but only a fist bump confirms it.
+friendslist.help.add	Чтобы добавить друга, стукнись кулаками с другим игроком на аванпосте, а потом ещё раз для подтверждения. «Дай пять» и рукопожатие тоже засчитываются, но подтвердить можно только кулаками.
+
+# en: To remove one, point at the {0} next to their name. It turns into a delete button: hold the trigger on it.
+friendslist.help.remove	Чтобы удалить друга, наведи на {0} рядом с его именем. Значок станет кнопкой удаления: зажми на ней курок.
+
+# en: The Convert button makes the Meta friends on a page Dungeons of Eternity friends too.
+friendslist.help.convert	Кнопка «Перенести» делает друзей из Meta на странице ещё и друзьями в Dungeons of Eternity.
+
+# en: Meta
+friendslist.tab.meta	Meta
+
+# en: Steam
+friendslist.tab.steam	Steam
+
+# en: PSN
+friendslist.tab.psn	PSN
+
+# en: DoE
+friendslist.tab.doe	DoE
+
+# en: Convert to <sprite=1>
+friendslist.convert.button	Перенести в <sprite=1>

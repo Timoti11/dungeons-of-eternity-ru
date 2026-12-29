@@ -306,3 +306,9 @@ module.legs.juggernaut.description	Уровень {0}: открывает отд
 
 # en: Patron Gauntlets
 module.hands.supporter.name	Латные перчатки мецената
+
+# en: Lupine Gloves
+module.hands.supporter.nova.name	Волчьи рукавицы
+
+# en: Arctic Greaves
+module.boots.supporter.nova.name	Арктические поножи

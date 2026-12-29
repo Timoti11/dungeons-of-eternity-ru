@@ -684,3 +684,150 @@ ui.inventorychest.storefailed	Сундук не смог это принять
 
 # en: Wooden Stake
 ui.inventory.woodenstake	Деревянный кол
+
+# en: reaper
+ui.inventory.reaper	жнец
+
+# en: Crypt Dungeons Update in {0}
+ui.crypt.reset_timer	Подземелья склепов обновятся через {0}
+
+# en: Custom Dungeon Launcher
+ui.designer.title	Запуск своего подземелья
+
+# en: Level 60+ Required
+ui.designer.level_required	Нужен уровень 60+
+
+# en: Waiting on Host
+ui.designer.waiting_on_host	Ждём хоста
+
+# en: Select Realm
+ui.designer.select_realm	Выбери мир
+
+# en: Select Hazards
+ui.designer.select_hazards	Выбери опасности
+
+# en: Select Difficulty
+ui.designer.select_difficulty	Выбери сложность
+
+# en: Ready
+ui.designer.ready	Готово
+
+# en: Hazards {0}/{1}
+ui.designer.hazard_count	Опасности {0}/{1}
+
+# en: Maximum of {0} hazards
+ui.designer.hazard_max	Максимум опасностей: {0}
+
+# en: Generating Dungeon...
+ui.designer.generating	Создаём подземелье...
+
+# en: No dungeon found, change your selection
+ui.designer.failed	Подземелье не найдено, измени выбор
+
+# en: Re-Roll Dungeon
+ui.designer.reroll	Пересоздать подземелье
+
+# en: Launch Dungeon
+ui.designer.launch	Запустить подземелье
+
+# en: {0} sent to the Dungeon Scanner
+ui.designer.sent	Отправлено в сканер подземелий: {0}
+
+# en: Launch from the Dungeon Scanner
+ui.designer.launch_from_scanner	Запусти из сканера подземелий
+
+# en: Lightning Storm
+ui.hazards.lightning.name	Грозовая буря
+
+# en: Icicle Storm
+ui.hazards.iciclestorm.name	Град сосулек
+
+# en: Rejoin Party
+ui.disconnect.rejoin	Вернуться в отряд
+
+# en: Attack
+ui.nova.cmd.attack	Атака
+
+# en: Sit / Stay
+ui.nova.cmd.sit	Сидеть / Ждать
+
+# en: Guard / Follow
+ui.nova.cmd.guard	Охранять / Рядом
+
+# en: Help
+ui.nova.cmd.help	Помощь
+
+# en: Beast Mode
+ui.nova.cmd.beastmode	Режим зверя
+
+# en: Collect Loot
+ui.nova.cmd.collectloot	Собрать добычу
+
+# en: Guard Here
+ui.nova.order.guard	Охраняй здесь
+
+# en: Follow Me
+ui.nova.order.follow	За мной
+
+# en: Attacking
+ui.nova.status.attack	Атакует
+
+# en: Collecting Loot
+ui.nova.status.loot	Собирает добычу
+
+# en: Guarding
+ui.nova.status.guard	Охраняет
+
+# en: Following
+ui.nova.status.follow	Идёт следом
+
+# en: {0} marked a location
+ui.nova.tag.location	{0} отмечает место
+
+# en: {0} marked an enemy
+ui.nova.tag.enemy	{0} отмечает врага
+
+# en: {0} marked a chest
+ui.nova.tag.chest	{0} отмечает сундук
+
+# en: {0} marked a health potion
+ui.nova.tag.healthpotion	{0} отмечает зелье здоровья
+
+# en: {0} marked a potion
+ui.nova.tag.potion	{0} отмечает зелье
+
+# en: {0} marked a weapon
+ui.nova.tag.weapon	{0} отмечает оружие
+
+# en: {0} marked a key
+ui.nova.tag.key	{0} отмечает ключ
+
+# en: {0} marked a gem
+ui.nova.tag.gem	{0} отмечает самоцвет
+
+# en: {0} marked loot
+ui.nova.tag.loot	{0} отмечает добычу
+
+# en: {0} marked a bomb
+ui.nova.tag.bomb	{0} отмечает бомбу
+
+# en: {0} marked an item
+ui.nova.tag.item	{0} отмечает предмет
+
+# en: Tornado Danger
+ui.hazards.tornado.name	Торнадо
+
+# en: Join Dungeon
+ui.nova.order.pad	В подземелье
+
+# en: Joining Dungeon
+ui.nova.status.pad	Идёт в подземелье
+
+# en: You need the blue key
+ui.lock.need.key.blue	Нужен синий ключ
+
+# en: You need the green key
+ui.lock.need.key.green	Нужен зелёный ключ
+
+# en: You need the red key
+ui.lock.need.key.red	Нужен красный ключ

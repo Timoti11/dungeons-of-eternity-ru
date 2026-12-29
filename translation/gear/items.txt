@@ -102,3 +102,48 @@ module.shieldpotion.description	Создаёт защитный барьер
 
 # en: Crypt Weapons
 module.cryptweapons.name	Оружие склепов
+
+# en: Reaper Potion
+module.reaperpotion.name	Зелье жнеца
+
+# en: Fenrir's Headdress
+module.helmet.supporter.nova.name	Головной убор Фенрира
+
+# en: Leather Collar
+module.collar.leather.name	Кожаный ошейник
+
+# en: Spiked Collar
+module.collar.spiked.name	Ошейник с шипами
+
+# en: Chain Collar
+module.collar.chain.name	Цепной ошейник
+
+# en: Spiked Chain Collar
+module.collar.spiked.chain.name	Цепной ошейник с шипами
+
+# en: Nova
+module.coat.nova.name	Нова
+
+# en: Timberwolf
+module.coat.timberwolf.name	Лесной волк
+
+# en: Sarge
+module.coat.sarge.name	Сержант
+
+# en: Eastern
+module.coat.eastern.name	Восточный
+
+# en: Eurasian
+module.coat.eurasian.name	Евразийский
+
+# en: Gray
+module.coat.gray.name	Серый
+
+# en: Red
+module.coat.red.name	Рыжий
+
+# en: Iberian
+module.coat.iberian.name	Иберийский
+
+# en: Good Girl Collar
+module.collar.pink.name	Ошейник «Хорошая девочка»

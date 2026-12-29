@@ -531,3 +531,27 @@ enemytype.doomer	Рвотник
 
 # en: Hold <sprite name="ps_cross"> to Activate Recon Probe
 reconprobe.hold.to.activate.psvr2	Зажми <sprite name="ps_cross">, чтобы запустить дрон-разведчик
+
+# en: Nova Campaign
+dungeonscanner.quests.nova	Кампания Новы
+
+# en: Coming Soon!
+dungeonscanner.quests.comingsoon	Скоро!
+
+# en: Quest player cannot load mods!
+dungeonscanner.mod.questplayer	Игроки на Quest не могут загружать моды!
+
+# en: Reapers detected! Not safe to teleport, run to the start room!
+reconprobe.reaperrun.start	Обнаружены жнецы! Телепорт опасен, беги в стартовую комнату!
+
+# en: You were left behind!
+reconprobe.reaperrun.leftbehind	Отряд ушёл без тебя!
+
+# en: Evacuation drone has arrived, hurry up!
+reconprobe.reaperrun.dronearrived	Эвакуационный дрон прибыл, скорее!
+
+# en: Circuit malfunction! Fix the circuit to power up the drone
+reconprobe.circuit.malfunction	Сбой в цепи! Почини цепь, чтобы запустить дрон
+
+# en: Circuit restored!
+reconprobe.circuit.restored	Цепь восстановлена!

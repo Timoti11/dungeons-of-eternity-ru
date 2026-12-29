@@ -546,3 +546,30 @@ perk.undeadfortune.name	Золото мертвецов
 
 # en: Gives 10-16% chance to plunder gold on hit
 perk.undeadfortune.description	С шансом 10-16% выбивает из врага золото при попадании
+
+# en: Flail
+weapon.names.flail.1	Цеп
+
+# en: Morning Star
+weapon.names.flail.2	Моргенштерн
+
+# en: Chain Mace
+weapon.names.flail.3	Цепная булава
+
+# en: War Flail
+weapon.names.flail.4	Боевой цеп
+
+# en: Festive Flail
+weapon.names.flail.xmas1	Праздничный цеп
+
+# en: Yuletide Flail
+weapon.names.flail.xmas2	Святочный цеп
+
+# en: Ornament
+weapon.names.flail.xmas3	Ёлочный шар
+
+# en: Flail
+weaponhall.flail	Цеп
+
+# en: Flails are powerful close-range weapons for smashing nearby enemies. Hold the trigger to spin up the flail.
+weaponhall.flail.tooltip	Цепы: мощное оружие ближнего боя, чтобы крушить врагов вокруг. Зажми курок, чтобы раскрутить цеп.

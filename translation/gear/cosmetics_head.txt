@@ -307,7 +307,7 @@ module.headwear.hair.layered.name	Каскад
 # en: Hair Long
 module.headwear.hair.long.name	Длинные волосы
 
-# en: Hair Simple Ponytail
+# en: Simple Ponytail
 module.headwear.hair.ponytail.simple.name	Простой хвост
 
 # en: Hair Ponytail
@@ -684,3 +684,6 @@ module.teeth.vampire.name	Клыки вампира
 
 # en: Dark Forest's Boon
 module.headwear.tree.name	Милость Тёмного леса
+
+# en: Blizzard Warden
+module.headwear.ice.name	Страж метели
